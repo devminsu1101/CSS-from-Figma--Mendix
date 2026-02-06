@@ -2952,6 +2952,22 @@
   content: "\ea6d";
 }
 
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
 /* ==========================================================================
   Take picture styles
 ========================================================================== */
@@ -3121,6 +3137,10 @@
   -webkit-overflow-scrolling: auto;
 }
 
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
 :root {
   /*
    DISCLAIMER:
@@ -3194,7 +3214,7 @@
   /* Font Family Import (Used for google font plugin in theme creater) */
   --font-family-import: resources/fonts/open-sans/open-sans.css;
   /* Font Family / False = fallback from Bootstrap (Helvetica Neue) */
-  --font-family-base: Open Sans, sans-serif;
+  --font-family-base: PretendardVariable, sans-serif;
   /* Font Sizes */
   --font-size-large: 18px;
   --font-size-small: 12px;
@@ -17225,7 +17245,7 @@ body {
   min-height: 100%;
   color: #0a1325;
   background-color: #f8f8f8;
-  font-family: "Open Sans", sans-serif;
+  font-family: "PretendardVariable", sans-serif;
   font-size: 14px;
   font-weight: normal;
   line-height: 1.428571429;
@@ -25221,6 +25241,10 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   margin-right: 16px;
 }
 
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
 /* ==========================================================================
    Alerts
 
@@ -25830,6 +25854,110 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   opacity: 0.6;
 }
 
+.primary {
+  background-color: #006ECD;
+}
+.primary, .primary:hover, .primary:disabled, .primary:active, .primary:focus {
+  color: #FFFFFF;
+}
+.primary:hover {
+  background-color: #0058A5;
+}
+.primary:disabled {
+  background-color: #BFCCD4;
+}
+.primary:active, .primary:focus {
+  background-color: #0058A5;
+}
+
+.border-blue {
+  border-color: #71BDFF;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+.border-blue:hover {
+  border-color: #0058A5;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+.border-blue:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-blue:active, .border-blue:focus {
+  border-color: #71BDFF;
+  background-color: #B7DEFF;
+  color: #0058A5;
+}
+
+.border-info {
+  border-color: #BFCCD4;
+  background-color: #FFFFFF;
+  color: #171A1C;
+}
+.border-info:hover {
+  border-color: #0058A5;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+.border-info:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-info:active, .border-info:focus {
+  border-color: #0058A5;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+
+.border-gray {
+  border-color: #BFCCD4;
+  background-color: #F6F9FB;
+  color: #171A1C;
+}
+.border-gray:hover {
+  border-color: #006ECD;
+  background-color: #ECF1F4;
+  color: #171A1C;
+}
+.border-gray:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-gray:active, .border-gray:focus {
+  border-color: #BFCCD4;
+  background-color: #F6F9FB;
+  color: #171A1C;
+}
+
+.border-red {
+  border-color: #FF6A70;
+  background-color: #FFF4F5;
+  color: #FF3840;
+}
+.border-red:hover {
+  border-color: #FF3840;
+  background-color: #FFEDEE;
+  color: #EF151E;
+}
+.border-red:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-red:active, .border-red:focus {
+  border-color: #EF151E;
+  background-color: #FFF4F5;
+  color: #EF151E;
+}
+
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
 .widget-datagrid-export-alert {
   background-color: rgb(255, 255, 255);
   border-radius: 4px;
@@ -27746,6 +27874,10 @@ input[type=checkbox].three-state-checkbox + .control-label {
 /* 
     ==| Variables |=========================================================================================
 */
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
 /* 
     ==| Widget blocks |=====================================================================================
     These blocks contains styles directly related to the widget's appearance and are mostly unique styles
@@ -28079,6 +28211,18 @@ Do not render = "none"
 .mxfeedback-underlay {
   inset: 0;
   z-index: 1000001;
+}
+
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PretendardVariable";
+  src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
+}
+.company-header {
+  font-size: 50px;
 }
 
 /*# sourceMappingURL=theme.compiled.css.map */

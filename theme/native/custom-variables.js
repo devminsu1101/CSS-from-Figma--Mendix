@@ -22,7 +22,7 @@ export const brand = {
     successLight: "#F1FCF1",
     warningLight: "#FFF9E6",
     dangerLight: "#FFEEF0",
-    infoLight: "#ECF9FF"
+    infoLight: "#ECF9FF", 
 };
 //
 // Dark Mode - Inherits OS theme if possible
@@ -42,7 +42,7 @@ export const background = {
     brandSuccess: brand.success,
     brandWarning: brand.warning,
     brandDanger: brand.danger,
-    brandInfo: brand.info
+    brandInfo: brand.info,
 };
 //
 // Contrast (Gray) colors based on background.primary
@@ -181,7 +181,7 @@ export const button = {
         color: "#FFF",
         borderColor: brand.danger,
         backgroundColor: brand.danger
-    }
+    }, 
 };
 //
 // Input Styles
@@ -379,7 +379,7 @@ export const badge = {
     danger: {
         color: brand.danger,
         backgroundColor: brand.dangerLight
-    }
+    }, 
 };
 //
 // Tabcontainer Styles

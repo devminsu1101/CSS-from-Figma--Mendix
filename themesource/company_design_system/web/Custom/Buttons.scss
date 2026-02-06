@@ -1,0 +1,104 @@
+@import '../custom-variables.scss';
+
+.primary {
+    background-color: $Blue-500;
+    // 공통 
+    &, &:hover, &:disabled, &:active, &:focus {
+        color: $white;
+    }
+    &:hover {
+        background-color: $Blue-600;
+    };
+    &:disabled {
+        background-color: $Black-400;
+    };
+    &:active, &:focus {
+        background-color: $Blue-600;
+    };
+}; 
+
+.border-blue { 
+    border-color: $Blue-300;
+    background-color: $Blue-100;
+    color : $Blue-600; 
+    &:hover {
+        border-color: $Blue-600;
+        background-color: $Blue-100;
+        color: $Blue-600;
+    };
+    &:disabled {
+        border-color: $Black-300;
+        background-color: $Black-200;
+        color: $Black-500;
+    };
+    &:active, &:focus { 
+        border-color: $Blue-300;
+        background-color: $Blue-200;
+        color : $Blue-600; 
+    };
+}; 
+
+.border-info {
+    border-color: $Black-400;
+    background-color: $white;
+    color : $Black-900; 
+    &:hover {
+        border-color: $Blue-600;
+        background-color: $Blue-100;
+        color: $Blue-600;
+    };
+    &:disabled {
+        border-color: $Black-300;
+        background-color: $Black-200;
+        color: $Black-500;
+    };
+    &:active, &:focus {
+        border-color: $Blue-600;
+        background-color: $Blue-100;
+        color : $Blue-600; 
+    };
+}; 
+
+.border-gray {
+    border-color: $Black-400;
+    background-color: $Black-50;
+    color : $Black-900; 
+    &:hover {
+        border-color: $Blue-500;
+        background-color: $Blue-100;
+        color: $Black-900;
+    };
+    &:disabled {
+        border-color: $Black-300;
+        background-color: $Black-200;
+        color: $Black-500;
+    };
+    &:active, &:focus {
+        border-color: $Black-400;
+        background-color: $Black-50;
+        color : $Black-900; 
+    };
+}; 
+
+.border-red {
+    border-color: $Red-200;
+    background-color: $Red-50;
+    color : $Red-400; 
+    &:hover {
+        border-color: $Red-400;
+        background-color: $Red-100;
+        color: $Red-500;
+    };
+    &:disabled {
+        border-color: $Black-300;
+        background-color: $Black-200;
+        color: $Black-500;
+    };
+    &:active, &:focus {
+        border-color: $Red-500;
+        background-color: $Red-50;
+        color : $Red-500; 
+    };
+}; 
+
+
