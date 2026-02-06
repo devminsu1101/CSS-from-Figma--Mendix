@@ -3,16 +3,23 @@
 .primary {
     background-color: $Blue-500;
     // 공통 
-    &, &:hover, &:disabled, &:active, &:focus {
+    &, &:hover,
+    &:disabled,
+    &:active,
+    &:focus {
         color: $white;
-    }
+    };
+
     &:hover {
         background-color: $Blue-600;
     };
+
     &:disabled {
         background-color: $Black-400;
     };
-    &:active, &:focus {
+
+    &:active,
+    &:focus {
         background-color: $Blue-600;
     };
 }; 
@@ -21,17 +28,21 @@
     border-color: $Blue-300;
     background-color: $Blue-100;
     color : $Blue-600; 
+    
     &:hover {
         border-color: $Blue-600;
         background-color: $Blue-100;
         color: $Blue-600;
     };
+
     &:disabled {
         border-color: $Black-300;
         background-color: $Black-200;
         color: $Black-500;
     };
-    &:active, &:focus { 
+
+    &:active,
+    &:focus { 
         border-color: $Blue-300;
         background-color: $Blue-200;
         color : $Blue-600; 

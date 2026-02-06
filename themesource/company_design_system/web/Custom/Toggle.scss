@@ -1,0 +1,50 @@
+@import '../../../../theme/web/custom-variables';
+
+.cus-switch.form-group {
+    flex-direction:  row !important;
+    align-items: center;
+    gap: 36px;
+    margin-bottom: 0;
+}
+
+.cus-switch .control-label {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1;
+    margin-bottom: 0;
+    color: $Black-900;
+}
+
+.cus-switch .widget-switch-btn.left,
+.cus-switch .widget-switch-btn.right {
+    width: 16px;
+    height: 16px;
+}
+
+.cus-switch .widget-switch-btn.left {
+    left: 2px !important;
+}
+
+.cus-switch .widget-switch-btn.right {
+    left: 18px !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper{
+    width: 36px;
+    height: 20px;
+    background-color: $Blue-400 !important;
+
+    &.checked {
+        background-color: $Blue-500 !important;
+        border-color: $Blue-500 !important;
+        box-shadow: inset 0 0 0 16px $Blue-500 !important;
+    }
+
+    &:focus {
+        outline: none !important;
+    }
+}
+
+.cus-switch .widget-switch-btn-wrapper .widget-switch-btn {
+    top: 2px;
+}

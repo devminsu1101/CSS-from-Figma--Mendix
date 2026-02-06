@@ -1,0 +1,66 @@
+@import '../../../../theme/web/custom-variables';
+
+.cus-checkbox {
+    width: 100%;
+    margin: 0;
+    padding: 5px 8px 5px 5px;
+}
+
+.cus-checkbox div {
+    gap: 9px;
+    padding: 0 !important;
+    margin: 0;
+}
+
+.cus-checkbox .control-label {
+    margin: 0 !important;
+    font-weight: 400 !important;
+    font-size: 15px;
+    letter-spacing: -2%;
+    color: $Black-600 !important;
+    line-height: 1 !important;
+}
+
+.cus-checkbox input{
+    &:before {
+        color: $Black-900;
+        border: 1.2px solid $Black-900;
+        border-radius: 50%;
+        background-color: white;
+        transition: none !important;
+    }
+
+    // check mark
+    &:after{
+        transform: rotate(-45deg);
+        border: 1px solid $Blue-500;
+        border-top: none;
+        border-right: none;
+        transition: none !important;
+    }
+
+    &:hover:after{
+        border: 1px solid $Blue-500;
+    }
+
+    &:checked:before {
+        background-color: white;
+        border: 1.2px solid $Blue-500;
+    }
+
+    &:hover ~ .control-label,
+    &:checked ~ .control-label {
+        color: $Blue-500 !important;
+        font-weight: 500 !important;
+    }
+
+    &:hover:before {
+        border: 1.2px solid $Blue-500;
+    }
+
+    &:not(:disabled):not(:checked):hover:after {
+        border: 1.2px solid $Blue-500;
+        border-top: none !important;
+        border-right: none !important;
+    }
+}
