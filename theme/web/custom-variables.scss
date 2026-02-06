@@ -1,3 +1,4 @@
+
 //
 // ██████╗  █████╗ ███████╗██╗ ██████╗
 // ██╔══██╗██╔══██╗██╔════╝██║██╔════╝
@@ -76,10 +77,20 @@ $link-hover-color: darken($link-color, 15%);
 //## Change your font family, weight, line-height, headings and more (used in components/typography)
 
 // Font Family Import (Used for google font plugin in theme creater)
-$font-family-import: "resources/fonts/open-sans/open-sans.css";
+// $font-family-import: "resources/fonts/open-sans/open-sans.css";
+@font-face {
+    font-family: "PretendardVariable";
+    src : 
+        url("./PretendardVariable.woff2") format("woff2-variations"), 
+        url("./PretendardVariable.woff2") format("woff2");
+    // font-weight: 100 900;
+    // font-style: normal;
+    // font-display: swap;
+}
 
 // Font Family / False = fallback from Bootstrap (Helvetica Neue)
-$font-family-base: "Open Sans", sans-serif;
+// $font-family-base: "Open Sans", sans-serif;
+$font-family-base: "PretendardVariable", sans-serif;
 
 // Font Sizes
 $font-size-large: 18px;
@@ -241,6 +252,7 @@ $btn-primary-border-color: $brand-primary;
 $btn-success-border-color: $brand-success;
 $btn-warning-border-color: $brand-warning;
 $btn-danger-border-color: $brand-danger;
+
 
 // Button Text Color
 $btn-default-color: $brand-primary;
