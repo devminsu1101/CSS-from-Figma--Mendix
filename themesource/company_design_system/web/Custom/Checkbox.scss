@@ -1,0 +1,94 @@
+@import '../custom-variables.scss';
+
+.cus-checkbox {
+    width: 100%;
+    margin: 0;
+    padding: 5px 8px 5px 5px;
+}
+
+.cus-checkbox {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.cus-checkbox div {
+    gap: 9px;
+    padding: 0 !important;
+    margin: 0;
+}
+
+.cus-checkbox input{
+    &:before {
+        color: $Black-900;
+        border: 1.2px solid $Black-900;
+        border-radius: 50%;
+        background-color: white;
+        transition: none !important;
+    }
+
+    // check mark
+    &:after{
+        transform: rotate(-45deg);
+        border: 2px solid $Blue-500;
+        border-top: none;
+        border-right: none;
+        transition: none !important;
+    }
+
+    &:hover:after{
+        border: 2px solid $Blue-500;
+    }
+
+    &:checked:before {
+        background-color: white;
+        border: 1.2px solid $Blue-500;
+    }
+
+    &:hover:before {
+        border: 1.2px solid $Blue-500;
+    }
+
+    &:disabled:before {
+        color: $Black-900;
+        border: 1.2px solid $Blue-400;
+        border-radius: 50%;
+        background-color: $Blue-50;
+        transition: none !important;
+    }
+
+    &:not(:disabled):not(:checked):hover:after,
+    &:not(:disabled):checked:hover:after {
+        border: 2px solid $Blue-500;
+        border-top: none !important;
+        border-right: none !important;
+    }
+
+    &:checked:hover ~ .control-label,
+    &:not(:checked):hover ~ .control-label {
+        color: $Blue-400 !important;
+        font-weight: 400 !important;
+    }
+
+    &:disabled:checked .control-label,
+    &:disabled:not(:checked) ~ .control-label {
+        color: $Black-400 !important;
+        font-weight: 400 !important;
+    }
+
+    &:not(:disabled):hover ~ .control-label,
+    &:not(:disabled):checked ~ .control-label {
+        color: $Blue-500 !important;
+        font-weight: 500 !important;
+    }
+}
+
+.cus-checkbox .control-label {
+    margin: 0 !important;
+    font-weight: 400 !important;
+    font-size: 15px;
+    letter-spacing: -2%;
+    color: $Black-600 !important;
+    line-height: 1 !important;
+}
+
+
