@@ -26295,6 +26295,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .modal-dialog .modal-content .modal-footer .btn.btn-primary::before {
   content: "○";
 }
+.modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+  color: #FFFFFF;
+}
 .modal-dialog .modal-content .modal-footer .btn::before {
   content: "✖";
 }
@@ -26312,73 +26315,88 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .mx-window .mx-dataview-controls .mx-name-actionButton1::before {
   content: "○";
 }
+.mx-window .mx-dataview-controls .mx-name-actionButton1:hover {
+  color: #FFFFFF;
+}
 .mx-window .mx-dataview-controls .mx-name-actionButton2::before {
   content: "✖";
 }
 
-/* custom Menu */
-.cus-menu {
-  /* 전체 사이드 메뉴 컨테이너 */
-  background-color: #FFFFFF;
-  /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
+.table-caption {
+  display: flex;
+  flex-direction: column;
+  padding-block: 12px;
 }
-.cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
-  font-weight: 800;
-  color: #72797E;
-  background-color: #FFFFFF;
-}
-.cus-menu .mx-navigationtree .navbar-inner > ul > li > a:hover {
+
+.primary, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .mx-window .mx-dataview-controls .mx-name-actionButton1 {
   color: #171A1C;
 }
-.cus-menu .mx-navigationtree .navbar-inner > ul > li > a.active {
+.primary tr:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary tr:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1 tr:hover {
+  background-color: inherit;
+  color: inherit;
+}
+.primary td, .modal-dialog .modal-content .modal-footer .btn.btn-primary td, .mx-window .mx-dataview-controls .mx-name-actionButton1 td {
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+}
+.primary td span, .modal-dialog .modal-content .modal-footer .btn.btn-primary td span, .mx-window .mx-dataview-controls .mx-name-actionButton1 td span {
+  display: flex;
+  justify-content: center;
+  padding-block: 4px;
+  padding-inline: 12px;
+}
+
+.header {
+  background-color: #E3E9ED;
+  font-weight: 600;
+  font-size: 112%;
+}
+.header:hover {
+  background-color: #E3E9ED;
+  color: #171A1C;
+}
+.header td {
+  border-color: #CDD7DD;
+}
+
+.sub-header {
+  background-color: #ECF1F4;
+  font-weight: 500;
+}
+.sub-header:hover {
+  background-color: #ECF1F4;
+  color: #171A1C;
+}
+.sub-header td {
+  border-color: #E0E8ED;
+}
+
+.item {
+  background-color: #FFFFFF;
+  font-weight: 400;
+}
+.item:hover {
+  background-color: #FFFFFF;
+  color: #171A1C;
+}
+.item td {
+  border-color: #E0E8ED;
+}
+.item-enable td > span {
+  border: 1px solid #CDD7DD;
+  border-radius: 4px;
+  flex: 1;
+  justify-content: right;
+}
+
+.item-blue, .item td:hover {
+  background-color: #F6F9FB;
   color: #0058A5;
 }
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox {
-  font-weight: 700;
-  display: flex;
-  position: relative;
-  padding-right: 40px !important;
-  color: #72797E;
-  background-color: #FFFFFF;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox:hover {
-  color: #006ECD;
-  background-color: #ECF1F4;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox.active {
-  color: #006ECD;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0 {
-  font-weight: 600;
-  padding-right: 40px !important;
-  padding-left: 20px;
-  color: #879299;
-  background-color: #FFFFFF;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0::before {
-  content: "•";
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover, .cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active {
-  color: #006ECD;
-  background-color: #ECF1F4;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover::before, .cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active::before {
-  content: "➜";
-}
-.cus-menu .caret {
-  display: none;
-}
-.cus-menu .mx-icon-lined.mx-icon-chevron-down {
-  display: flex !important;
-  position: absolute;
-  transform: translateY(30%);
-  left: 80%;
-}
-.cus-menu:disabled {
-  cursor: not-allowed !important;
-  pointer-events: none !important;
-  color: #BFCCD4;
-  background-color: #FFFFFF;
+
+.item-red {
+  background-color: #FFF4F5;
+  color: #EF151E;
 }
 
 @font-face {
