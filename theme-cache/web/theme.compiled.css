@@ -26427,18 +26427,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .item td {
   border-color: #E0E8ED;
 }
-.item td:hover {
-  background-color: #ECF1F4;
-  font-weight: 500;
-  color: #171A1C;
+.item-enable td > span {
+  border: 1px solid #CDD7DD;
+  border-radius: 4px;
+  flex: 1;
+  justify-content: right;
 }
 
-.focus-blue {
+.item-blue, .item td:hover {
   background-color: #F6F9FB;
   color: #0058A5;
 }
 
-.focus-red {
+.item-red {
   background-color: #FFF4F5;
   color: #EF151E;
 }
