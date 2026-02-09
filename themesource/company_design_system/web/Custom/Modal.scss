@@ -43,6 +43,10 @@
                 &::before {
                     // margin-right: 8px;
                     content: '\25CB';
+                };
+
+                &:hover {
+                    color: $white
                 }
             }
 
@@ -75,6 +79,10 @@
 
             &::before {
                 content: "\25CB";
+            };
+
+            &:hover {
+                color: $white
             }
         }
 

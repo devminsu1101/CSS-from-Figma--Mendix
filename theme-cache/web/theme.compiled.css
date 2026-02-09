@@ -26340,6 +26340,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .modal-dialog .modal-content .modal-footer .btn.btn-primary::before {
   content: "○";
 }
+.modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+  color: #FFFFFF;
+}
 .modal-dialog .modal-content .modal-footer .btn::before {
   content: "✖";
 }
@@ -26356,6 +26359,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 .mx-window .mx-dataview-controls .mx-name-actionButton1::before {
   content: "○";
+}
+.mx-window .mx-dataview-controls .mx-name-actionButton1:hover {
+  color: #FFFFFF;
 }
 .mx-window .mx-dataview-controls .mx-name-actionButton2::before {
   content: "✖";
