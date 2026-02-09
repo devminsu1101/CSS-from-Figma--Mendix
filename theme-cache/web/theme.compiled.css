@@ -26216,6 +26216,87 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-radius: 4px;
 }
 
+.modal-dialog .modal-content {
+  border: 1px solid #B7DEFF;
+  box-shadow: 0, 4px, 12px, #EF151E;
+}
+.modal-dialog .modal-content .modal-header h4 {
+  color: #EF151E;
+}
+.modal-dialog .modal-content .modal-header h4::before {
+  content: "";
+  margin-right: 8px;
+  width: 20px;
+  height: 20px;
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_5207_601)'%3E%3Cpath d='M12.5 7.50033L7.50002 12.5003M7.50002 7.50033L12.5 12.5003M18.3334 10.0003C18.3334 14.6027 14.6024 18.3337 10 18.3337C5.39765 18.3337 1.66669 14.6027 1.66669 10.0003C1.66669 5.39795 5.39765 1.66699 10 1.66699C14.6024 1.66699 18.3334 5.39795 18.3334 10.0003Z' stroke='%23F02349' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_5207_601'%3E%3Crect width='20' height='20' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+}
+
+/* custom Menu */
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
+  color: #72797E;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a:hover {
+  color: #171A1C;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a.active {
+  color: #0058A5;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox {
+  display: flex;
+  position: relative;
+  padding-right: 40px !important;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox.active {
+  color: #006ECD;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0 {
+  padding-right: 40px !important;
+  padding-left: 20px;
+  color: #879299;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0::before {
+  content: "•";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover::before {
+  content: "➜";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active::before {
+  content: "➜";
+}
+.cus-menu .caret {
+  display: none;
+}
+.cus-menu .mx-icon-lined.mx-icon-chevron-down::before {
+  display: flex !important;
+  position: absolute;
+  transform: translateY(30%);
+  left: 80%;
+}
+.cus-menu:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+  color: #BFCCD4;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
