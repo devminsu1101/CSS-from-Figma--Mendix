@@ -25954,6 +25954,179 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #EF151E;
 }
 
+.cus-radio .radio {
+  gap: 4px;
+  padding: 4px 8px 4px 4px;
+  border-radius: 4px;
+  margin: 0 !important;
+  min-height: unset;
+}
+.cus-radio .radio:has(input:hover) {
+  background-color: var(blue-50);
+}
+.cus-radio .radio:has(input:disabled:hover) {
+  background-color: transparent;
+}
+
+.cus-radio .radio label {
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: var(black-600);
+  font-weight: 400 !important;
+}
+
+.cus-radio .radio input + label {
+  margin-left: 0;
+}
+
+.cus-radio .radio input {
+  width: 14px;
+  height: 14px;
+  color: var(black-600);
+  margin-right: 0;
+}
+.cus-radio .radio input:focus {
+  outline: none;
+  outline-offset: 0px;
+}
+.cus-radio .radio input:before {
+  transition: none;
+  border: 1px solid var(black-600);
+}
+.cus-radio .radio input:after {
+  width: 8.3740234375px;
+  height: 8.3740234375px;
+  background-color: var(blue-500);
+}
+.cus-radio .radio input:hover:before {
+  border: 1px solid var(blue-500);
+}
+.cus-radio .radio input:hover ~ .radio {
+  background-color: var(blue-50);
+}
+.cus-radio .radio input:checked:before {
+  border-color: var(blue-500);
+}
+.cus-radio .radio input:checked ~ label, .cus-radio .radio input:hover ~ label {
+  color: var(blue-500);
+  font-weight: 500 !important;
+}
+
+.cus-radio .radio input:disabled:before {
+  border: 1px solid var(black-400);
+  width: 100%;
+  height: 100%;
+  background-color: var(black-50);
+}
+.cus-radio .radio input:disabled ~ label {
+  color: var(black-400);
+}
+.cus-radio .radio input:disabled:checked ~ label, .cus-radio .radio input:disabled:hover ~ label {
+  color: var(black-400);
+}
+
+.cus-checkbox {
+  width: 100%;
+  margin: 0;
+  padding: 5px 8px 5px 5px;
+}
+
+.cus-checkbox div {
+  gap: 9px;
+  padding: 0 !important;
+  margin: 0;
+}
+
+.cus-checkbox .control-label {
+  margin: 0 !important;
+  font-weight: 400 !important;
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: #879299 !important;
+  line-height: 1 !important;
+}
+
+.cus-checkbox input:before {
+  color: #171A1C;
+  border: 1.2px solid #171A1C;
+  border-radius: 50%;
+  background-color: white;
+  transition: none !important;
+}
+.cus-checkbox input:after {
+  transform: rotate(-45deg);
+  border: 1px solid #006ECD;
+  border-top: none;
+  border-right: none;
+  transition: none !important;
+}
+.cus-checkbox input:hover:after {
+  border: 1px solid #006ECD;
+}
+.cus-checkbox input:checked:before {
+  background-color: white;
+  border: 1.2px solid #006ECD;
+}
+.cus-checkbox input:hover ~ .control-label, .cus-checkbox input:checked ~ .control-label {
+  color: #006ECD !important;
+  font-weight: 500 !important;
+}
+.cus-checkbox input:hover:before {
+  border: 1.2px solid #006ECD;
+}
+.cus-checkbox input:not(:disabled):not(:checked):hover:after {
+  border: 1.2px solid #006ECD;
+  border-top: none !important;
+  border-right: none !important;
+}
+
+.cus-switch.form-group {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 36px;
+  margin-bottom: 0;
+}
+
+.cus-switch .control-label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1;
+  margin-bottom: 0;
+  color: #171A1C;
+}
+
+.cus-switch .widget-switch-btn.left,
+.cus-switch .widget-switch-btn.right {
+  width: 16px;
+  height: 16px;
+}
+
+.cus-switch .widget-switch-btn.left {
+  left: 2px !important;
+}
+
+.cus-switch .widget-switch-btn.right {
+  left: 18px !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper {
+  width: 36px;
+  height: 20px;
+  background-color: #BFCCD4 !important;
+}
+.cus-switch .widget-switch-btn-wrapper.checked {
+  background-color: #006ECD !important;
+  border-color: #006ECD !important;
+  box-shadow: inset 0 0 0 16px #006ECD !important;
+}
+.cus-switch .widget-switch-btn-wrapper:focus {
+  outline: none !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper .widget-switch-btn {
+  top: 2px;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
