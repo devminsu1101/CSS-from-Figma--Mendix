@@ -7,10 +7,10 @@
     
     .mx-navigationtree .navbar-inner > ul > li >a{
         font-weight: 800;
-        color: $Black_700;
+        color: $Black-700;
         background-color: $white;
-        &:hover{color: $Black_900;}
-        &.active{color: $Blue_600;}
+        &:hover{color: $Black-900;}
+        &.active{color: $Blue-600;}
     }
 
     .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
@@ -18,13 +18,13 @@
         display: flex;
         position: relative;
         padding-right: 40px !important;
-        color: $Black_700;
+        color: $Black-700;
         background-color: $white;
         &:hover{
-            color: $Blue_500; 
-            background-color: $Blue_100;
+            color: $Blue-500; 
+            background-color: $Blue-100;
             }
-        &.active{color: $Blue_500;}
+        &.active{color: $Blue-500;}
     }
 
     .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
@@ -33,12 +33,12 @@
         font-weight: 600;
         padding-right: 40px !important;
         padding-left: 20px;
-        color: $Black_600;
+        color: $Black-600;
         background-color: $white;
         &::before{content: "•";}
         &:hover, &.active{
-            color: $Blue_500;
-            background-color: $Blue_100; 
+            color: $Blue-500;
+            background-color: $Blue-100; 
             &::before{content:"➜";}
             }
 
@@ -58,7 +58,7 @@
     &:disabled{
         cursor: not-allowed !important;
         pointer-events: none !important;
-        color: $Black_400;
+        color: $Black-400;
         background-color: $white;
     }
 }

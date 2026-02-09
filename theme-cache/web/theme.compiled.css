@@ -26108,69 +26108,87 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #9EACB4;
 }
 
-/* custom Menu */
-.cus-menu {
-  /* 전체 사이드 메뉴 컨테이너 */
-  background-color: #FFFFFF;
-  /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
+/* custom input reference selector */
+.cus-input-refselector label::after {
+  content: "*";
+  color: #171A1C !important;
 }
-.cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
-  font-weight: 800;
-  color: #72797E;
-  background-color: #FFFFFF;
-}
-.cus-menu .mx-navigationtree .navbar-inner > ul > li > a:hover {
-  color: #171A1C;
-}
-.cus-menu .mx-navigationtree .navbar-inner > ul > li > a.active {
-  color: #0058A5;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox {
-  font-weight: 700;
-  display: flex;
-  position: relative;
-  padding-right: 40px !important;
-  color: #72797E;
-  background-color: #FFFFFF;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox:hover {
-  color: #006ECD;
-  background-color: #ECF1F4;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox.active {
-  color: #006ECD;
-}
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0 {
-  font-weight: 600;
-  padding-right: 40px !important;
-  padding-left: 20px;
+.cus-input-refselector select {
+  border-color: #BFCCD4;
+  border-radius: 4px;
   color: #879299;
-  background-color: #FFFFFF;
 }
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0::before {
-  content: "•";
+.cus-input-refselector select:hover {
+  border-color: #006ECD;
 }
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover, .cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active {
-  color: #006ECD;
-  background-color: #ECF1F4;
+.cus-input-refselector select:active {
+  color: #171A1C;
+  border-color: #879299;
 }
-.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover::before, .cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active::before {
-  content: "➜";
+.cus-input-refselector:hover {
+  border-radius: 4px !important;
+  background-color: #F6F9FB;
 }
-.cus-menu .caret {
-  display: none;
-}
-.cus-menu .mx-icon-lined.mx-icon-chevron-down {
-  display: flex !important;
-  position: absolute;
-  transform: translateY(30%);
-  left: 80%;
-}
-.cus-menu:disabled {
+.cus-input-refselector:disabled {
   cursor: not-allowed !important;
   pointer-events: none !important;
+}
+.cus-input-refselector:disabled label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-refselector:disabled label,
+.cus-input-refselector:disabled input {
+  color: #9EACB4 !important;
+}
+.cus-input-refselector:disabled select {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
   color: #BFCCD4;
-  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+
+/* custom input combo box */
+.cus-input-combo .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-combo .control-label {
+  color: #171A1C;
+}
+.cus-input-combo .widget-combobox-input {
+  border-color: #BFCCD4;
+  border-radius: 4px;
+  color: #879299;
+}
+.cus-input-combo .widget-combobox-input:hover {
+  border-color: #006ECD;
+}
+.cus-input-combo .widget-combobox-input:active {
+  color: #171A1C;
+  border-color: #879299;
+}
+.cus-input-combo:hover {
+  border-radius: 4px !important;
+  background-color: #F6F9FB;
+}
+.cus-input-combo:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+.cus-input-combo:disabled label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-combo:disabled label,
+.cus-input-combo:disabled input {
+  color: #9EACB4 !important;
+}
+.cus-input-combo:disabled select {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
+  color: #BFCCD4;
+  border-radius: 4px;
 }
 
 .primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
