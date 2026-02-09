@@ -25961,17 +25961,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   margin: 0 !important;
   min-height: unset;
 }
-.cus-radio .radio:has(input:hover) {
-  background-color: var(blue-50);
+.cus-radio .radio:hover input:not(:checked):after {
+  background-color: #006ECD;
 }
-.cus-radio .radio:has(input:disabled:hover) {
-  background-color: transparent;
+
+.cus-radio .mx-radiogroup {
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }
 
 .cus-radio .radio label {
   font-size: 15px;
   letter-spacing: -2%;
-  color: var(black-600);
+  color: #879299;
   font-weight: 400 !important;
 }
 
@@ -25982,7 +25984,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-radio .radio input {
   width: 14px;
   height: 14px;
-  color: var(black-600);
+  color: #879299;
   margin-right: 0;
 }
 .cus-radio .radio input:focus {
@@ -25991,38 +25993,38 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 .cus-radio .radio input:before {
   transition: none;
-  border: 1px solid var(black-600);
+  border: 1px solid #171A1C;
 }
 .cus-radio .radio input:after {
   width: 8.3740234375px;
   height: 8.3740234375px;
-  background-color: var(blue-500);
+  background-color: #006ECD;
 }
 .cus-radio .radio input:hover:before {
-  border: 1px solid var(blue-500);
+  border: 1px solid #006ECD;
 }
 .cus-radio .radio input:hover ~ .radio {
-  background-color: var(blue-50);
+  background-color: #F6F9FB;
 }
 .cus-radio .radio input:checked:before {
-  border-color: var(blue-500);
+  border-color: #006ECD;
 }
 .cus-radio .radio input:checked ~ label, .cus-radio .radio input:hover ~ label {
-  color: var(blue-500);
+  color: #006ECD;
   font-weight: 500 !important;
 }
 
 .cus-radio .radio input:disabled:before {
-  border: 1px solid var(black-400);
+  border: 1px solid #BFCCD4;
   width: 100%;
   height: 100%;
-  background-color: var(black-50);
+  background-color: #F6F9FB;
 }
 .cus-radio .radio input:disabled ~ label {
-  color: var(black-400);
+  color: #BFCCD4;
 }
 .cus-radio .radio input:disabled:checked ~ label, .cus-radio .radio input:disabled:hover ~ label {
-  color: var(black-400);
+  color: #BFCCD4;
 }
 
 .cus-checkbox {

@@ -7,19 +7,20 @@
     margin: 0 !important;
     min-height: unset;
 
-    &:has(input:hover) {
-        background-color: var(blue-50);
+    &:hover input:not(:checked):after{
+        background-color: $Blue_500;
     }
+}
 
-    &:has(input:disabled:hover) {
-        background-color: transparent;   
-    }
+.cus-radio .mx-radiogroup {
+    gap: 0.5rem;
+    flex-wrap: wrap;
 }
 
 .cus-radio .radio label{
     font-size: 15px;
     letter-spacing: -2%;
-    color: var(black-600);
+    color: $Black-600;
     font-weight: 400 !Important;
 }
 
@@ -30,7 +31,7 @@
 .cus-radio .radio input {
     width: 14px;
     height: 14px;
-    color: var(black-600);
+    color: $Black-600;
     margin-right: 0;
 
     &:focus {
@@ -40,48 +41,48 @@
 
     &:before {
         transition: none;
-        border: 1px solid var(black-600);
+        border: 1px solid $Black_900;
     }
 
     &:after {
         width: 8.3740234375px;
         height: 8.3740234375px;
-        background-color: var(blue-500);
+        background-color: $Blue-500;
     }
 
     &:hover:before {
-        border: 1px solid var(blue-500);
+        border: 1px solid $Blue-500;
     }
 
     &:hover ~ .radio {
-        background-color: var(blue-50);
+        background-color: $Blue-50;
     }
 
     &:checked:before {
-        border-color: var(blue-500);
+        border-color: $Blue-500;
     }
 
     &:checked ~ label,
     &:hover ~ label {
-        color: var(blue-500);
+        color: $Blue-500;
         font-weight: 500 !important;
     }
 }
 
 .cus-radio .radio input:disabled {
     &:before {
-        border: 1px solid var(black-400);
+        border: 1px solid $Black-400;
         width: 100%;
         height: 100%;
-        background-color: var(black-50);
+        background-color: $Black-50;
     }
 
     & ~ label {
-        color: var(black-400);
+        color: $Black-400;
     }
 
     &:checked ~ label,
     &:hover ~ label {
-        color: var(black-400);
+        color: $Black-400;
     }
   }
