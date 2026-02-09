@@ -1,0 +1,88 @@
+@import '../custom-variables.scss';
+
+.cus-radio .radio {
+    gap: 4px;
+    padding: 4px 8px 4px 4px;
+    border-radius: 4px;
+    margin: 0 !important;
+    min-height: unset;
+
+    &:hover input:not(:checked):after{
+        background-color: $Blue_500;
+    }
+}
+
+.cus-radio .mx-radiogroup {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.cus-radio .radio label{
+    font-size: 15px;
+    letter-spacing: -2%;
+    color: $Black-600;
+    font-weight: 400 !Important;
+}
+
+.cus-radio .radio input + label {
+    margin-left: 0;
+}
+
+.cus-radio .radio input {
+    width: 14px;
+    height: 14px;
+    color: $Black-600;
+    margin-right: 0;
+
+    &:focus {
+        outline: none;
+        outline-offset: 0px;
+    }
+
+    &:before {
+        transition: none;
+        border: 1px solid $Black_900;
+    }
+
+    &:after {
+        width: 8.3740234375px;
+        height: 8.3740234375px;
+        background-color: $Blue-500;
+    }
+
+    &:hover:before {
+        border: 1px solid $Blue-500;
+    }
+
+    &:hover ~ .radio {
+        background-color: $Blue-50;
+    }
+
+    &:checked:before {
+        border-color: $Blue-500;
+    }
+
+    &:checked ~ label,
+    &:hover ~ label {
+        color: $Blue-500;
+        font-weight: 500 !important;
+    }
+}
+
+.cus-radio .radio input:disabled {
+    &:before {
+        border: 1px solid $Black-400;
+        width: 100%;
+        height: 100%;
+        background-color: $Black-50;
+    }
+
+    & ~ label {
+        color: $Black-400;
+    }
+
+    &:checked ~ label,
+    &:hover ~ label {
+        color: $Black-400;
+    }
+  }

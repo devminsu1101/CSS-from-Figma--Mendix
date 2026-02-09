@@ -25954,6 +25954,270 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #EF151E;
 }
 
+.cus-radio .radio {
+  gap: 4px;
+  padding: 4px 8px 4px 4px;
+  border-radius: 4px;
+  margin: 0 !important;
+  min-height: unset;
+}
+.cus-radio .radio:hover input:not(:checked):after {
+  background-color: #006ECD;
+}
+
+.cus-radio .mx-radiogroup {
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cus-radio .radio label {
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: #879299;
+  font-weight: 400 !important;
+}
+
+.cus-radio .radio input + label {
+  margin-left: 0;
+}
+
+.cus-radio .radio input {
+  width: 14px;
+  height: 14px;
+  color: #879299;
+  margin-right: 0;
+}
+.cus-radio .radio input:focus {
+  outline: none;
+  outline-offset: 0px;
+}
+.cus-radio .radio input:before {
+  transition: none;
+  border: 1px solid #171A1C;
+}
+.cus-radio .radio input:after {
+  width: 8.3740234375px;
+  height: 8.3740234375px;
+  background-color: #006ECD;
+}
+.cus-radio .radio input:hover:before {
+  border: 1px solid #006ECD;
+}
+.cus-radio .radio input:hover ~ .radio {
+  background-color: #F6F9FB;
+}
+.cus-radio .radio input:checked:before {
+  border-color: #006ECD;
+}
+.cus-radio .radio input:checked ~ label, .cus-radio .radio input:hover ~ label {
+  color: #006ECD;
+  font-weight: 500 !important;
+}
+
+.cus-radio .radio input:disabled:before {
+  border: 1px solid #BFCCD4;
+  width: 100%;
+  height: 100%;
+  background-color: #F6F9FB;
+}
+.cus-radio .radio input:disabled ~ label {
+  color: #BFCCD4;
+}
+.cus-radio .radio input:disabled:checked ~ label, .cus-radio .radio input:disabled:hover ~ label {
+  color: #BFCCD4;
+}
+
+.cus-checkbox {
+  width: 100%;
+  margin: 0;
+  padding: 5px 8px 5px 5px;
+}
+
+.cus-checkbox {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.cus-checkbox div {
+  gap: 9px;
+  padding: 0 !important;
+  margin: 0;
+}
+
+.cus-checkbox input:before {
+  color: #171A1C;
+  border: 1.2px solid #171A1C;
+  border-radius: 50%;
+  background-color: white;
+  transition: none !important;
+}
+.cus-checkbox input:after {
+  transform: rotate(-45deg);
+  border: 2px solid #006ECD;
+  border-top: none;
+  border-right: none;
+  transition: none !important;
+}
+.cus-checkbox input:hover:after {
+  border: 2px solid #006ECD;
+}
+.cus-checkbox input:checked:before {
+  background-color: white;
+  border: 1.2px solid #006ECD;
+}
+.cus-checkbox input:hover:before {
+  border: 1.2px solid #006ECD;
+}
+.cus-checkbox input:disabled:before {
+  color: #171A1C;
+  border: 1.2px solid #BFCCD4;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  transition: none !important;
+}
+.cus-checkbox input:not(:disabled):not(:checked):hover:after, .cus-checkbox input:not(:disabled):checked:hover:after {
+  border: 2px solid #006ECD;
+  border-top: none !important;
+  border-right: none !important;
+}
+.cus-checkbox input:checked:hover ~ .control-label, .cus-checkbox input:not(:checked):hover ~ .control-label {
+  color: #BFCCD4 !important;
+  font-weight: 400 !important;
+}
+.cus-checkbox input:disabled:checked .control-label, .cus-checkbox input:disabled:not(:checked) ~ .control-label {
+  color: #BFCCD4 !important;
+  font-weight: 400 !important;
+}
+.cus-checkbox input:not(:disabled):hover ~ .control-label, .cus-checkbox input:not(:disabled):checked ~ .control-label {
+  color: #006ECD !important;
+  font-weight: 500 !important;
+}
+
+.cus-checkbox .control-label {
+  margin: 0 !important;
+  font-weight: 400 !important;
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: #879299 !important;
+  line-height: 1 !important;
+}
+
+.cus-switch.form-group {
+  flex-direction: row !important;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.cus-switch .control-label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1;
+  margin-bottom: 0;
+  color: #171A1C;
+}
+
+.cus-switch .widget-switch-btn.left,
+.cus-switch .widget-switch-btn.right {
+  width: 16px;
+  height: 16px;
+}
+
+.cus-switch .widget-switch-btn.left {
+  left: 2px !important;
+}
+
+.cus-switch .widget-switch-btn.right {
+  left: 18px !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper {
+  width: 36px;
+  height: 20px;
+  background-color: #BFCCD4 !important;
+}
+.cus-switch .widget-switch-btn-wrapper.checked {
+  background-color: #006ECD !important;
+  border-color: #006ECD !important;
+  box-shadow: inset 0 0 0 16px #006ECD !important;
+}
+.cus-switch .widget-switch-btn-wrapper:focus {
+  outline: none !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper .widget-switch-btn {
+  top: 2px;
+}
+
+.cus-switch:has(.widget-switch-btn-wrapper.disabled) .control-label {
+  color: #9EACB4;
+}
+
+/* custom Menu */
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
+  color: #72797E;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a:hover {
+  color: #171A1C;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a.active {
+  color: #0058A5;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox {
+  display: flex;
+  position: relative;
+  padding-right: 40px !important;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox.active {
+  color: #006ECD;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0 {
+  padding-right: 40px !important;
+  padding-left: 20px;
+  color: #879299;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0::before {
+  content: "•";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover::before {
+  content: "➜";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active::before {
+  content: "➜";
+}
+.cus-menu .caret {
+  display: none;
+}
+.cus-menu .mx-icon-lined.mx-icon-chevron-down::before {
+  display: flex !important;
+  position: absolute;
+  transform: translateY(30%);
+  left: 80%;
+}
+.cus-menu:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+  color: #BFCCD4;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+
 .modal-dialog .modal-content {
   border: 1px solid #B7DEFF;
   box-shadow: 0, 4px, 12px, #EF151E;
