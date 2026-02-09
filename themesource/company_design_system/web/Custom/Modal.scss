@@ -11,14 +11,12 @@
 // 3. 버튼 내 ::before 속성을 활용해 아이콘 삽입 (유니코드 활용) 
 
 .modal-dialog { 
-
     .modal-content {
         border : 1px solid $Blue-200; 
         // border-radius : 16px;
         box-shadow: 0, 4px, 12px, $Red-500; 
 
         .modal-header {
-
             h4 {
                 color : $Blue-500;
 
