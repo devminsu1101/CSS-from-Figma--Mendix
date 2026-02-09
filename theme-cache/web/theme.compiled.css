@@ -26152,6 +26152,58 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #9EACB4;
 }
 
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+  display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.breadcrumb-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-01 span {
+  color: #72797E;
+}
+
+.breadcrumb-02 span {
+  color: #0058A5;
+}
+
+.breadcrumb-03 span {
+  color: #0058A5;
+}
+
 .number-tag-01,
 .number-tag-02,
 .number-tag-03 {
@@ -26294,6 +26346,209 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 
 .number-tag-with-text-03 label {
+  color: #006ECD;
+}
+
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+  display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.breadcrumb-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-01 span {
+  color: #72797E;
+}
+
+.breadcrumb-02 span {
+  color: #0058A5;
+}
+
+.breadcrumb-03 span {
+  color: #0058A5;
+}
+
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+  display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.breadcrumb-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-01 span {
+  color: #72797E;
+}
+
+.breadcrumb-02 span {
+  color: #0058A5;
+}
+
+.breadcrumb-03 span {
+  color: #0058A5;
+}
+
+.breadcrumb-with-icon-01,
+.breadcrumb-with-icon-02,
+.breadcrumb-with-icon-03 {
+  display: inline-block;
+}
+
+.breadcrumb-with-icon-01 > div,
+.breadcrumb-with-icon-02 > div,
+.breadcrumb-with-icon-03 > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 30px;
+  padding: 5px 10px 5px 5px;
+}
+
+.breadcrumb-with-icon-01 > div > div,
+.breadcrumb-with-icon-02 > div > div,
+.breadcrumb-with-icon-03 > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-with-icon-01 span,
+.breadcrumb-with-icon-02 span,
+.breadcrumb-with-icon-03 span {
+  width: 6px;
+  height: 3px;
+  transform: rotate(-45deg);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-use-select: none;
+  user-select: none;
+}
+
+.breadcrumb-with-icon-01 label,
+.breadcrumb-with-icon-02 label,
+.breadcrumb-with-icon-03 label {
+  margin-bottom: 0px !important;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1 !important;
+  letter-spacing: 0;
+}
+
+.breadcrumb-with-icon-01 > div,
+.breadcrumb-with-icon-01 > div > div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-with-icon-01 span {
+  border: 1.5px solid #BFCCD4;
+  border-top: none;
+  border-right: none;
+}
+
+.breadcrumb-with-icon-01 label {
+  color: #72797E;
+}
+
+.breadcrumb-with-icon-02 > div,
+.breadcrumb-with-icon-02 > div > div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-with-icon-02 span {
+  border: 1.5px solid #0058A5;
+  border-top: none;
+  border-right: none;
+}
+
+.breadcrumb-with-icon-02 label {
+  color: #0058A5;
+}
+
+.breadcrumb-with-icon-03 > div,
+.breadcrumb-with-icon-03 > div > div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-with-icon-03 span {
+  border: 1.5px solid #006ECD;
+  border-top: none;
+  border-right: none;
+}
+
+.breadcrumb-with-icon-03 label {
   color: #006ECD;
 }
 

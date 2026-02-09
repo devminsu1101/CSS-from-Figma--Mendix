@@ -1,0 +1,95 @@
+@import "Breadcrumb.scss";
+@import '../custom-variables.scss';
+
+.breadcrumb-with-icon-01,
+.breadcrumb-with-icon-02,
+.breadcrumb-with-icon-03 {
+    display: inline-block;
+}
+
+.breadcrumb-with-icon-01 > div,
+.breadcrumb-with-icon-02 > div,
+.breadcrumb-with-icon-03 > div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border-radius: 30px;
+    padding: 5px 10px 5px 5px;
+}
+
+.breadcrumb-with-icon-01 > div > div,
+.breadcrumb-with-icon-02 > div > div,
+.breadcrumb-with-icon-03 > div > div {
+    @include numberTag__wrapper;
+}
+
+.breadcrumb-with-icon-01 span,
+.breadcrumb-with-icon-02 span,
+.breadcrumb-with-icon-03 span {
+    width: 6px;
+    height: 3px;
+    transform: rotate(-45deg);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-use-select: none;
+    user-select: none;
+}
+
+
+.breadcrumb-with-icon-01 label,
+.breadcrumb-with-icon-02 label,
+.breadcrumb-with-icon-03 label {
+    margin-bottom: 0px !important;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1 !important;
+    letter-spacing: 0;
+}
+
+// 1. breadcrumb-with-icon-01: gray
+.breadcrumb-with-icon-01 > div,
+.breadcrumb-with-icon-01 > div > div {
+    @include back-border-color($Black-50, $Black-400);
+}
+
+.breadcrumb-with-icon-01 span {
+    border: 1.5px solid $Black-400;
+    border-top: none;
+    border-right: none;
+}
+
+.breadcrumb-with-icon-01 label {
+    color: $Black-700;
+}
+
+// 2. breadcrumb-with-icon-02: dark blue
+.breadcrumb-with-icon-02 > div,
+.breadcrumb-with-icon-02 > div > div {
+    @include back-border-color($Blue-50, $Blue-600);
+}
+
+.breadcrumb-with-icon-02 span {
+    border: 1.5px solid $Blue-600;
+    border-top: none;
+    border-right: none;
+}
+
+.breadcrumb-with-icon-02 label {
+    color: $Blue-600;
+}
+
+// 3. breadcrumb-with-icon-03: blue
+.breadcrumb-with-icon-03 > div,
+.breadcrumb-with-icon-03 > div > div {
+    @include back-border-color($Blue-70, $Blue-500);
+}
+
+.breadcrumb-with-icon-03 span {
+    border: 1.5px solid $Blue-500;
+    border-top: none;
+    border-right: none;
+}
+
+.breadcrumb-with-icon-03 label {
+    color: $Blue-500;
+}

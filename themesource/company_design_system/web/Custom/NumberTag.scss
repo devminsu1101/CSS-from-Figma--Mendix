@@ -1,3 +1,4 @@
+@import "Breadcrumb.scss";
 @import '../custom-variables.scss';
 
 // Only Number Tag
@@ -13,8 +14,7 @@
     width: 14px;
     height: 14px;
     border-radius: 50%;
-    background-color: $Black-50;
-    border: 1px solid $Black-400;
+    @include back-border-color($Black-50, $Black-400);
 }
 
 @mixin numberTag__number {
@@ -24,11 +24,6 @@
     line-height: 1;
     margin-left: -0.6px;
     color: $Black-400;
-}
-
-@mixin numberTagColor($backColor, $borderColor) {
-    background-color: $backColor;
-    border: 1px solid $borderColor;
 }
 
 .number-tag-01,
@@ -51,7 +46,7 @@
 
 // 1. number-tag-01: gray
 .number-tag-01 div {
-    @include numberTagColor($Black-50, $Black-400);
+    @include back-border-color($Black-50, $Black-400);
 }
 
 .number-tag-01 div span {
@@ -60,7 +55,7 @@
 
 // 2. number-tag-02: blue
 .number-tag-02 div {
-    @include numberTagColor($Blue-50, $Blue-600);
+    @include back-border-color($Blue-50, $Blue-600);
 }
 
 .number-tag-02 div span {
@@ -69,7 +64,7 @@
 
 // 3. number-tag-03: dark blue
 .number-tag-03 div {
-    @include numberTagColor($Blue-70, $Blue-500);
+    @include back-border-color($Blue-70, $Blue-500);
 }
 
 .number-tag-03 div span {

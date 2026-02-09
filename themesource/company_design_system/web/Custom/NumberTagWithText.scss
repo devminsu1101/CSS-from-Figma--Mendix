@@ -41,7 +41,7 @@
 
 // 1. number-tag-with-text-01: gray
 .number-tag-with-text-01 div:nth-child(1) div {
-    @include numberTagColor($Black-50, $Black-400);
+    @include back-border-color($Black-50, $Black-400);
 }
 
 .number-tag-with-text-01 span {
@@ -54,7 +54,7 @@
 
 // 2. number-tag-with-text-02: dark blue
 .number-tag-with-text-02 div:nth-child(1) div {
-    @include numberTagColor($Blue-50, $Blue-600);
+    @include back-border-color($Blue-50, $Blue-600);
 }
 
 .number-tag-with-text-02 span {
@@ -67,7 +67,7 @@
 
 // 3. number-tag-with-text-03: blue
 .number-tag-with-text-03 div:nth-child(1) div {
-    @include numberTagColor($Blue-70, $Blue-500);
+    @include back-border-color($Blue-70, $Blue-500);
 }
 
 .number-tag-with-text-03 span {
