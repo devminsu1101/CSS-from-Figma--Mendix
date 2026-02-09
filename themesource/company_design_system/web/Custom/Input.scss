@@ -1,0 +1,83 @@
+@import '../custom-variables.scss';
+
+/* custom input reference selector */
+.cus-input-refselector{
+    label::after{
+        content: "*"; color: $Red_500 !important;}
+
+    label{
+        color: $Black_900 !important;}
+
+    select{
+        border-color: $Black_400;
+        border-radius: 4px;
+        color: $Black_600;
+        &:hover{
+            border-color: $Blue_500;}
+        &:active{
+            color: $Black_900;
+            border-color: $Black_600;}
+    }
+
+    &:hover{
+        border-radius: 4px !important;
+        background-color: $Blue_50;
+    }
+
+    &:disabled{
+        cursor: not-allowed !important;
+        pointer-events: none !important;
+        label::after{
+        content: "*"; color: $Red_500 !important;}
+        label,
+        input{
+            color: $Black_500 !important;}
+        select{
+            border-color: $Black_400;
+            background-color: $Black_200;
+            color: $Black_400;
+            border-radius: 4px;   
+        }
+    }
+}
+
+/* custom input combo box */
+.mx-name-comboBox1.cus-input-combo .control-label{
+    label::after{
+        content: "*"; color: $Red_500 !important;}
+
+    label{
+        color: $Red-400 !important;}
+
+    select{
+        border-color: $Black_400;
+        border-radius: 4px;
+        color: $Black_600;
+        &:hover{
+            border-color: $Blue_500;}
+        &:active{
+            color: $Black_900;
+            border-color: $Black_600;}
+    }
+
+    &:hover{
+        border-radius: 4px !important;
+        background-color: $Blue_50;
+    }
+
+    &:disabled{
+        cursor: not-allowed !important;
+        pointer-events: none !important;
+        label::after{
+        content: "*"; color: $Red_500 !important;}
+        label,
+        input{
+            color: $Black_500 !important;}
+        select{
+            border-color: $Black_400;
+            background-color: $Black_200;
+            color: $Black_400;
+            border-radius: 4px;   
+        }
+    }
+}
