@@ -26031,6 +26031,11 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   padding: 5px 8px 5px 5px;
 }
 
+.cus-checkbox {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
 .cus-checkbox div {
   gap: 9px;
   padding: 0 !important;
@@ -26055,29 +26060,44 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 .cus-checkbox input:after {
   transform: rotate(-45deg);
-  border: 1px solid #006ECD;
+  border: 2px solid #006ECD;
   border-top: none;
   border-right: none;
   transition: none !important;
 }
 .cus-checkbox input:hover:after {
-  border: 1px solid #006ECD;
+  border: 2px solid #006ECD;
 }
 .cus-checkbox input:checked:before {
   background-color: white;
   border: 1.2px solid #006ECD;
 }
-.cus-checkbox input:hover ~ .control-label, .cus-checkbox input:checked ~ .control-label {
-  color: #006ECD !important;
-  font-weight: 500 !important;
-}
 .cus-checkbox input:hover:before {
   border: 1.2px solid #006ECD;
 }
-.cus-checkbox input:not(:disabled):not(:checked):hover:after {
-  border: 1.2px solid #006ECD;
+.cus-checkbox input:disabled:before {
+  color: #171A1C;
+  border: 1.2px solid #BFCCD4;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  transition: none !important;
+}
+.cus-checkbox input:not(:disabled):not(:checked):hover:after, .cus-checkbox input:not(:disabled):checked:hover:after {
+  border: 2px solid #006ECD;
   border-top: none !important;
   border-right: none !important;
+}
+.cus-checkbox input:checked:hover ~ .control-label, .cus-checkbox input:not(:checked):hover ~ .control-label {
+  color: #BFCCD4 !important;
+  font-weight: 400 !important;
+}
+.cus-checkbox input:disabled:checked .control-label, .cus-checkbox input:disabled:not(:checked) ~ .control-label {
+  color: #BFCCD4 !important;
+  font-weight: 400 !important;
+}
+.cus-checkbox input:not(:disabled):hover ~ .control-label, .cus-checkbox input:not(:disabled):checked ~ .control-label {
+  color: #006ECD !important;
+  font-weight: 500 !important;
 }
 
 .cus-switch.form-group {

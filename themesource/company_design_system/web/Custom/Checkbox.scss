@@ -6,6 +6,11 @@
     padding: 5px 8px 5px 5px;
 }
 
+.cus-checkbox {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
 .cus-checkbox div {
     gap: 9px;
     padding: 0 !important;
@@ -33,14 +38,14 @@
     // check mark
     &:after{
         transform: rotate(-45deg);
-        border: 1px solid $Blue-500;
+        border: 2px solid $Blue-500;
         border-top: none;
         border-right: none;
         transition: none !important;
     }
 
     &:hover:after{
-        border: 1px solid $Blue-500;
+        border: 2px solid $Blue-500;
     }
 
     &:checked:before {
@@ -48,19 +53,42 @@
         border: 1.2px solid $Blue-500;
     }
 
-    &:hover ~ .control-label,
-    &:checked ~ .control-label {
-        color: $Blue-500 !important;
-        font-weight: 500 !important;
-    }
-
     &:hover:before {
         border: 1.2px solid $Blue-500;
     }
 
-    &:not(:disabled):not(:checked):hover:after {
-        border: 1.2px solid $Blue-500;
+    &:disabled:before {
+        color: $Black-900;
+        border: 1.2px solid $Blue-400;
+        border-radius: 50%;
+        background-color: $Blue-50;
+        transition: none !important;
+    }
+
+    &:not(:disabled):not(:checked):hover:after,
+    &:not(:disabled):checked:hover:after {
+        border: 2px solid $Blue-500;
         border-top: none !important;
         border-right: none !important;
     }
+
+    &:checked:hover ~ .control-label,
+    &:not(:checked):hover ~ .control-label {
+        color: $Blue-400 !important;
+        font-weight: 400 !important;
+    }
+
+    &:disabled:checked .control-label,
+    &:disabled:not(:checked) ~ .control-label {
+        color: $Black-400 !important;
+        font-weight: 400 !important;
+    }
+
+    &:not(:disabled):hover ~ .control-label,
+    &:not(:disabled):checked ~ .control-label {
+        color: $Blue-500 !important;
+        font-weight: 500 !important;
+    }
 }
+
+
