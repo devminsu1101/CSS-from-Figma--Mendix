@@ -1,6 +1,89 @@
-@import "../custom-variables.scss"
+@import "../custom-variables.scss";
+@import "./Buttons.scss";
 
-// merge exercise
-// merge exercise
-// merge exercise
-// merge exercise
+// modal.scss 수정 (02.09.) 
+
+// New Example Data 를 눌렀을 때 나오는 Confirmation 과 
+// Data grid 내 한 Object를 delete 할 때 나오는 Confirmation 의 구조가 달라 
+// 두 가지의 경우에 대해서 modal-dialog 상태를 지정함 
+// 1. 버튼 위치를 flex-end 로 오른쪽 정렬한 것 
+// 2. 버튼의 속성을 기존 정의했던 .primary 와 .border-info 를 따르게 한 것
+// 3. 버튼 내 ::before 속성을 활용해 아이콘 삽입 (유니코드 활용) 
+
+.modal-dialog { 
+    .modal-content {
+        border : 1px solid $Blue-200; 
+        // border-radius : 16px;
+        box-shadow: 0, 4px, 12px, $Red-500; 
+
+        .modal-header {
+            h4 {
+                color : $Blue-500;
+
+                // icon
+                &::before {
+                    content: "\2714";
+                    margin-right: 8px;
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+        }
+
+        .modal-footer {
+            .btn.btn-primary::before, 
+            .btn::before {
+                margin-right: 8px;
+                width: 20px;
+                height: 20px;
+            }
+
+            .btn.btn-primary {
+                @extend .primary; 
+                &::before {
+                    // margin-right: 8px;
+                    content: '\25CB';
+                }
+            }
+
+            .btn {
+                @extend .border-info; 
+                &::before {
+                    // margin-right: 8px;
+                    content: '\2716';
+                }
+            }
+        }
+    }
+}
+
+.mx-window {
+    .mx-dataview-controls {
+        display: flex;
+        justify-content: flex-end;
+
+        // icon commons
+        .mx-name-actionButton1::before, 
+        .mx-name-actionButton2::before {
+            margin-right: 8px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .mx-name-actionButton1 {
+            @extend .primary; 
+
+            &::before {
+                content: "\25CB";
+            }
+        }
+
+        .mx-name-actionButton2 {
+            @extend .border-info;
+            
+            &::before {
+                content: "\2716";
+            }
+        }
+    }
+}

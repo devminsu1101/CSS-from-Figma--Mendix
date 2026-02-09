@@ -25810,19 +25810,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   opacity: 0.6;
 }
 
-.primary {
+.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
   background-color: #006ECD;
 }
-.primary, .primary:hover, .primary:disabled, .primary:active, .primary:focus {
+.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .primary:hover, .primary:disabled, .primary:active, .primary:focus {
   color: #FFFFFF;
 }
-.primary:hover {
+.primary:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
   background-color: #0058A5;
 }
-.primary:disabled {
+.primary:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
   background-color: #BFCCD4;
 }
-.primary:active, .primary:focus {
+.primary:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .primary:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
   background-color: #0058A5;
 }
 
@@ -25847,22 +25847,22 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #0058A5;
 }
 
-.border-info {
+.border-info, .mx-window .mx-dataview-controls .mx-name-actionButton2, .modal-dialog .modal-content .modal-footer .btn {
   border-color: #BFCCD4;
   background-color: #FFFFFF;
   color: #171A1C;
 }
-.border-info:hover {
+.border-info:hover, .mx-window .mx-dataview-controls .mx-name-actionButton2:hover, .modal-dialog .modal-content .modal-footer .btn:hover {
   border-color: #0058A5;
   background-color: #ECF1F4;
   color: #0058A5;
 }
-.border-info:disabled {
+.border-info:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton2:disabled, .modal-dialog .modal-content .modal-footer .btn:disabled {
   border-color: #CDD7DD;
   background-color: #E3E9ED;
   color: #9EACB4;
 }
-.border-info:active, .border-info:focus {
+.border-info:active, .mx-window .mx-dataview-controls .mx-name-actionButton2:active, .modal-dialog .modal-content .modal-footer .btn:active, .border-info:focus, .mx-window .mx-dataview-controls .mx-name-actionButton2:focus, .modal-dialog .modal-content .modal-footer .btn:focus {
   border-color: #0058A5;
   background-color: #ECF1F4;
   color: #0058A5;
@@ -25908,6 +25908,412 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-color: #EF151E;
   background-color: #FFF4F5;
   color: #EF151E;
+}
+
+.cus-radio .radio {
+  gap: 4px;
+  padding: 4px 8px 4px 4px;
+  border-radius: 4px;
+  margin: 0 !important;
+  min-height: unset;
+}
+.cus-radio .radio:hover input:not(:checked):after {
+  background-color: #006ECD;
+}
+
+.cus-radio .mx-radiogroup {
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cus-radio .radio label {
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: #879299;
+  font-weight: 400 !important;
+}
+
+.cus-radio .radio input + label {
+  margin-left: 0;
+}
+
+.cus-radio .radio input {
+  width: 14px;
+  height: 14px;
+  color: #879299;
+  margin-right: 0;
+}
+.cus-radio .radio input:focus {
+  outline: none;
+  outline-offset: 0px;
+}
+.cus-radio .radio input:before {
+  transition: none;
+  border: 1px solid #171A1C;
+}
+.cus-radio .radio input:after {
+  width: 8.3740234375px;
+  height: 8.3740234375px;
+  background-color: #006ECD;
+}
+.cus-radio .radio input:hover:before {
+  border: 1px solid #006ECD;
+}
+.cus-radio .radio input:hover ~ .radio {
+  background-color: #F6F9FB;
+}
+.cus-radio .radio input:checked:before {
+  border-color: #006ECD;
+}
+.cus-radio .radio input:checked ~ label, .cus-radio .radio input:hover ~ label {
+  color: #006ECD;
+  font-weight: 500 !important;
+}
+
+.cus-radio .radio input:disabled:before {
+  border: 1px solid #BFCCD4;
+  width: 100%;
+  height: 100%;
+  background-color: #F6F9FB;
+}
+.cus-radio .radio input:disabled ~ label {
+  color: #BFCCD4;
+}
+.cus-radio .radio input:disabled:checked ~ label, .cus-radio .radio input:disabled:hover ~ label {
+  color: #BFCCD4;
+}
+
+.cus-checkbox {
+  width: 100%;
+  margin: 0;
+  padding: 5px 8px 5px 5px;
+}
+
+.cus-checkbox {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.cus-checkbox div {
+  gap: 9px;
+  padding: 0 !important;
+  margin: 0;
+}
+
+.cus-checkbox input:before {
+  color: #171A1C;
+  border: 1.2px solid #171A1C;
+  border-radius: 50%;
+  background-color: white;
+  transition: none !important;
+}
+.cus-checkbox input:after {
+  transform: rotate(-45deg);
+  border: 2px solid #006ECD;
+  border-top: none;
+  border-right: none;
+  transition: none !important;
+}
+.cus-checkbox input:hover:after {
+  border: 2px solid #006ECD;
+}
+.cus-checkbox input:checked:before {
+  background-color: white;
+  border: 1.2px solid #006ECD;
+}
+.cus-checkbox input:hover:before {
+  border: 1.2px solid #006ECD;
+}
+.cus-checkbox input:disabled:before {
+  color: #171A1C;
+  border: 1.2px solid #BFCCD4;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  transition: none !important;
+}
+.cus-checkbox input:not(:disabled):not(:checked):hover:after, .cus-checkbox input:not(:disabled):checked:hover:after {
+  border: 2px solid #006ECD;
+  border-top: none !important;
+  border-right: none !important;
+}
+.cus-checkbox input:checked:hover ~ .control-label, .cus-checkbox input:not(:checked):hover ~ .control-label {
+  color: #BFCCD4 !important;
+  font-weight: 400 !important;
+}
+.cus-checkbox input:disabled:checked .control-label, .cus-checkbox input:disabled:not(:checked) ~ .control-label {
+  color: #BFCCD4 !important;
+  font-weight: 400 !important;
+}
+.cus-checkbox input:not(:disabled):hover ~ .control-label, .cus-checkbox input:not(:disabled):checked ~ .control-label {
+  color: #006ECD !important;
+  font-weight: 500 !important;
+}
+
+.cus-checkbox .control-label {
+  margin: 0 !important;
+  font-weight: 400 !important;
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: #879299 !important;
+  line-height: 1 !important;
+}
+
+.cus-switch.form-group {
+  flex-direction: row !important;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.cus-switch .control-label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1;
+  margin-bottom: 0;
+  color: #171A1C;
+}
+
+.cus-switch .widget-switch-btn.left,
+.cus-switch .widget-switch-btn.right {
+  width: 16px;
+  height: 16px;
+}
+
+.cus-switch .widget-switch-btn.left {
+  left: 2px !important;
+}
+
+.cus-switch .widget-switch-btn.right {
+  left: 18px !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper {
+  width: 36px;
+  height: 20px;
+  background-color: #BFCCD4 !important;
+}
+.cus-switch .widget-switch-btn-wrapper.checked {
+  background-color: #006ECD !important;
+  border-color: #006ECD !important;
+  box-shadow: inset 0 0 0 16px #006ECD !important;
+}
+.cus-switch .widget-switch-btn-wrapper:focus {
+  outline: none !important;
+}
+
+.cus-switch .widget-switch-btn-wrapper .widget-switch-btn {
+  top: 2px;
+}
+
+.cus-switch:has(.widget-switch-btn-wrapper.disabled) .control-label {
+  color: #9EACB4;
+}
+
+/* custom Menu */
+.cus-menu {
+  /* 전체 사이드 메뉴 컨테이너 */
+  background-color: #FFFFFF;
+  /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
+  font-weight: 800;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a:hover {
+  color: #171A1C;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a.active {
+  color: #0058A5;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox {
+  font-weight: 700;
+  display: flex;
+  position: relative;
+  padding-right: 40px !important;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox.active {
+  color: #006ECD;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0 {
+  font-weight: 600;
+  padding-right: 40px !important;
+  padding-left: 20px;
+  color: #879299;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0::before {
+  content: "•";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover, .cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover::before, .cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active::before {
+  content: "➜";
+}
+.cus-menu .caret {
+  display: none;
+}
+.cus-menu .mx-icon-lined.mx-icon-chevron-down {
+  display: flex !important;
+  position: absolute;
+  transform: translateY(30%);
+  left: 80%;
+}
+.cus-menu:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+  color: #BFCCD4;
+  background-color: #FFFFFF;
+}
+
+.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
+  background-color: #006ECD;
+}
+.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .primary:hover, .primary:disabled, .primary:active, .primary:focus {
+  color: #FFFFFF;
+}
+.primary:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+  background-color: #0058A5;
+}
+.primary:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
+  background-color: #BFCCD4;
+}
+.primary:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .primary:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
+  background-color: #0058A5;
+}
+
+.border-blue {
+  border-color: #71BDFF;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+.border-blue:hover {
+  border-color: #0058A5;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+.border-blue:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-blue:active, .border-blue:focus {
+  border-color: #71BDFF;
+  background-color: #B7DEFF;
+  color: #0058A5;
+}
+
+.border-info, .mx-window .mx-dataview-controls .mx-name-actionButton2, .modal-dialog .modal-content .modal-footer .btn {
+  border-color: #BFCCD4;
+  background-color: #FFFFFF;
+  color: #171A1C;
+}
+.border-info:hover, .mx-window .mx-dataview-controls .mx-name-actionButton2:hover, .modal-dialog .modal-content .modal-footer .btn:hover {
+  border-color: #0058A5;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+.border-info:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton2:disabled, .modal-dialog .modal-content .modal-footer .btn:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-info:active, .mx-window .mx-dataview-controls .mx-name-actionButton2:active, .modal-dialog .modal-content .modal-footer .btn:active, .border-info:focus, .mx-window .mx-dataview-controls .mx-name-actionButton2:focus, .modal-dialog .modal-content .modal-footer .btn:focus {
+  border-color: #0058A5;
+  background-color: #ECF1F4;
+  color: #0058A5;
+}
+
+.border-gray {
+  border-color: #BFCCD4;
+  background-color: #F6F9FB;
+  color: #171A1C;
+}
+.border-gray:hover {
+  border-color: #006ECD;
+  background-color: #ECF1F4;
+  color: #171A1C;
+}
+.border-gray:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-gray:active, .border-gray:focus {
+  border-color: #BFCCD4;
+  background-color: #F6F9FB;
+  color: #171A1C;
+}
+
+.border-red {
+  border-color: #FF6A70;
+  background-color: #FFF4F5;
+  color: #FF3840;
+}
+.border-red:hover {
+  border-color: #FF3840;
+  background-color: #FFEDEE;
+  color: #EF151E;
+}
+.border-red:disabled {
+  border-color: #CDD7DD;
+  background-color: #E3E9ED;
+  color: #9EACB4;
+}
+.border-red:active, .border-red:focus {
+  border-color: #EF151E;
+  background-color: #FFF4F5;
+  color: #EF151E;
+}
+
+.modal-dialog .modal-content {
+  border: 1px solid #B7DEFF;
+  box-shadow: 0, 4px, 12px, #EF151E;
+}
+.modal-dialog .modal-content .modal-header h4 {
+  color: #006ECD;
+}
+.modal-dialog .modal-content .modal-header h4::before {
+  content: "✔";
+  margin-right: 8px;
+  width: 20px;
+  height: 20px;
+}
+.modal-dialog .modal-content .modal-footer .btn.btn-primary::before,
+.modal-dialog .modal-content .modal-footer .btn::before {
+  margin-right: 8px;
+  width: 20px;
+  height: 20px;
+}
+.modal-dialog .modal-content .modal-footer .btn.btn-primary::before {
+  content: "○";
+}
+.modal-dialog .modal-content .modal-footer .btn::before {
+  content: "✖";
+}
+
+.mx-window .mx-dataview-controls {
+  display: flex;
+  justify-content: flex-end;
+}
+.mx-window .mx-dataview-controls .mx-name-actionButton1::before,
+.mx-window .mx-dataview-controls .mx-name-actionButton2::before {
+  margin-right: 8px;
+  width: 20px;
+  height: 20px;
+}
+.mx-window .mx-dataview-controls .mx-name-actionButton1::before {
+  content: "○";
+}
+.mx-window .mx-dataview-controls .mx-name-actionButton2::before {
+  content: "✖";
 }
 
 /* custom Menu */
