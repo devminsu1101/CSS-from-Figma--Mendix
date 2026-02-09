@@ -25954,6 +25954,72 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #EF151E;
 }
 
+/* custom Menu */
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
+  color: #72797E;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a:hover {
+  color: #171A1C;
+}
+.cus-menu .mx-navigationtree .navbar-inner > ul > li > a.active {
+  color: #0058A5;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox {
+  display: flex;
+  position: relative;
+  padding-right: 40px !important;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0.dropbox.active {
+  color: #006ECD;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0 {
+  padding-right: 40px !important;
+  padding-left: 20px;
+  color: #879299;
+  background-color: #FFFFFF;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0::before {
+  content: "•";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0:hover::before {
+  content: "➜";
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-menu .mx-navigationtree li.mx-navigationtree-has-items > ul li a.mx-name-navigationTree1-1-0-0.active::before {
+  content: "➜";
+}
+.cus-menu .caret {
+  display: none;
+}
+.cus-menu .mx-icon-lined.mx-icon-chevron-down::before {
+  display: flex !important;
+  position: absolute;
+  transform: translateY(30%);
+  left: 80%;
+}
+.cus-menu:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+  color: #BFCCD4;
+  background-color: #FFFFFF;
+  border-radius: 4px;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./PretendardVariable.woff2") format("woff2-variations"), url("./PretendardVariable.woff2") format("woff2");
