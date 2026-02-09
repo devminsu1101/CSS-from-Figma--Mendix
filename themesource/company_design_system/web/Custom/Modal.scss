@@ -39,7 +39,7 @@
             }
 
             .btn.btn-primary {
-                @extend .primary; 
+                @extend .default-blue; 
                 &::before {
                     // margin-right: 8px;
                     content: '\25CB';
@@ -75,7 +75,7 @@
         }
 
         .mx-name-actionButton1 {
-            @extend .primary; 
+            @extend .default-blue; 
 
             &::before {
                 content: "\25CB";
