@@ -25810,19 +25810,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   opacity: 0.6;
 }
 
-.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
   background-color: #006ECD;
 }
-.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .primary:hover, .primary:disabled, .primary:active, .primary:focus {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .default-blue:hover, .default-blue:disabled, .default-blue:active, .default-blue:focus {
   color: #FFFFFF;
 }
-.primary:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+.default-blue:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
   background-color: #0058A5;
 }
-.primary:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
+.default-blue:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
   background-color: #BFCCD4;
 }
-.primary:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .primary:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
+.default-blue:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .default-blue:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
   background-color: #0058A5;
 }
 
@@ -26108,6 +26108,406 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #9EACB4;
 }
 
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+  display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.breadcrumb-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-01 span {
+  color: #72797E;
+}
+
+.breadcrumb-02 span {
+  color: #0058A5;
+}
+
+.breadcrumb-03 span {
+  color: #0058A5;
+}
+
+.number-tag-01,
+.number-tag-02,
+.number-tag-03 {
+  display: inline-block;
+}
+
+.number-tag-01 div,
+.number-tag-02 div,
+.number-tag-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-01 div span,
+.number-tag-02 div span,
+.number-tag-03 div span {
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-left: -0.6px;
+  color: #BFCCD4;
+}
+
+.number-tag-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-01 div span {
+  color: #BFCCD4;
+}
+
+.number-tag-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.number-tag-02 div span {
+  color: #0058A5;
+}
+
+.number-tag-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.number-tag-03 div span {
+  color: #006ECD;
+}
+
+.number-tag-with-text-01,
+.number-tag-with-text-02,
+.number-tag-with-text-03 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.number-tag-with-text-01 div:nth-child(1),
+.number-tag-with-text-02 div:nth-child(1),
+.number-tag-with-text-03 div:nth-child(1) {
+  display: inline-block;
+}
+
+.number-tag-with-text-01 div:nth-child(1) div,
+.number-tag-with-text-02 div:nth-child(1) div,
+.number-tag-with-text-03 div:nth-child(1) div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-with-text-01 span,
+.number-tag-with-text-02 span,
+.number-tag-with-text-03 span {
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-left: -0.6px;
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-01 label,
+.number-tag-with-text-02 label,
+.number-tag-with-text-03 label {
+  margin-bottom: 0px !important;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1 !important;
+  letter-spacing: 0;
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-01 div:nth-child(1) div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-with-text-01 span {
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-01 label {
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-02 div:nth-child(1) div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.number-tag-with-text-02 span {
+  color: #0058A5;
+}
+
+.number-tag-with-text-02 label {
+  color: #0058A5;
+}
+
+.number-tag-with-text-03 div:nth-child(1) div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.number-tag-with-text-03 span {
+  color: #006ECD;
+}
+
+.number-tag-with-text-03 label {
+  color: #006ECD;
+}
+
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+  display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.breadcrumb-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-01 span {
+  color: #72797E;
+}
+
+.breadcrumb-02 span {
+  color: #0058A5;
+}
+
+.breadcrumb-03 span {
+  color: #0058A5;
+}
+
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+  display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+.breadcrumb-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-01 span {
+  color: #72797E;
+}
+
+.breadcrumb-02 span {
+  color: #0058A5;
+}
+
+.breadcrumb-03 span {
+  color: #0058A5;
+}
+
+.breadcrumb-with-icon-01,
+.breadcrumb-with-icon-02,
+.breadcrumb-with-icon-03 {
+  display: inline-block;
+}
+
+.breadcrumb-with-icon-01 > div,
+.breadcrumb-with-icon-02 > div,
+.breadcrumb-with-icon-03 > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 30px;
+  padding: 5px 10px 5px 5px;
+}
+
+.breadcrumb-with-icon-01 > div > div,
+.breadcrumb-with-icon-02 > div > div,
+.breadcrumb-with-icon-03 > div > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-with-icon-01 span,
+.breadcrumb-with-icon-02 span,
+.breadcrumb-with-icon-03 span {
+  width: 6px;
+  height: 3px;
+  transform: rotate(-45deg);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-use-select: none;
+  user-select: none;
+}
+
+.breadcrumb-with-icon-01 label,
+.breadcrumb-with-icon-02 label,
+.breadcrumb-with-icon-03 label {
+  margin-bottom: 0px !important;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1 !important;
+  letter-spacing: 0;
+}
+
+.breadcrumb-with-icon-01 > div,
+.breadcrumb-with-icon-01 > div > div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.breadcrumb-with-icon-01 span {
+  border: 1.5px solid #BFCCD4;
+  border-top: none;
+  border-right: none;
+}
+
+.breadcrumb-with-icon-01 label {
+  color: #72797E;
+}
+
+.breadcrumb-with-icon-02 > div,
+.breadcrumb-with-icon-02 > div > div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.breadcrumb-with-icon-02 span {
+  border: 1.5px solid #0058A5;
+  border-top: none;
+  border-right: none;
+}
+
+.breadcrumb-with-icon-02 label {
+  color: #0058A5;
+}
+
+.breadcrumb-with-icon-03 > div,
+.breadcrumb-with-icon-03 > div > div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.breadcrumb-with-icon-03 span {
+  border: 1.5px solid #006ECD;
+  border-top: none;
+  border-right: none;
+}
+
+.breadcrumb-with-icon-03 label {
+  color: #006ECD;
+}
+
 /* custom Menu */
 .cus-menu {
   /* 전체 사이드 메뉴 컨테이너 */
@@ -26173,19 +26573,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   background-color: #FFFFFF;
 }
 
-.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
   background-color: #006ECD;
 }
-.primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .primary:hover, .primary:disabled, .primary:active, .primary:focus {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .default-blue:hover, .default-blue:disabled, .default-blue:active, .default-blue:focus {
   color: #FFFFFF;
 }
-.primary:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+.default-blue:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
   background-color: #0058A5;
 }
-.primary:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
+.default-blue:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
   background-color: #BFCCD4;
 }
-.primary:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .primary:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
+.default-blue:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .default-blue:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
   background-color: #0058A5;
 }
 
@@ -26328,18 +26728,18 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   padding-block: 12px;
 }
 
-.primary, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .mx-window .mx-dataview-controls .mx-name-actionButton1 {
+.primary {
   color: #171A1C;
 }
-.primary tr:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary tr:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1 tr:hover {
+.primary tr:hover {
   background-color: inherit;
   color: inherit;
 }
-.primary td, .modal-dialog .modal-content .modal-footer .btn.btn-primary td, .mx-window .mx-dataview-controls .mx-name-actionButton1 td {
+.primary td {
   border-bottom: 1px solid;
   border-right: 1px solid;
 }
-.primary td span, .modal-dialog .modal-content .modal-footer .btn.btn-primary td span, .mx-window .mx-dataview-controls .mx-name-actionButton1 td span {
+.primary td span {
   display: flex;
   justify-content: center;
   padding-block: 4px;
