@@ -1,0 +1,93 @@
+@import '../custom-variables.scss';
+
+// reset 
+
+
+// custom 
+
+.table-caption {
+    display: flex;
+    flex-direction: column;
+    padding-block: 12px;
+}
+
+.primary {
+
+    tr:hover {
+        background-color: inherit ;
+        color: inherit ;
+    }
+
+    color : $Black-900;
+
+    td {
+        border-bottom : 1px solid; 
+        border-right: 1px solid;
+
+        span {
+            display: flex;
+            justify-content: center;
+            padding-block: 4px;
+            padding-inline: 12px;
+        }
+    }
+}
+
+.header {
+    background-color: $Black-200;
+    font-weight: 600;
+    font-size: 112%; // +12%p
+
+    &:hover {
+        background-color: $Black-200 ;
+        color: $Black-900;
+    }
+
+    td {
+        border-color: $Black-300;
+    } 
+}
+
+.sub-header {
+    background-color: $Black-100;
+    font-weight: 500;
+
+    &:hover {
+        background-color: $Black-100 ;
+        color: $Black-900;
+    }
+
+    td {
+        border-color: $Black-250;
+    }
+}
+
+.item {
+    background-color: $white;
+    font-weight: 400;
+
+    &:hover {
+        background-color: $white ;
+        color: $Black-900;
+    }
+
+    td {
+        border-color: $Black-250;
+
+        &:hover {
+            background-color: $Black-100;
+            font-weight: 500;
+            color : $Black-900;
+        }
+    }   
+}
+
+.focus-blue {
+    background-color: $Blue-50;
+    color: $Blue-600;
+}
+
+.focus-red {
+    background-color: $Red-50;
+    color: $Red-500;
+}
