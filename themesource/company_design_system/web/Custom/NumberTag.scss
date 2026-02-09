@@ -1,0 +1,73 @@
+@import "Breadcrumb.scss";
+@import '../custom-variables.scss';
+
+// Only Number Tag
+// 0. default
+@mixin numberTag__container {
+    display: inline-block;
+}
+
+@mixin numberTag__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    @include back-border-color($Black-50, $Black-400);
+}
+
+@mixin numberTag__number {
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1;
+    margin-left: -0.6px;
+    color: $Black-400;
+}
+
+.number-tag-01,
+.number-tag-02,
+.number-tag-03 {
+    @include numberTag__container;
+}
+
+.number-tag-01 div,
+.number-tag-02 div,
+.number-tag-03 div {
+    @include numberTag__wrapper;
+}
+
+.number-tag-01 div span,
+.number-tag-02 div span,
+.number-tag-03 div span {
+    @include numberTag__number;
+}
+
+// 1. number-tag-01: gray
+.number-tag-01 div {
+    @include back-border-color($Black-50, $Black-400);
+}
+
+.number-tag-01 div span {
+    color: $Black-400;
+}
+
+// 2. number-tag-02: blue
+.number-tag-02 div {
+    @include back-border-color($Blue-50, $Blue-600);
+}
+
+.number-tag-02 div span {
+    color: $Blue-600;
+}
+
+// 3. number-tag-03: dark blue
+.number-tag-03 div {
+    @include back-border-color($Blue-70, $Blue-500);
+}
+
+.number-tag-03 div span {
+    color:  $Blue-500;
+}
+

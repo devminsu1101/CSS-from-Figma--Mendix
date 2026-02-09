@@ -5,6 +5,7 @@ $white : #FFFFFF;
 
 // Blue 
 $Blue-50 : #F6F9FB;
+$Blue-70 : #ECF4FF;
 $Blue-100 : #ECF1F4;
 $Blue-200 : #B7DEFF;
 $Blue-300 : #71BDFF;
@@ -36,3 +37,9 @@ $Black_600: #879299;
 $Black_700: #72797E;
 // $Black-800 : #BFCCD4;
 $Black-900 : #171A1C;
+
+// function
+@mixin back-border-color($backColor, $borderColor) {
+    background-color: $backColor;
+    border: 1px solid $borderColor;
+}
