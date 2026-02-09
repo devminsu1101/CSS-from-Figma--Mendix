@@ -17,15 +17,6 @@
     margin: 0;
 }
 
-.cus-checkbox .control-label {
-    margin: 0 !important;
-    font-weight: 400 !important;
-    font-size: 15px;
-    letter-spacing: -2%;
-    color: $Black-600 !important;
-    line-height: 1 !important;
-}
-
 .cus-checkbox input{
     &:before {
         color: $Black-900;
@@ -89,6 +80,15 @@
         color: $Blue-500 !important;
         font-weight: 500 !important;
     }
+}
+
+.cus-checkbox .control-label {
+    margin: 0 !important;
+    font-weight: 400 !important;
+    font-size: 15px;
+    letter-spacing: -2%;
+    color: $Black-600 !important;
+    line-height: 1 !important;
 }
 
 

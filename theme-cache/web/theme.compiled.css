@@ -26042,15 +26042,6 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   margin: 0;
 }
 
-.cus-checkbox .control-label {
-  margin: 0 !important;
-  font-weight: 400 !important;
-  font-size: 15px;
-  letter-spacing: -2%;
-  color: #879299 !important;
-  line-height: 1 !important;
-}
-
 .cus-checkbox input:before {
   color: #171A1C;
   border: 1.2px solid #171A1C;
@@ -26100,10 +26091,18 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   font-weight: 500 !important;
 }
 
+.cus-checkbox .control-label {
+  margin: 0 !important;
+  font-weight: 400 !important;
+  font-size: 15px;
+  letter-spacing: -2%;
+  color: #879299 !important;
+  line-height: 1 !important;
+}
+
 .cus-switch.form-group {
   flex-direction: row !important;
   align-items: center;
-  gap: 36px;
   margin-bottom: 0;
 }
 
@@ -26145,6 +26144,10 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 
 .cus-switch .widget-switch-btn-wrapper .widget-switch-btn {
   top: 2px;
+}
+
+.cus-switch:has(.widget-switch-btn-wrapper.disabled) .control-label {
+  color: #9EACB4;
 }
 
 /* custom Menu */

@@ -3,7 +3,6 @@
 .cus-switch.form-group {
     flex-direction:  row !important;
     align-items: center;
-    gap: 36px;
     margin-bottom: 0;
 }
 
@@ -47,4 +46,8 @@
 
 .cus-switch .widget-switch-btn-wrapper .widget-switch-btn {
     top: 2px;
+}
+
+.cus-switch:has(.widget-switch-btn-wrapper.disabled) .control-label {
+   color: $Black_500;
 }
