@@ -1,0 +1,79 @@
+@import '../custom-variables.scss';
+
+// Number With Tag
+// 0. default
+.number-tag-with-text-01,
+.number-tag-with-text-02,
+.number-tag-with-text-03 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.number-tag-with-text-01 div:nth-child(1),
+.number-tag-with-text-02 div:nth-child(1),
+.number-tag-with-text-03 div:nth-child(1){
+    @include numberTag__container
+}
+
+.number-tag-with-text-01 div:nth-child(1) div,
+.number-tag-with-text-02 div:nth-child(1) div,
+.number-tag-with-text-03 div:nth-child(1) div {
+    @include numberTag__wrapper;
+}
+
+.number-tag-with-text-01 span,
+.number-tag-with-text-02 span,
+.number-tag-with-text-03 span{
+    @include numberTag__number;
+}
+
+.number-tag-with-text-01 label,
+.number-tag-with-text-02 label,
+.number-tag-with-text-03 label {
+    margin-bottom: 0px !important;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 1 !important;
+    letter-spacing: 0;
+    color: $Black-400;
+}
+
+// 1. number-tag-with-text-01: gray
+.number-tag-with-text-01 div:nth-child(1) div {
+    @include numberTagColor($Black-50, $Black-400);
+}
+
+.number-tag-with-text-01 span {
+    color: $Black-400;
+}
+
+.number-tag-with-text-01 label {
+    color: $Black-400;
+}
+
+// 2. number-tag-with-text-02: dark blue
+.number-tag-with-text-02 div:nth-child(1) div {
+    @include numberTagColor($Blue-50, $Blue-600);
+}
+
+.number-tag-with-text-02 span {
+    color: $Blue-600;
+}
+
+.number-tag-with-text-02 label {
+    color: $Blue-600;
+}
+
+// 3. number-tag-with-text-03: blue
+.number-tag-with-text-03 div:nth-child(1) div {
+    @include numberTagColor($Blue-70, $Blue-500);
+}
+
+.number-tag-with-text-03 span {
+    color: $Blue-500;
+}
+
+.number-tag-with-text-03 label {
+    color: $Blue-500;
+}

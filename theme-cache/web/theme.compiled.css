@@ -26152,6 +26152,151 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #9EACB4;
 }
 
+.number-tag-01,
+.number-tag-02,
+.number-tag-03 {
+  display: inline-block;
+}
+
+.number-tag-01 div,
+.number-tag-02 div,
+.number-tag-03 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-01 div span,
+.number-tag-02 div span,
+.number-tag-03 div span {
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-left: -0.6px;
+  color: #BFCCD4;
+}
+
+.number-tag-01 div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-01 div span {
+  color: #BFCCD4;
+}
+
+.number-tag-02 div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.number-tag-02 div span {
+  color: #0058A5;
+}
+
+.number-tag-03 div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.number-tag-03 div span {
+  color: #006ECD;
+}
+
+.number-tag-with-text-01,
+.number-tag-with-text-02,
+.number-tag-with-text-03 {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.number-tag-with-text-01 div:nth-child(1),
+.number-tag-with-text-02 div:nth-child(1),
+.number-tag-with-text-03 div:nth-child(1) {
+  display: inline-block;
+}
+
+.number-tag-with-text-01 div:nth-child(1) div,
+.number-tag-with-text-02 div:nth-child(1) div,
+.number-tag-with-text-03 div:nth-child(1) div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-with-text-01 span,
+.number-tag-with-text-02 span,
+.number-tag-with-text-03 span {
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-left: -0.6px;
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-01 label,
+.number-tag-with-text-02 label,
+.number-tag-with-text-03 label {
+  margin-bottom: 0px !important;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1 !important;
+  letter-spacing: 0;
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-01 div:nth-child(1) div {
+  background-color: #F6F9FB;
+  border: 1px solid #BFCCD4;
+}
+
+.number-tag-with-text-01 span {
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-01 label {
+  color: #BFCCD4;
+}
+
+.number-tag-with-text-02 div:nth-child(1) div {
+  background-color: #F6F9FB;
+  border: 1px solid #0058A5;
+}
+
+.number-tag-with-text-02 span {
+  color: #0058A5;
+}
+
+.number-tag-with-text-02 label {
+  color: #0058A5;
+}
+
+.number-tag-with-text-03 div:nth-child(1) div {
+  background-color: #ECF4FF;
+  border: 1px solid #006ECD;
+}
+
+.number-tag-with-text-03 span {
+  color: #006ECD;
+}
+
+.number-tag-with-text-03 label {
+  color: #006ECD;
+}
+
 /* custom Menu */
 .cus-menu .mx-navigationtree .navbar-inner > ul > li > a {
   color: #72797E;
