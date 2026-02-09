@@ -9,6 +9,7 @@
         &:hover{color: $Black_900;}
         &.active{color: $Blue_600;}
     }
+
     .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
         display: flex;
         position: relative;
@@ -18,6 +19,7 @@
         &:hover{color: $Blue_500; background-color: $Blue_100;}
         &.active{color: $Blue_500;}
     }
+
     .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
         // display: flex;
         // position: relative;
@@ -40,6 +42,7 @@
         transform: translateY(30%);
         left: 80%;
     }
+    
     &:disabled{
         cursor: not-allowed !important;
         pointer-events: none !important;
@@ -48,9 +51,3 @@
         border-radius: 4px;
     }
 }
-
-    // .Asset-Menu-disable{
-    //     .mx-navigationtree .navbar-inner > ul > li >a{
-            
-    //     }
-    // }
