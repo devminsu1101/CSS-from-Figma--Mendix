@@ -2,41 +2,56 @@
 
 /* custom Menu */
 .cus-menu{
+    /* 전체 사이드 메뉴 컨테이너 */
+    background-color: $white;
+    
     .mx-navigationtree .navbar-inner > ul > li >a{
+    // .first{
+        font-weight: 800;
         color: $Black_700;
         background-color: $white;
-        border-radius: 4px;
         &:hover{color: $Black_900;}
         &.active{color: $Blue_600;}
     }
 
     .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
+    // .second{
+        font-weight: 700;
         display: flex;
         position: relative;
         padding-right: 40px !important;
         color: $Black_700;
         background-color: $white;
-        &:hover{color: $Blue_500; background-color: $Blue_100;}
+        &:hover{
+            color: $Blue_500; 
+            background-color: $Blue_100;
+            }
         &.active{color: $Blue_500;}
     }
 
     .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
+    // .third {
         // display: flex;
         // position: relative;
+        font-weight: 600;
         padding-right: 40px !important;
         padding-left: 20px;
         color: $Black_600;
         background-color: $white;
         &::before{content: "•";}
-        &:hover{color: $Blue_500; background-color: $Blue_100; &::before{content:"➜";}}
-        &.active{color: $Blue_500; background-color: $Blue_100;&::before{content:"➜";}}
+        &:hover, &.active{
+            color: $Blue_500;
+            background-color: $Blue_100; 
+            &::before{content:"➜";}
+            }
+
     }
 
     .caret{
         display: none;
     }
-
-    .mx-icon-lined.mx-icon-chevron-down::before{
+    /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
+    .mx-icon-lined.mx-icon-chevron-down{
         display: flex !important;
         position: absolute;
         transform: translateY(30%);
@@ -48,6 +63,66 @@
         pointer-events: none !important;
         color: $Black_400;
         background-color: $white;
-        border-radius: 4px;
+    }
+}
+
+
+@mixin first{
+    font-weight: 800;
+    color: $Black_700;
+    background-color: $white;
+
+    &:hover{
+        color: $Black_900;
+        background-color: $Blue-100;
+    }
+
+    &.active, 
+    &:focus {
+        color: $Blue_600;
+        background-color: $white;
+    }
+}
+
+// .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
+@mixin second{
+    font-weight: 700;
+    display: flex;
+    position: relative;
+    padding-right: 40px !important;
+    color: $Black_700;
+    background-color: $white;
+
+    &:hover{
+        color: $Blue_500; 
+        background-color: $Blue_100;
+    }
+
+    &.active, 
+    &:focus 
+    {
+        color: $Blue_500;
+    }
+}
+
+// .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
+@mixin third {
+    // display: flex;
+    // position: relative;
+    font-weight: 600;
+    padding-right: 40px !important;
+    padding-left: 20px;
+    color: $Black_600;
+    background-color: $white;
+
+    &::before{
+        content: "•";
+    }
+
+    &:hover, 
+    &.active {
+        color: $Blue_500;
+        background-color: $Blue_100; 
+        &::before{content:"➜";}
     }
 }

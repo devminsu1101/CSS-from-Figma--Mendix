@@ -28,6 +28,7 @@
     width: 10px;
     height: 10px;
     transform: rotate(45deg);
+    transition: transform 0.5s;
 }
 
 .cus-menu-button__container.active{

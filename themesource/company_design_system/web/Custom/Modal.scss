@@ -1,4 +1,14 @@
 @import "../custom-variables.scss";
+@import "./Buttons.scss";
+
+// modal.scss 수정 (02.09.) 
+
+// New Example Data 를 눌렀을 때 나오는 Confirmation 과 
+// Data grid 내 한 Object를 delete 할 때 나오는 Confirmation 의 구조가 달라 
+// 두 가지의 경우에 대해서 modal-dialog 상태를 지정함 
+// 1. 버튼 위치를 flex-end 로 오른쪽 정렬한 것 
+// 2. 버튼의 속성을 기존 정의했던 .primary 와 .border-info 를 따르게 한 것
+// 3. 버튼 내 ::before 속성을 활용해 아이콘 삽입 (유니코드 활용) 
 
 .modal-dialog { 
     .modal-content {
@@ -8,15 +18,79 @@
 
         .modal-header {
             h4 {
-                color : $Red-500;
+                color : $Blue-500;
+
+                // icon
                 &::before {
-                    content: "";
+                    content: "\2714";
                     margin-right: 8px;
                     width: 20px;
                     height: 20px;
-                    // background-image: url(./images/Xcircle.svg);
-                    background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_5207_601)'%3E%3Cpath d='M12.5 7.50033L7.50002 12.5003M7.50002 7.50033L12.5 12.5003M18.3334 10.0003C18.3334 14.6027 14.6024 18.3337 10 18.3337C5.39765 18.3337 1.66669 14.6027 1.66669 10.0003C1.66669 5.39795 5.39765 1.66699 10 1.66699C14.6024 1.66699 18.3334 5.39795 18.3334 10.0003Z' stroke='%23F02349' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_5207_601'%3E%3Crect width='20' height='20' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
                 }
+            }
+        }
+
+        .modal-footer {
+            .btn.btn-primary::before, 
+            .btn::before {
+                margin-right: 8px;
+                width: 20px;
+                height: 20px;
+            }
+
+            .btn.btn-primary {
+                @extend .default-blue; 
+                &::before {
+                    // margin-right: 8px;
+                    content: '\25CB';
+                };
+
+                &:hover {
+                    color: $white
+                }
+            }
+
+            .btn {
+                @extend .border-info; 
+                &::before {
+                    // margin-right: 8px;
+                    content: '\2716';
+                }
+            }
+        }
+    }
+}
+
+.mx-window {
+    .mx-dataview-controls {
+        display: flex;
+        justify-content: flex-end;
+
+        // icon commons
+        .mx-name-actionButton1::before, 
+        .mx-name-actionButton2::before {
+            margin-right: 8px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .mx-name-actionButton1 {
+            @extend .default-blue; 
+
+            &::before {
+                content: "\25CB";
+            };
+
+            &:hover {
+                color: $white
+            }
+        }
+
+        .mx-name-actionButton2 {
+            @extend .border-info;
+            
+            &::before {
+                content: "\2716";
             }
         }
     }
