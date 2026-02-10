@@ -26573,6 +26573,88 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   background-color: #FFFFFF;
 }
 
+.cus-tree {
+  background-color: #FFFFFF;
+  /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
+}
+.cus-tree .caret {
+  display: none;
+}
+.cus-tree .mx-icon-lined.mx-icon-chevron-down {
+  display: flex !important;
+  position: absolute;
+  transform: translateY(30%);
+  left: 80%;
+}
+.cus-tree:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+  color: #BFCCD4;
+  background-color: #FFFFFF;
+}
+.cus-tree .navbar-inner > ul > li a {
+  font-weight: 800;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-tree .navbar-inner > ul > li a:hover {
+  color: #171A1C;
+  background-color: #ECF1F4;
+}
+.cus-tree .navbar-inner > ul > li a.active, .cus-tree .navbar-inner > ul > li a:focus {
+  color: #0058A5;
+  background-color: #FFFFFF;
+}
+.cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a {
+  font-weight: 700;
+  display: flex;
+  position: relative;
+  padding-right: 40px !important;
+  color: #72797E;
+  background-color: #FFFFFF;
+}
+.cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a:hover {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a.active, .cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a:focus {
+  color: #006ECD;
+}
+.cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a {
+  font-weight: 600;
+  padding-right: 40px !important;
+  padding-left: 20px;
+  color: #879299;
+  background-color: #FFFFFF;
+}
+.cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a::before {
+  content: "•";
+}
+.cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a:hover, .cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a.active {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a:hover::before, .cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a.active::before {
+  content: "➜";
+}
+.cus-tree .navbar-inner > ul > li ul > li ul > li a {
+  font-weight: 600;
+  padding-right: 40px !important;
+  padding-left: 20px;
+  color: #879299;
+  background-color: #FFFFFF;
+}
+.cus-tree .navbar-inner > ul > li ul > li ul > li a::before {
+  content: "•";
+}
+.cus-tree .navbar-inner > ul > li ul > li ul > li a:hover, .cus-tree .navbar-inner > ul > li ul > li ul > li a.active {
+  color: #006ECD;
+  background-color: #ECF1F4;
+}
+.cus-tree .navbar-inner > ul > li ul > li ul > li a:hover::before, .cus-tree .navbar-inner > ul > li ul > li ul > li a.active::before {
+  content: "➜";
+}
+
 .default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
   background-color: #006ECD;
 }
