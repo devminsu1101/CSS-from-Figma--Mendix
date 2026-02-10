@@ -26109,9 +26109,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 
 /* custom input reference selector */
-.cus-input-refselector label::after {
+.cus-input-refselector .control-label::after {
   content: "*";
-  color: #171A1C !important;
+  color: #EF151E !important;
+}
+.cus-input-refselector .control-label {
+  color: #171A1C;
+}
+.cus-input-refselector .control-label:hover {
+  color: #0058A5;
+}
+.cus-input-refselector:hover {
+  border-radius: 4px !important;
+  background-color: #F6F9FB;
 }
 .cus-input-refselector select {
   border-color: #BFCCD4;
@@ -26124,10 +26134,6 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-refselector select:active {
   color: #171A1C;
   border-color: #879299;
-}
-.cus-input-refselector:hover {
-  border-radius: 4px !important;
-  background-color: #F6F9FB;
 }
 .cus-input-refselector:disabled {
   cursor: not-allowed !important;
@@ -26156,32 +26162,47 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-combo .control-label {
   color: #171A1C;
 }
+.cus-input-combo .control-label:hover {
+  color: #0058A5;
+}
+.cus-input-combo.form-group:hover {
+  background-color: #F6F9FB !important;
+}
 .cus-input-combo .widget-combobox-input {
-  border-color: #BFCCD4;
-  border-radius: 4px;
   color: #879299;
 }
-.cus-input-combo .widget-combobox-input:hover {
+.cus-input-combo .widget-combobox-placeholder-text {
+  color: #879299;
+}
+.cus-input-combo .widget-combobox-input-container {
+  border-radius: 4px;
+  border-color: #BFCCD4;
+}
+.cus-input-combo .widget-combobox-input-container:hover {
   border-color: #006ECD;
 }
-.cus-input-combo .widget-combobox-input:active {
+.cus-input-combo .widget-combobox-input-container:active {
   color: #171A1C;
   border-color: #879299;
 }
-.cus-input-combo:hover {
-  border-radius: 4px !important;
-  background-color: #F6F9FB;
+.cus-input-combo .widget-combobox-down-arrow-icon {
+  fill: #171A1C;
+}
+.cus-input-combo .widget-combobox-down-arrow-icon:hover {
+  fill: #006ECD;
+}
+.cus-input-combo .widget-combobox-down-arrow-icon:active {
+  fill: #879299;
 }
 .cus-input-combo:disabled {
   cursor: not-allowed !important;
   pointer-events: none !important;
 }
-.cus-input-combo:disabled label::after {
+.cus-input-combo:disabled .control-label::after {
   content: "*";
   color: #EF151E !important;
 }
-.cus-input-combo:disabled label,
-.cus-input-combo:disabled input {
+.cus-input-combo:disabled .control-label {
   color: #9EACB4 !important;
 }
 .cus-input-combo:disabled select {

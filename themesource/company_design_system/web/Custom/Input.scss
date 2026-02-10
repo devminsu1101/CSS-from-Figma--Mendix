@@ -2,10 +2,22 @@
 
 /* custom input reference selector */
 .cus-input-refselector{
-    label::after{
+    .control-label::after{
         content: "*"; 
-        color: $Black-900 !important;
+        color: $Red-500 !important;
         }
+
+    .control-label{
+        color: $Black-900;
+        &:hover{
+        color: $Blue-600;
+        }
+    }
+
+    &:hover{
+        border-radius: 4px !important;
+        background-color: $Blue-50;
+    }
 
     select{
         border-color: $Black-400;
@@ -16,11 +28,6 @@
         &:active{
             color: $Black-900;
             border-color: $Black-600;}
-    }
-
-    &:hover{
-        border-radius: 4px !important;
-        background-color: $Blue-50;
     }
 
     &:disabled{
@@ -48,31 +55,53 @@
 
     .control-label{
         color: $Black-900;
+        &:hover{
+        color: $Blue-600;
+        }
+    }
+
+    &.form-group{
+        &:hover{
+            background-color: $Blue-50 !important;
+        }
     }
 
     .widget-combobox-input{
-        border-color: $Black-400;
-        border-radius: 4px;
         color: $Black-600;
+    }
+
+    .widget-combobox-placeholder-text{
+        color: $Black-600;
+    }
+
+    .widget-combobox-input-container{
+        border-radius: 4px;
+        border-color: $Black-400;
+        
         &:hover{
             border-color: $Blue-500;}
         &:active{
             color: $Black-900;
             border-color: $Black-600;}
     }
-
-    &:hover{
-        border-radius: 4px !important;
-        background-color: $Blue-50;
+    
+    .widget-combobox-down-arrow-icon{
+        fill: $Black-900;
+        &:hover{
+            fill: $Blue-500;
+        }
+        &:active{
+            fill: $Black-600;
+        }
     }
 
     &:disabled{
         cursor: not-allowed !important;
         pointer-events: none !important;
-        label::after{
-        content: "*"; color: $Red-500 !important;}
-        label,
-        input{
+        .control-label::after{
+        content: "*"; color: $Red-500 !important;
+        }
+        .control-label{
             color: $Black-500 !important;}
         select{
             border-color: $Black-400;
