@@ -1,0 +1,60 @@
+@import '../../custom-variables.scss';
+
+@mixin primary-set(
+    $backcol, 
+    $fontcol, 
+    $fontweight, 
+) {
+    background-color: $backcol;
+    color: $fontcol;
+    font-weight: $fontweight;
+}
+
+.cus-header{
+    @include primary-set($white, $Black-700, 800); 
+
+    &:hover{
+        @include primary-set($white, $Black-900, 800); 
+    }
+
+    &.active, 
+    &:focus {
+        @include primary-set($white, $Blue-600, 800); 
+        // rotate logic
+    }
+}
+
+// .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
+.cus-menu{
+    position: relative;
+    @include primary-set($white, $Black-700, 700); 
+
+    &:hover{
+        @include primary-set($Blue-100, $Blue-500, 700);
+    }
+
+    &.active, 
+    &:focus {
+        color: $Blue_500;
+    }
+}
+
+// .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
+.cus-option {
+    // display: flex;
+    // position: relative;
+    // padding-right: 40px !important;
+    // padding-left: 20px;
+    border-top: 1px solid $Black-200;
+    @include primary-set($white, $Black-600, 600);
+
+    &::before{
+        content: "•";
+    }
+
+    &:hover, 
+    &.active {
+        &::before{content:"➜";}
+        @include primary-set($Blue-100, $Blue-500, 600);
+    }
+}
