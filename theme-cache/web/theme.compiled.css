@@ -26508,6 +26508,49 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #006ECD;
 }
 
+.cus-menu-button {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.cus-menu-button__container {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px 7px 12px;
+  border-radius: 16px;
+  background-color: #F6F9FB;
+  border: 1px solid #CDD7DD;
+}
+
+.cus-menu-button__text {
+  color: #41474B;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-bottom: 0 !important;
+}
+
+.cus-menu-button__icon {
+  fill: #41474B;
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+}
+
+.cus-menu-button__container.active {
+  background-color: #ECF1F4;
+  border: 1px solid #B7DEFF;
+}
+.cus-menu-button__container.active .cus-menu-button__text {
+  color: #006ECD;
+}
+.cus-menu-button__container.active .cus-menu-button__icon {
+  fill: #006ECD;
+  transform: rotate(0deg);
+}
+
 /* custom Menu */
 .cus-menu {
   /* 전체 사이드 메뉴 컨테이너 */

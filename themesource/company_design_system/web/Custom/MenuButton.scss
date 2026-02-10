@@ -1,0 +1,45 @@
+@import '../custom-variables.scss';
+
+.cus-menu-button {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.cus-menu-button__container{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 10px 7px 12px;
+    border-radius: 16px;
+    @include back-border-color($Black-50, $Black-300);
+}
+
+.cus-menu-button__text {
+    color: $Black-800;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height:1;
+    margin-bottom: 0 !important;
+}
+
+.cus-menu-button__icon {
+    fill: $Black-800;
+    width: 10px;
+    height: 10px;
+    transform: rotate(45deg);
+}
+
+.cus-menu-button__container.active{
+    @include back-border-color($Blue-100, $Blue-200);
+
+        .cus-menu-button__text {
+            color: $Blue-500;
+        }
+
+        .cus-menu-button__icon {
+            fill: $Blue-500;
+            transform: rotate(0deg);
+    }
+}
+
