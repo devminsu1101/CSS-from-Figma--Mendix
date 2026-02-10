@@ -1,0 +1,50 @@
+@import '../custom-variables.scss';
+
+.breadcrumb-01,
+.breadcrumb-02,
+.breadcrumb-03 {
+    display: inline-block;
+}
+
+.breadcrumb-01 div,
+.breadcrumb-02 div,
+.breadcrumb-03 div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.breadcrumb-01 span,
+.breadcrumb-02 span,
+.breadcrumb-03 span {
+    font-size: 10px;
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 600;
+}
+
+.breadcrumb-01 div {
+    @include back-border-color($Black-50, $Black-400);
+}
+
+.breadcrumb-02 div {
+    @include back-border-color($Blue-50, $Blue-600);
+}
+
+.breadcrumb-03 div {
+    @include back-border-color($Blue-70, $Blue-500);
+}
+
+.breadcrumb-01 span {
+    color: $Black-700;
+}
+
+.breadcrumb-02 span {
+    color: $Blue-600;
+}
+
+.breadcrumb-03 span {
+    color: $Blue-600;
+}

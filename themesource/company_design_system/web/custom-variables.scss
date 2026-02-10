@@ -5,6 +5,7 @@ $white : #FFFFFF;
 
 // Blue 
 $Blue-50 : #F6F9FB;
+$Blue-70 : #ECF4FF;
 $Blue-100 : #ECF1F4;
 $Blue-200 : #B7DEFF;
 $Blue-300 : #71BDFF;
@@ -27,11 +28,24 @@ $Red-500 : #EF151E;
 $Black-50 : #F6F9FB;
 $Black-100 : #ECF1F4;
 $Black-200 : #E3E9ED;
+$Black-250 : #E0E8ED;
 $Black-300 : #CDD7DD;
 $Black-400 : #BFCCD4;
 $Black-500 : #9EACB4;
 
+<<<<<<< HEAD
 $Black-600: #879299;
 $Black-700: #72797E;
 // $Black-800 : #BFCCD4;
+=======
+$Black_600: #879299;
+$Black_700: #72797E;
+$Black-800 : #41474B;
+>>>>>>> origin/main
 $Black-900 : #171A1C;
+
+// function
+@mixin back-border-color($backColor, $borderColor) {
+    background-color: $backColor;
+    border: 1px solid $borderColor;
+}
