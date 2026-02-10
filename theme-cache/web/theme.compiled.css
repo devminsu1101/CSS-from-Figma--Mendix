@@ -25810,19 +25810,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   opacity: 0.6;
 }
 
-.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
   background-color: #006ECD;
 }
-.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .default-blue:hover, .default-blue:disabled, .default-blue:active, .default-blue:focus {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary, .default-blue:hover, .default-blue:disabled, .default-blue:active, .default-blue:focus {
   color: #FFFFFF;
 }
-.default-blue:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+.default-blue:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:hover {
   background-color: #0058A5;
 }
-.default-blue:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
+.default-blue:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:disabled {
   background-color: #BFCCD4;
 }
-.default-blue:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .default-blue:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
+.default-blue:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:active, .default-blue:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:focus {
   background-color: #0058A5;
 }
 
@@ -25847,22 +25847,22 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #0058A5;
 }
 
-.border-info, .mx-window .mx-dataview-controls .mx-name-actionButton2, .modal-dialog .modal-content .modal-footer .btn {
+.border-info, .mx-window .mx-dataview-controls .mx-name-actionButton2, .modal-dialog .modal-content .modal-footer > .btn {
   border-color: #BFCCD4;
   background-color: #FFFFFF;
   color: #171A1C;
 }
-.border-info:hover, .mx-window .mx-dataview-controls .mx-name-actionButton2:hover, .modal-dialog .modal-content .modal-footer .btn:hover {
+.border-info:hover, .mx-window .mx-dataview-controls .mx-name-actionButton2:hover, .modal-dialog .modal-content .modal-footer > .btn:hover {
   border-color: #0058A5;
   background-color: #ECF1F4;
   color: #0058A5;
 }
-.border-info:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton2:disabled, .modal-dialog .modal-content .modal-footer .btn:disabled {
+.border-info:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton2:disabled, .modal-dialog .modal-content .modal-footer > .btn:disabled {
   border-color: #CDD7DD;
   background-color: #E3E9ED;
   color: #9EACB4;
 }
-.border-info:active, .mx-window .mx-dataview-controls .mx-name-actionButton2:active, .modal-dialog .modal-content .modal-footer .btn:active, .border-info:focus, .mx-window .mx-dataview-controls .mx-name-actionButton2:focus, .modal-dialog .modal-content .modal-footer .btn:focus {
+.border-info:active, .mx-window .mx-dataview-controls .mx-name-actionButton2:active, .modal-dialog .modal-content .modal-footer > .btn:active, .border-info:focus, .mx-window .mx-dataview-controls .mx-name-actionButton2:focus, .modal-dialog .modal-content .modal-footer > .btn:focus {
   border-color: #0058A5;
   background-color: #ECF1F4;
   color: #0058A5;
@@ -26803,19 +26803,19 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   content: "➜";
 }
 
-.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
   background-color: #006ECD;
 }
-.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer .btn.btn-primary, .default-blue:hover, .default-blue:disabled, .default-blue:active, .default-blue:focus {
+.default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary, .default-blue:hover, .default-blue:disabled, .default-blue:active, .default-blue:focus {
   color: #FFFFFF;
 }
-.default-blue:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+.default-blue:hover, .mx-window .mx-dataview-controls .mx-name-actionButton1:hover, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:hover {
   background-color: #0058A5;
 }
-.default-blue:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer .btn.btn-primary:disabled {
+.default-blue:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton1:disabled, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:disabled {
   background-color: #BFCCD4;
 }
-.default-blue:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer .btn.btn-primary:active, .default-blue:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer .btn.btn-primary:focus {
+.default-blue:active, .mx-window .mx-dataview-controls .mx-name-actionButton1:active, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:active, .default-blue:focus, .mx-window .mx-dataview-controls .mx-name-actionButton1:focus, .modal-dialog .modal-content .modal-footer > .btn.btn-primary:focus {
   background-color: #0058A5;
 }
 
@@ -26840,22 +26840,22 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #0058A5;
 }
 
-.border-info, .mx-window .mx-dataview-controls .mx-name-actionButton2, .modal-dialog .modal-content .modal-footer .btn {
+.border-info, .mx-window .mx-dataview-controls .mx-name-actionButton2, .modal-dialog .modal-content .modal-footer > .btn {
   border-color: #BFCCD4;
   background-color: #FFFFFF;
   color: #171A1C;
 }
-.border-info:hover, .mx-window .mx-dataview-controls .mx-name-actionButton2:hover, .modal-dialog .modal-content .modal-footer .btn:hover {
+.border-info:hover, .mx-window .mx-dataview-controls .mx-name-actionButton2:hover, .modal-dialog .modal-content .modal-footer > .btn:hover {
   border-color: #0058A5;
   background-color: #ECF1F4;
   color: #0058A5;
 }
-.border-info:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton2:disabled, .modal-dialog .modal-content .modal-footer .btn:disabled {
+.border-info:disabled, .mx-window .mx-dataview-controls .mx-name-actionButton2:disabled, .modal-dialog .modal-content .modal-footer > .btn:disabled {
   border-color: #CDD7DD;
   background-color: #E3E9ED;
   color: #9EACB4;
 }
-.border-info:active, .mx-window .mx-dataview-controls .mx-name-actionButton2:active, .modal-dialog .modal-content .modal-footer .btn:active, .border-info:focus, .mx-window .mx-dataview-controls .mx-name-actionButton2:focus, .modal-dialog .modal-content .modal-footer .btn:focus {
+.border-info:active, .mx-window .mx-dataview-controls .mx-name-actionButton2:active, .modal-dialog .modal-content .modal-footer > .btn:active, .border-info:focus, .mx-window .mx-dataview-controls .mx-name-actionButton2:focus, .modal-dialog .modal-content .modal-footer > .btn:focus {
   border-color: #0058A5;
   background-color: #ECF1F4;
   color: #0058A5;
@@ -26916,19 +26916,25 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   width: 20px;
   height: 20px;
 }
-.modal-dialog .modal-content .modal-footer .btn.btn-primary::before,
-.modal-dialog .modal-content .modal-footer .btn::before {
+.modal-dialog .modal-content .modal-footer {
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+.modal-dialog .modal-content .modal-footer > .btn::before {
   margin-right: 8px;
   width: 20px;
   height: 20px;
 }
-.modal-dialog .modal-content .modal-footer .btn.btn-primary::before {
+.modal-dialog .modal-content .modal-footer > .btn.btn-primary {
+  margin-left: 15px;
+}
+.modal-dialog .modal-content .modal-footer > .btn.btn-primary::before {
   content: "○";
 }
-.modal-dialog .modal-content .modal-footer .btn.btn-primary:hover {
+.modal-dialog .modal-content .modal-footer > .btn.btn-primary:hover {
   color: #FFFFFF;
 }
-.modal-dialog .modal-content .modal-footer .btn::before {
+.modal-dialog .modal-content .modal-footer > .btn::before {
   content: "✖";
 }
 

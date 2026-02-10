@@ -31,29 +31,33 @@
         }
 
         .modal-footer {
-            .btn.btn-primary::before, 
-            .btn::before {
+            flex-direction: row-reverse;
+            justify-content: flex-start;
+            // gap: 20px;
+
+            // > .btn.btn-primary::before, 
+            > .btn::before {
                 margin-right: 8px;
                 width: 20px;
                 height: 20px;
             }
 
-            .btn.btn-primary {
+            > .btn.btn-primary {
                 @extend .default-blue; 
                 &::before {
-                    // margin-right: 8px;
                     content: '\25CB';
                 };
 
                 &:hover {
                     color: $white
                 }
+
+                margin-left: 15px // gap의 역할
             }
 
-            .btn {
+            > .btn {
                 @extend .border-info; 
                 &::before {
-                    // margin-right: 8px;
                     content: '\2716';
                 }
             }
