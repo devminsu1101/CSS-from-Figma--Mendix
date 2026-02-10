@@ -19,7 +19,7 @@
         background-color: $Blue-50;
     }
 
-    select{
+    select.form-control{
         border-color: $Black-400;
         border-radius: 4px;
         color: $Black-600;
@@ -60,18 +60,38 @@
         }
     }
 
-    &.form-group{
-        &:hover{
-            background-color: $Blue-50 !important;
+    &:hover {
+        background-color: $Blue-50 !important;
+        
+        .widget-combobox-input-container{
+            border-color: $Blue-500;
+        }
+        .widget-combobox-down-arrow-icon path,
+        .widget-combobox-clear-button-icon path {
+            fill: $Blue-500 !important;
+        }
+    }
+
+    &:active {
+        .widget-combobox-down-arrow-icon path {
+            fill: $Black-600 !important;
+        }
+
+        .widget-combobox-clear-button-icon path {
+            fill: $Black-600 !important;
         }
     }
 
     .widget-combobox-input{
         color: $Black-600;
+        &:active{
+            color: $Black-900;
+        }
     }
 
     .widget-combobox-placeholder-text{
         color: $Black-600;
+        
     }
 
     .widget-combobox-input-container{
@@ -81,20 +101,9 @@
         &:hover{
             border-color: $Blue-500;}
         &:active{
-            color: $Black-900;
             border-color: $Black-600;}
     }
     
-    .widget-combobox-down-arrow-icon{
-        fill: $Black-900;
-        &:hover{
-            fill: $Blue-500;
-        }
-        &:active{
-            fill: $Black-600;
-        }
-    }
-
     &:disabled{
         cursor: not-allowed !important;
         pointer-events: none !important;
@@ -103,7 +112,7 @@
         }
         .control-label{
             color: $Black-500 !important;}
-        select{
+        .widget-combobox-input-container{
             border-color: $Black-400;
             background-color: $Black-200;
             color: $Black-400;
