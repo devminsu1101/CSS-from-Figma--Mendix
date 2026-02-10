@@ -26508,6 +26508,154 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #006ECD;
 }
 
+.cus-menu-button {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.cus-menu-button__container {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px 7px 12px;
+  border-radius: 16px;
+  background-color: #F6F9FB;
+  border: 1px solid #CDD7DD;
+}
+
+.cus-menu-button__text {
+  color: #41474B;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  margin-bottom: 0 !important;
+}
+
+.cus-menu-button__icon {
+  fill: #41474B;
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+  transition: transform 0.5s;
+}
+
+.cus-menu-button__container.active {
+  background-color: #ECF1F4;
+  border: 1px solid #B7DEFF;
+}
+.cus-menu-button__container.active .cus-menu-button__text {
+  color: #006ECD;
+}
+.cus-menu-button__container.active .cus-menu-button__icon {
+  fill: #006ECD;
+  transform: rotate(0deg);
+}
+
+/* custom input reference selector */
+.cus-input-refselector .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-refselector .control-label {
+  color: #171A1C;
+}
+.cus-input-refselector .control-label:hover {
+  color: #0058A5;
+}
+.cus-input-refselector:hover {
+  border-radius: 4px !important;
+  background-color: #F6F9FB;
+}
+.cus-input-refselector select {
+  border-color: #BFCCD4;
+  border-radius: 4px;
+  color: #879299;
+}
+.cus-input-refselector select:hover {
+  border-color: #006ECD;
+}
+.cus-input-refselector select:active {
+  color: #171A1C;
+  border-color: #879299;
+}
+.cus-input-refselector:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+.cus-input-refselector:disabled label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-refselector:disabled label,
+.cus-input-refselector:disabled input {
+  color: #9EACB4 !important;
+}
+.cus-input-refselector:disabled select {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
+  color: #BFCCD4;
+  border-radius: 4px;
+}
+
+/* custom input combo box */
+.cus-input-combo .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-combo .control-label {
+  color: #171A1C;
+}
+.cus-input-combo .control-label:hover {
+  color: #0058A5;
+}
+.cus-input-combo.form-group:hover {
+  background-color: #F6F9FB !important;
+}
+.cus-input-combo .widget-combobox-input {
+  color: #879299;
+}
+.cus-input-combo .widget-combobox-placeholder-text {
+  color: #879299;
+}
+.cus-input-combo .widget-combobox-input-container {
+  border-radius: 4px;
+  border-color: #BFCCD4;
+}
+.cus-input-combo .widget-combobox-input-container:hover {
+  border-color: #006ECD;
+}
+.cus-input-combo .widget-combobox-input-container:active {
+  color: #171A1C;
+  border-color: #879299;
+}
+.cus-input-combo .widget-combobox-down-arrow-icon {
+  fill: #171A1C;
+}
+.cus-input-combo .widget-combobox-down-arrow-icon:hover {
+  fill: #006ECD;
+}
+.cus-input-combo .widget-combobox-down-arrow-icon:active {
+  fill: #879299;
+}
+.cus-input-combo:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+.cus-input-combo:disabled .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-combo:disabled .control-label {
+  color: #9EACB4 !important;
+}
+.cus-input-combo:disabled select {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
+  color: #BFCCD4;
+  border-radius: 4px;
+}
+
 /* custom Menu */
 .cus-menu {
   /* 전체 사이드 메뉴 컨테이너 */
