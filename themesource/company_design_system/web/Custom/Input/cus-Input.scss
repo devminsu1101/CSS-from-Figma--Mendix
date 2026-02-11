@@ -2,10 +2,14 @@
 @import './cus-input-variables.scss';
 
 
-.cus-textbox {
+.cus-input--textbox {
     @extend .text-common;
 }
 
-.cus-textarea {
+.cus-input--textarea {
     @extend .text-common; 
+}
+
+.cus-input--check {
+    @extend .text-common;
 }

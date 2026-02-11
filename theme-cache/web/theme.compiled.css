@@ -26762,40 +26762,52 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   background-color: transparent;
   /* default background-color style disabled */
 }
-.text-common, .cus-textarea, .cus-textbox {
+.text-common, .cus-input--check, .cus-input--textarea, .cus-input--textbox {
   padding: 8px;
   border-radius: 16px;
 }
-.text-common label.control-label, .cus-textarea label.control-label, .cus-textbox label.control-label {
+.text-common label.control-label, .cus-input--check label.control-label, .cus-input--textarea label.control-label, .cus-input--textbox label.control-label {
   text-align: left;
   color: #171A1C;
   font-weight: 500;
 }
-.text-common div > input.form-control, .cus-textarea div > input.form-control, .cus-textbox div > input.form-control {
+.text-common div > input.form-control, .cus-input--check div > input.form-control, .cus-input--textarea div > input.form-control, .cus-input--textbox div > input.form-control {
   color: #BFCCD4;
 }
-.text-common:hover, .cus-textarea:hover, .cus-textbox:hover {
+.text-common:hover, .cus-input--check:hover, .cus-input--textarea:hover, .cus-input--textbox:hover {
   background-color: #F6F9FB;
 }
-.text-common:hover label.control-label, .cus-textarea:hover label.control-label, .cus-textbox:hover label.control-label {
+.text-common:hover label.control-label, .cus-input--check:hover label.control-label, .cus-input--textarea:hover label.control-label, .cus-input--textbox:hover label.control-label {
   color: #0058A5;
 }
-.text-common:hover .form-control, .cus-textarea:hover .form-control, .cus-textbox:hover .form-control {
+.text-common:hover .form-control, .cus-input--check:hover .form-control, .cus-input--textarea:hover .form-control, .cus-input--textbox:hover .form-control {
   border-color: #006ECD !important;
 }
-.text-common:disabled .control-label, .cus-textarea:disabled .control-label, .cus-textbox:disabled .control-label {
+.text-common:disabled .control-label, .cus-input--check:disabled .control-label, .cus-input--textarea:disabled .control-label, .cus-input--textbox:disabled .control-label {
   color: #9EACB4;
 }
-.text-common:disabled .form-control, .cus-textarea:disabled .form-control, .cus-textbox:disabled .form-control {
+.text-common:disabled .form-control, .cus-input--check:disabled .form-control, .cus-input--textarea:disabled .form-control, .cus-input--textbox:disabled .form-control {
   border-color: #BFCCD4;
   background-color: #E3E9ED;
 }
-.text-common:has(.form-control:not(:placeholder-shown)) .control-label, .cus-textarea:has(.form-control:not(:placeholder-shown)) .control-label, .cus-textbox:has(.form-control:not(:placeholder-shown)) .control-label {
+.text-common:has(.form-control:not(:placeholder-shown)) .control-label, .cus-input--check:has(.form-control:not(:placeholder-shown)) .control-label, .cus-input--textarea:has(.form-control:not(:placeholder-shown)) .control-label, .cus-input--textbox:has(.form-control:not(:placeholder-shown)) .control-label {
   color: #171A1C;
 }
-.text-common:has(.form-control:not(:placeholder-shown)) .form-control, .cus-textarea:has(.form-control:not(:placeholder-shown)) .form-control, .cus-textbox:has(.form-control:not(:placeholder-shown)) .form-control {
+.text-common:has(.form-control:not(:placeholder-shown)) .form-control, .cus-input--check:has(.form-control:not(:placeholder-shown)) .form-control, .cus-input--textarea:has(.form-control:not(:placeholder-shown)) .form-control, .cus-input--textbox:has(.form-control:not(:placeholder-shown)) .form-control {
   color: #171A1C;
   border-color: #879299;
+}
+
+.cus-input--check {
+  position: relative;
+}
+.cus-input--check .btn.check-icon {
+  position: absolute;
+  left: 26%;
+  transform: translate(0%, 100%);
+  z-index: 1000;
+  border-color: transparent;
+  background-color: transparent;
 }
 
 .cus-button--primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
