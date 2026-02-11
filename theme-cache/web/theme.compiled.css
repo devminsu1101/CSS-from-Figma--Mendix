@@ -26552,6 +26552,116 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   transform: rotate(0deg);
 }
 
+/* custom input reference selector */
+.cus-input-refselector .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-refselector .control-label {
+  color: #171A1C;
+}
+.cus-input-refselector .control-label:hover {
+  color: #0058A5;
+}
+.cus-input-refselector:hover {
+  border-radius: 4px !important;
+  background-color: #F6F9FB;
+}
+.cus-input-refselector select.form-control {
+  border-color: #BFCCD4;
+  border-radius: 4px;
+  color: #879299;
+}
+.cus-input-refselector select.form-control:hover {
+  border-color: #006ECD;
+}
+.cus-input-refselector select.form-control:active {
+  color: #171A1C;
+  border-color: #879299;
+}
+.cus-input-refselector:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+.cus-input-refselector:disabled label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-refselector:disabled label,
+.cus-input-refselector:disabled input {
+  color: #9EACB4 !important;
+}
+.cus-input-refselector:disabled select {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
+  color: #BFCCD4;
+  border-radius: 4px;
+}
+
+/* custom input combo box */
+.cus-input-combo .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-combo .control-label {
+  color: #171A1C;
+}
+.cus-input-combo .control-label:hover {
+  color: #0058A5;
+}
+.cus-input-combo:hover {
+  background-color: #F6F9FB !important;
+}
+.cus-input-combo:hover .widget-combobox-input-container {
+  border-color: #006ECD;
+}
+.cus-input-combo:hover .widget-combobox-down-arrow-icon path,
+.cus-input-combo:hover .widget-combobox-clear-button-icon path {
+  fill: #006ECD !important;
+}
+.cus-input-combo:active .widget-combobox-down-arrow-icon path {
+  fill: #879299 !important;
+}
+.cus-input-combo:active .widget-combobox-clear-button-icon path {
+  fill: #879299 !important;
+}
+.cus-input-combo .widget-combobox-input {
+  color: #879299;
+}
+.cus-input-combo .widget-combobox-input:active {
+  color: #171A1C;
+}
+.cus-input-combo .widget-combobox-placeholder-text {
+  color: #879299;
+}
+.cus-input-combo .widget-combobox-input-container {
+  border-radius: 4px;
+  border-color: #BFCCD4;
+}
+.cus-input-combo .widget-combobox-input-container:hover {
+  border-color: #006ECD;
+}
+.cus-input-combo .widget-combobox-input-container:active {
+  border-color: #879299;
+}
+.cus-input-combo:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+.cus-input-combo:disabled .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-input-combo:disabled .control-label {
+  color: #9EACB4 !important;
+}
+.cus-input-combo:disabled .widget-combobox-input-container {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
+  color: #BFCCD4;
+  border-radius: 4px;
+}
+
 /* custom Menu */
 .cus-menu {
   /* 전체 사이드 메뉴 컨테이너 */
@@ -26811,6 +26921,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   margin-right: 8px;
   width: 20px;
   height: 20px;
+}
+.modal-dialog .modal-content .modal-footer {
+  flex-direction: row-reverse;
 }
 .modal-dialog .modal-content .modal-footer .btn.btn-primary::before,
 .modal-dialog .modal-content .modal-footer .btn::before {

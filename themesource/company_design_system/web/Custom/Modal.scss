@@ -31,6 +31,8 @@
         }
 
         .modal-footer {
+            flex-direction: row-reverse;
+            
             .btn.btn-primary::before, 
             .btn::before {
                 margin-right: 8px;
