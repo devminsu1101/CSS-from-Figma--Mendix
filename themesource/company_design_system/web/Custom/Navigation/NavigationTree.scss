@@ -1,0 +1,65 @@
+@import '../../custom-variables.scss';
+@import './navigation-variables.scss';
+
+.cus-navigationtree {
+    // Menu.scss Duplicate 
+    background-color: $white;
+
+    .caret{
+        display: none;
+    }
+
+    /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
+    // .mx-icon-lined.mx-icon-chevron-down{
+
+    // icon 아무거나 사용해도 작동
+    [class^="mx-icon"] {
+        position: relative;
+    }
+    
+    &:disabled{
+        cursor: not-allowed !important;
+        pointer-events: none !important;
+        color: $Black_400;
+        background-color: $white;
+    }
+
+    // 구조 재설계 
+
+    .navbar-inner > ul > li {
+        
+
+        // depth 01 
+        a {
+            @extend .cus-navigation--header; 
+        }
+        
+        ul {
+            background-color: transparent; /* default background-color style disabled */ 
+        }
+
+        ul > li {
+            //depth 02 - has items
+            &.mx-navigationtree-has-items {
+                > a {
+                    @extend .cus-navigation--menu; 
+                }                
+            }
+
+            // depth 02 - page 
+            &:not(.mx-navigationtree-has-items) {
+                a {
+                    @extend .cus-navigation--option;
+                }
+            }
+
+            ul > li { 
+                // depth 03 - page 
+                a {
+                    @extend .cus-navigation--option; 
+                }
+            }
+        }
+    }
+
+}

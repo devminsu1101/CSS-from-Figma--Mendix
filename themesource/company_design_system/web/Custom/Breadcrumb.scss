@@ -1,14 +1,14 @@
 @import '../custom-variables.scss';
 
-.breadcrumb-01,
-.breadcrumb-02,
-.breadcrumb-03 {
+.breadcrumb--disabled,
+.breadcrumb--primary,
+.breadcrumb--accent {
     display: inline-block;
 }
 
-.breadcrumb-01 div,
-.breadcrumb-02 div,
-.breadcrumb-03 div {
+.breadcrumb--disabled div,
+.breadcrumb--primary div,
+.breadcrumb--accent div {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -16,35 +16,35 @@
     border-radius: 30px;
 }
 
-.breadcrumb-01 span,
-.breadcrumb-02 span,
-.breadcrumb-03 span {
+.breadcrumb--disabled span,
+.breadcrumb--primary span,
+.breadcrumb--accent span {
     font-size: 10px;
     line-height: 1;
     letter-spacing: 0;
     font-weight: 600;
 }
 
-.breadcrumb-01 div {
+.breadcrumb--disabled div {
     @include back-border-color($Black-50, $Black-400);
 }
 
-.breadcrumb-02 div {
+.breadcrumb--primary div {
     @include back-border-color($Blue-50, $Blue-600);
 }
 
-.breadcrumb-03 div {
+.breadcrumb--accent div {
     @include back-border-color($Blue-70, $Blue-500);
 }
 
-.breadcrumb-01 span {
+.breadcrumb--disabled span {
     color: $Black-700;
 }
 
-.breadcrumb-02 span {
+.breadcrumb--primary span {
     color: $Blue-600;
 }
 
-.breadcrumb-03 span {
+.breadcrumb--accent span {
     color: $Blue-600;
 }
