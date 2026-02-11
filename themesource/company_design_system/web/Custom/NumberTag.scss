@@ -26,48 +26,48 @@
     color: $Black-400;
 }
 
-.number-tag-01,
-.number-tag-02,
-.number-tag-03 {
+.number-tag--disabled,
+.number-tag--primary,
+.number-tag--accent {
     @include numberTag__container;
 }
 
-.number-tag-01 div,
-.number-tag-02 div,
-.number-tag-03 div {
+.number-tag--disabled div,
+.number-tag--primary div,
+.number-tag--accent div {
     @include numberTag__wrapper;
 }
 
-.number-tag-01 div span,
-.number-tag-02 div span,
-.number-tag-03 div span {
+.number-tag--disabled div span,
+.number-tag--primary div span,
+.number-tag--accent div span {
     @include numberTag__number;
 }
 
-// 1. number-tag-01: gray
-.number-tag-01 div {
+// 1. number-tag--disabled: gray
+.number-tag--disabled div {
     @include back-border-color($Black-50, $Black-400);
 }
 
-.number-tag-01 div span {
+.number-tag--disabled div span {
     color: $Black-400;
 }
 
-// 2. number-tag-02: blue
-.number-tag-02 div {
+// 2. number-tag--primary: blue
+.number-tag--primary div {
     @include back-border-color($Blue-50, $Blue-600);
 }
 
-.number-tag-02 div span {
+.number-tag--primary div span {
     color: $Blue-600;
 }
 
-// 3. number-tag-03: dark blue
-.number-tag-03 div {
+// 3. number-tag--accent: dark blue
+.number-tag--accent div {
     @include back-border-color($Blue-70, $Blue-500);
 }
 
-.number-tag-03 div span {
+.number-tag--accent div span {
     color:  $Blue-500;
 }
 

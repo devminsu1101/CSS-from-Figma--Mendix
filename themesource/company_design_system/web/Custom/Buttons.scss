@@ -1,6 +1,6 @@
 @import '../custom-variables.scss';
 
-.default-blue {
+.cus-button--primary {
     background-color: $Blue-500;
     // 공통 
     &, 
@@ -25,7 +25,7 @@
     };
 }; 
 
-.border-blue { 
+.cus-button--blue { 
     border-color: $Blue-300;
     background-color: $Blue-100;
     color : $Blue-600; 
@@ -50,7 +50,7 @@
     };
 }; 
 
-.border-info {
+.cus-button--white {
     border-color: $Black-400;
     background-color: $white;
     color : $Black-900; 
@@ -75,7 +75,7 @@
     };
 }; 
 
-.border-gray {
+.cus-button--gray {
     border-color: $Black-400;
     background-color: $Black-50;
     color : $Black-900; 
@@ -100,7 +100,7 @@
     };
 }; 
 
-.border-red {
+.cus-button--red {
     border-color: $Red-200;
     background-color: $Red-50;
     color : $Red-400; 

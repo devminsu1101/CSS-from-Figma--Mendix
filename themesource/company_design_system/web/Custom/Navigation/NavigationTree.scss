@@ -1,7 +1,7 @@
 @import '../../custom-variables.scss';
 @import './navigation-variables.scss';
 
-.cus-tree {
+.cus-navigationtree {
     // Menu.scss Duplicate 
     background-color: $white;
 
@@ -14,8 +14,7 @@
 
     // icon 아무거나 사용해도 작동
     [class^="mx-icon"] {
-        position: absolute;
-        left: 80%;
+        position: relative;
     }
     
     &:disabled{
@@ -32,7 +31,7 @@
 
         // depth 01 
         a {
-            @extend .cus-header; 
+            @extend .cus-navigation--header; 
         }
         
         ul {
@@ -43,21 +42,21 @@
             //depth 02 - has items
             &.mx-navigationtree-has-items {
                 > a {
-                    @extend .cus-menu; 
+                    @extend .cus-navigation--menu; 
                 }                
             }
 
             // depth 02 - page 
             &:not(.mx-navigationtree-has-items) {
                 a {
-                    @extend .cus-menu;
+                    @extend .cus-navigation--option;
                 }
             }
 
             ul > li { 
                 // depth 03 - page 
                 a {
-                    @extend .cus-option; 
+                    @extend .cus-navigation--option; 
                 }
             }
         }

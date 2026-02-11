@@ -42,3 +42,14 @@ $Black-900 : #171A1C;
     background-color: $backColor;
     border: 1px solid $borderColor;
 }
+
+// mixin (minsu) 
+@mixin backcolor-fontcolor-fontweight(
+    $backcol, 
+    $fontcol, 
+    $fontweight, 
+) {
+    background-color: $backcol;
+    color: $fontcol;
+    font-weight: $fontweight;
+}

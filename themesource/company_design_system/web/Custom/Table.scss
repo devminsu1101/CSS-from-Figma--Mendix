@@ -27,7 +27,8 @@
     }
 }
 
-.header {
+.cus-tablerow--header {
+    @extend .primary; 
     background-color: $Black-200;
     font-weight: 600;
     font-size: 112%; // +12%p
@@ -42,7 +43,8 @@
     } 
 }
 
-.sub-header {
+.cus-tablerow--sub-header {
+    @extend .primary; 
     background-color: $Black-100;
     font-weight: 500;
 
@@ -56,7 +58,8 @@
     }
 }
 
-.item {
+.cus-tablerow--item {
+    @extend .primary; 
     background-color: $white;
     font-weight: 400;
 
@@ -68,12 +71,13 @@
     td {
         border-color: $Black-250;
         &:hover { // toy
-            @extend .item-blue
+            @extend .cus-tableitem--blue
         }
     }   
 }
 
-.item-enable {
+.cus-tablerow--item-enable {
+    @extend .cus-tablerow--item; 
     td > span {
         border: 1px solid $Black_300;
         border-radius: 4px;
@@ -82,13 +86,12 @@
     }
 }
 
-.item-blue {
+.cus-tableitem--blue {
     background-color: $Blue-50;
     color: $Blue-600;
 }
 
-.item-red {
+.cus-tableitem--red {
     background-color: $Red-50;
     color: $Red-500;
 }
-
