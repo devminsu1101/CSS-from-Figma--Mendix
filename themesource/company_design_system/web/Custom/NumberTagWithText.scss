@@ -2,35 +2,35 @@
 
 // Number With Tag
 // 0. default
-.number-tag-with-text-01,
-.number-tag-with-text-02,
-.number-tag-with-text-03 {
+.number-tag-with-text--disabled,
+.number-tag-with-text--primary,
+.number-tag-with-text--accent {
   display: flex;
   align-items: center;
   gap: 4px;
 }
 
-.number-tag-with-text-01 div:nth-child(1),
-.number-tag-with-text-02 div:nth-child(1),
-.number-tag-with-text-03 div:nth-child(1){
+.number-tag-with-text--disabled div:nth-child(1),
+.number-tag-with-text--primary div:nth-child(1),
+.number-tag-with-text--accent div:nth-child(1){
     @include numberTag__container
 }
 
-.number-tag-with-text-01 div:nth-child(1) div,
-.number-tag-with-text-02 div:nth-child(1) div,
-.number-tag-with-text-03 div:nth-child(1) div {
+.number-tag-with-text--disabled div:nth-child(1) div,
+.number-tag-with-text--primary div:nth-child(1) div,
+.number-tag-with-text--accent div:nth-child(1) div {
     @include numberTag__wrapper;
 }
 
-.number-tag-with-text-01 span,
-.number-tag-with-text-02 span,
-.number-tag-with-text-03 span{
+.number-tag-with-text--disabled span,
+.number-tag-with-text--primary span,
+.number-tag-with-text--accent span{
     @include numberTag__number;
 }
 
-.number-tag-with-text-01 label,
-.number-tag-with-text-02 label,
-.number-tag-with-text-03 label {
+.number-tag-with-text--disabled label,
+.number-tag-with-text--primary label,
+.number-tag-with-text--accent label {
     margin-bottom: 0px !important;
     font-size: 10px;
     font-weight: 600;
@@ -39,41 +39,41 @@
     color: $Black-400;
 }
 
-// 1. number-tag-with-text-01: gray
-.number-tag-with-text-01 div:nth-child(1) div {
+// 1. number-tag-with-text--disabled: gray
+.number-tag-with-text--disabled div:nth-child(1) div {
     @include back-border-color($Black-50, $Black-400);
 }
 
-.number-tag-with-text-01 span {
+.number-tag-with-text--disabled span {
     color: $Black-400;
 }
 
-.number-tag-with-text-01 label {
+.number-tag-with-text--disabled label {
     color: $Black-400;
 }
 
-// 2. number-tag-with-text-02: dark blue
-.number-tag-with-text-02 div:nth-child(1) div {
+// 2. number-tag-with-text--primary: dark blue
+.number-tag-with-text--primary div:nth-child(1) div {
     @include back-border-color($Blue-50, $Blue-600);
 }
 
-.number-tag-with-text-02 span {
+.number-tag-with-text--primary span {
     color: $Blue-600;
 }
 
-.number-tag-with-text-02 label {
+.number-tag-with-text--primary label {
     color: $Blue-600;
 }
 
-// 3. number-tag-with-text-03: blue
-.number-tag-with-text-03 div:nth-child(1) div {
+// 3. number-tag-with-text--accent: blue
+.number-tag-with-text--accent div:nth-child(1) div {
     @include back-border-color($Blue-70, $Blue-500);
 }
 
-.number-tag-with-text-03 span {
+.number-tag-with-text--accent span {
     color: $Blue-500;
 }
 
-.number-tag-with-text-03 label {
+.number-tag-with-text--accent label {
     color: $Blue-500;
 }

@@ -1,7 +1,7 @@
-@import '../custom-variables.scss';
-@import "./Menu.scss"; 
+@import '../../custom-variables.scss';
+@import './navigation-variables.scss';
 
-.cus-tree {
+.cus-navigationtree {
     // Menu.scss Duplicate 
     background-color: $white;
 
@@ -10,11 +10,11 @@
     }
 
     /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
-    .mx-icon-lined.mx-icon-chevron-down{
-        display: flex !important;
-        position: absolute;
-        transform: translateY(30%);
-        left: 80%;
+    // .mx-icon-lined.mx-icon-chevron-down{
+
+    // icon 아무거나 사용해도 작동
+    [class^="mx-icon"] {
+        position: relative;
     }
     
     &:disabled{
@@ -27,33 +27,36 @@
     // 구조 재설계 
 
     .navbar-inner > ul > li {
+        
+
         // depth 01 
         a {
-            // background-color: yellow;
-            @include first; 
+            @extend .cus-navigation--header; 
         }
         
+        ul {
+            background-color: transparent; /* default background-color style disabled */ 
+        }
+
         ul > li {
             //depth 02 - has items
             &.mx-navigationtree-has-items {
-                // background-color: red;
                 > a {
-                    @include second; 
-                }
+                    @extend .cus-navigation--menu; 
+                }                
             }
 
             // depth 02 - page 
             &:not(.mx-navigationtree-has-items) {
                 a {
-                    @include third;
+                    @extend .cus-navigation--option;
                 }
             }
 
             ul > li { 
                 // depth 03 - page 
                 a {
-                    // background-color: blue;
-                    @include third; 
+                    @extend .cus-navigation--option; 
                 }
             }
         }
