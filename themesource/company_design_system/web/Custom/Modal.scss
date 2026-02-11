@@ -43,7 +43,7 @@
             }
 
             > .btn.btn-primary {
-                @extend .default-blue; 
+                @extend .cus-button--primary; 
                 &::before {
                     content: '\25CB';
                 };
@@ -56,7 +56,7 @@
             }
 
             > .btn {
-                @extend .border-info; 
+                @extend .cus-button--white; 
                 &::before {
                     content: '\2716';
                 }
@@ -79,7 +79,7 @@
         }
 
         .mx-name-actionButton1 {
-            @extend .default-blue; 
+            @extend .cus-button--primary; 
 
             &::before {
                 content: "\25CB";
@@ -91,7 +91,7 @@
         }
 
         .mx-name-actionButton2 {
-            @extend .border-info;
+            @extend .cus-button--white;
             
             &::before {
                 content: "\2716";
