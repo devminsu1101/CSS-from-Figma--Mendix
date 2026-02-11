@@ -26487,6 +26487,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-refselector select.form-control:active {
   color: #171A1C;
   border-color: #879299;
+  background-image: url(resources/arrow-black-600.svg);
 }
 .cus-input-refselector:disabled {
   cursor: not-allowed !important;

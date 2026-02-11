@@ -24,14 +24,17 @@
         border-radius: 4px;
         color: $Black-600;
 
-        &:hover{
+        &:hover {
             border-color: $Blue-500;
             background-image: url(resources/arrow-blue.svg);
         }
 
-        &:active{
+        &:active {
             color: $Black-900;
-            border-color: $Black-600;}
+            border-color: $Black-600;
+            background-image: url(resources/arrow-black-600.svg);
+        }
+
     }
 
     &:disabled{
