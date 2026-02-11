@@ -26762,6 +26762,42 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   background-color: transparent;
   /* default background-color style disabled */
 }
+.text-common, .cus-textarea, .cus-textbox {
+  padding: 8px;
+  border-radius: 16px;
+}
+.text-common label.control-label, .cus-textarea label.control-label, .cus-textbox label.control-label {
+  text-align: left;
+  color: #171A1C;
+  font-weight: 500;
+}
+.text-common div > input.form-control, .cus-textarea div > input.form-control, .cus-textbox div > input.form-control {
+  color: #BFCCD4;
+}
+.text-common:hover, .cus-textarea:hover, .cus-textbox:hover {
+  background-color: #F6F9FB;
+}
+.text-common:hover label.control-label, .cus-textarea:hover label.control-label, .cus-textbox:hover label.control-label {
+  color: #0058A5;
+}
+.text-common:hover .form-control, .cus-textarea:hover .form-control, .cus-textbox:hover .form-control {
+  border-color: #006ECD !important;
+}
+.text-common:disabled .control-label, .cus-textarea:disabled .control-label, .cus-textbox:disabled .control-label {
+  color: #9EACB4;
+}
+.text-common:disabled .form-control, .cus-textarea:disabled .form-control, .cus-textbox:disabled .form-control {
+  border-color: #BFCCD4;
+  background-color: #E3E9ED;
+}
+.text-common:has(.form-control:not(:placeholder-shown)) .control-label, .cus-textarea:has(.form-control:not(:placeholder-shown)) .control-label, .cus-textbox:has(.form-control:not(:placeholder-shown)) .control-label {
+  color: #171A1C;
+}
+.text-common:has(.form-control:not(:placeholder-shown)) .form-control, .cus-textarea:has(.form-control:not(:placeholder-shown)) .form-control, .cus-textbox:has(.form-control:not(:placeholder-shown)) .form-control {
+  color: #171A1C;
+  border-color: #879299;
+}
+
 .cus-button--primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
   background-color: #006ECD;
 }

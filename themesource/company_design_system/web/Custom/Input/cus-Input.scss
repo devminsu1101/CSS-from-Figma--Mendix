@@ -1,0 +1,11 @@
+@import '../../custom-variables.scss';
+@import './cus-input-variables.scss';
+
+
+.cus-textbox {
+    @extend .text-common;
+}
+
+.cus-textarea {
+    @extend .text-common; 
+}
