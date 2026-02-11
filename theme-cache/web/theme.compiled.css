@@ -26119,58 +26119,6 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #9EACB4;
 }
 
-.breadcrumb--disabled,
-.breadcrumb--primary,
-.breadcrumb--accent {
-  display: inline-block;
-}
-
-.breadcrumb--disabled div,
-.breadcrumb--primary div,
-.breadcrumb--accent div {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 10px;
-  border-radius: 30px;
-}
-
-.breadcrumb--disabled span,
-.breadcrumb--primary span,
-.breadcrumb--accent span {
-  font-size: 10px;
-  line-height: 1;
-  letter-spacing: 0;
-  font-weight: 600;
-}
-
-.breadcrumb--disabled div {
-  background-color: #F6F9FB;
-  border: 1px solid #BFCCD4;
-}
-
-.breadcrumb--primary div {
-  background-color: #F6F9FB;
-  border: 1px solid #0058A5;
-}
-
-.breadcrumb--accent div {
-  background-color: #ECF4FF;
-  border: 1px solid #006ECD;
-}
-
-.breadcrumb--disabled span {
-  color: #72797E;
-}
-
-.breadcrumb--primary span {
-  color: #0058A5;
-}
-
-.breadcrumb--accent span {
-  color: #0058A5;
-}
-
 .number-tag--disabled,
 .number-tag--primary,
 .number-tag--accent {
