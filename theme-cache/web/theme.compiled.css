@@ -26563,6 +26563,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   transform: rotate(0deg);
 }
 
+/* Input */
 /* custom input reference selector */
 .cus-input-refselector .control-label::after {
   content: "*";
@@ -26672,6 +26673,93 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   background-color: #E3E9ED;
   color: #BFCCD4;
   border-radius: 4px;
+}
+
+.mx-calendar {
+  background-color: #FFFFFF;
+}
+.mx-calendar .mx-calendar-month-header {
+  color: #171A1C;
+}
+.mx-calendar th {
+  color: #171A1C;
+}
+.mx-calendar td {
+  color: #171A1C;
+}
+.mx-calendar td:hover {
+  color: #006ECD;
+  background-color: #ECF4FF;
+}
+.mx-calendar .mx-calendar-day-month-next {
+  color: #171A1C;
+}
+.mx-calendar .mx-calendar-year-switcher {
+  color: #171A1C;
+}
+
+.cus-calender {
+  /* 캘린더 아이콘 영역 */
+}
+.cus-calender .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-calender .control-label {
+  color: #171A1C;
+}
+.cus-calender .control-label:hover {
+  color: #0058A5;
+}
+.cus-calender:hover {
+  border-radius: 4px !important;
+  background-color: #F6F9FB;
+}
+.cus-calender:hover .mx-icon-filled {
+  color: #006ECD;
+}
+.cus-calender:active .mx-icon-filled {
+  color: #879299;
+}
+.cus-calender .form-control {
+  border-color: #BFCCD4;
+  border-radius: 4px;
+  color: #879299;
+}
+.cus-calender .form-control:hover {
+  border-color: #006ECD;
+}
+.cus-calender .form-control:active {
+  color: #171A1C;
+  border-color: #879299;
+}
+.cus-calender .mx-compound-control {
+  position: relative;
+}
+.cus-calender .mx-compound-control .form-control {
+  padding-right: 40px;
+  display: block;
+  width: 100%;
+}
+.cus-calender .mx-compound-control .btn.mx-button {
+  position: absolute;
+  right: 1px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-color: transparent;
+  border: none;
+  height: 36px;
+  border-radius: 3px;
+  color: #171A1C;
+}
+.cus-calender .mx-compound-control .btn.mx-button:hover {
+  background-color: transparent;
+}
+.cus-calender .mx-compound-control .btn.mx-button .mx-icon-filled:hover {
+  color: #006ECD;
+}
+.cus-calender .mx-compound-control .btn.mx-button .mx-icon-filled:active {
+  color: #879299;
 }
 
 .cus-navigation--header, .cus-navigationtree .navbar-inner > ul > li a {
