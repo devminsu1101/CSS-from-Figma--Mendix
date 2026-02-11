@@ -26720,7 +26720,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-tree .caret {
   display: none;
 }
-.cus-tree .mx-icon-lined.mx-icon-chevron-down {
+.cus-tree [class^=mx-icon] {
   position: absolute;
   left: 80%;
 }

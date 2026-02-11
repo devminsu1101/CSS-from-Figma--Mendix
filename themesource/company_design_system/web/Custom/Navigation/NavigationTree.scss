@@ -10,11 +10,12 @@
     }
 
     /* New item 시 icon 설정에 Atlas 'chevron-down' 설정해야 작동 */
-    .mx-icon-lined.mx-icon-chevron-down{
+    // .mx-icon-lined.mx-icon-chevron-down{
+
+    // icon 아무거나 사용해도 작동
+    [class^="mx-icon"] {
         position: absolute;
         left: 80%;
-        // display: flex;
-        // transform: translateY(30%);
     }
     
     &:disabled{
