@@ -26567,15 +26567,16 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-radius: 4px !important;
   background-color: #F6F9FB;
 }
-.cus-input-refselector select {
+.cus-input-refselector select.form-control {
   border-color: #BFCCD4;
   border-radius: 4px;
   color: #879299;
 }
-.cus-input-refselector select:hover {
+.cus-input-refselector select.form-control:hover {
   border-color: #006ECD;
+  background-image: url(resources/arrow-blue.svg);
 }
-.cus-input-refselector select:active {
+.cus-input-refselector select.form-control:active {
   color: #171A1C;
   border-color: #879299;
 }
@@ -26609,11 +26610,27 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-combo .control-label:hover {
   color: #0058A5;
 }
-.cus-input-combo.form-group:hover {
+.cus-input-combo:hover {
   background-color: #F6F9FB !important;
+}
+.cus-input-combo:hover .widget-combobox-input-container {
+  border-color: #006ECD;
+}
+.cus-input-combo:hover .widget-combobox-down-arrow-icon path,
+.cus-input-combo:hover .widget-combobox-clear-button-icon path {
+  fill: #006ECD !important;
+}
+.cus-input-combo:active .widget-combobox-down-arrow-icon path {
+  fill: #879299 !important;
+}
+.cus-input-combo:active .widget-combobox-clear-button-icon path {
+  fill: #879299 !important;
 }
 .cus-input-combo .widget-combobox-input {
   color: #879299;
+}
+.cus-input-combo .widget-combobox-input:active {
+  color: #171A1C;
 }
 .cus-input-combo .widget-combobox-placeholder-text {
   color: #879299;
@@ -26626,17 +26643,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-color: #006ECD;
 }
 .cus-input-combo .widget-combobox-input-container:active {
-  color: #171A1C;
   border-color: #879299;
-}
-.cus-input-combo .widget-combobox-down-arrow-icon {
-  fill: #171A1C;
-}
-.cus-input-combo .widget-combobox-down-arrow-icon:hover {
-  fill: #006ECD;
-}
-.cus-input-combo .widget-combobox-down-arrow-icon:active {
-  fill: #879299;
 }
 .cus-input-combo:disabled {
   cursor: not-allowed !important;
@@ -26649,7 +26656,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-combo:disabled .control-label {
   color: #9EACB4 !important;
 }
-.cus-input-combo:disabled select {
+.cus-input-combo:disabled .widget-combobox-input-container {
   border-color: #BFCCD4;
   background-color: #E3E9ED;
   color: #BFCCD4;
