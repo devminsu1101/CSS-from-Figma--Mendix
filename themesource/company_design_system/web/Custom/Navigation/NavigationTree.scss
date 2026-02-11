@@ -35,7 +35,7 @@
         }
         
         ul {
-            background-color: transparent; 
+            background-color: transparent; /* default background-color style disabled */ 
         }
 
         ul > li {
@@ -43,7 +43,7 @@
             &.mx-navigationtree-has-items {
                 > a {
                     @extend .cus-menu; 
-                }
+                }                
             }
 
             // depth 02 - page 

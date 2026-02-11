@@ -26686,6 +26686,14 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-menu.active, .cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a.active, .cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a.active, .cus-menu:focus, .cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a:focus, .cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a:focus {
   color: #006ECD;
 }
+.cus-menu span[class^=mx-icon]::before, .cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a span[class^=mx-icon]::before, .cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a span[class^=mx-icon]::before {
+  display: inline-block;
+  transition: transform 0.3s ease;
+  transform: rotate(0deg);
+}
+.cus-menu[aria-expanded=true] span[class^=mx-icon]::before, .cus-tree .navbar-inner > ul > li ul > li:not(.mx-navigationtree-has-items) a[aria-expanded=true] span[class^=mx-icon]::before, .cus-tree .navbar-inner > ul > li ul > li.mx-navigationtree-has-items > a[aria-expanded=true] span[class^=mx-icon]::before {
+  transform: rotate(180deg);
+}
 
 .cus-option, .cus-tree .navbar-inner > ul > li ul > li ul > li a {
   border-top: 1px solid #E3E9ED;
@@ -26724,6 +26732,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 .cus-tree .navbar-inner > ul > li ul {
   background-color: transparent;
+  /* default background-color style disabled */
 }
 .default-blue, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
   background-color: #006ECD;
