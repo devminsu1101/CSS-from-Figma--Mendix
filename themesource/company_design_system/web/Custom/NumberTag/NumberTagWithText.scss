@@ -13,19 +13,19 @@
 .number-tag-with-text--disabled div:nth-child(1),
 .number-tag-with-text--primary div:nth-child(1),
 .number-tag-with-text--accent div:nth-child(1){
-    @include numberTag__container
+    @include number-tag__container
 }
 
 .number-tag-with-text--disabled div:nth-child(1) div,
 .number-tag-with-text--primary div:nth-child(1) div,
 .number-tag-with-text--accent div:nth-child(1) div {
-    @include numberTag__wrapper;
+    @include number-tag__wrapper;
 }
 
 .number-tag-with-text--disabled span,
 .number-tag-with-text--primary span,
 .number-tag-with-text--accent span{
-    @include numberTag__number;
+    @include number-tag__number;
 }
 
 .number-tag-with-text--disabled label,
