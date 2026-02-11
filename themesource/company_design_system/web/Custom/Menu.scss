@@ -5,8 +5,8 @@
     /* 전체 사이드 메뉴 컨테이너 */
     background-color: $white;
     
-    .mx-navigationtree .navbar-inner > ul > li >a{
     // .first{
+    .mx-navigationtree .navbar-inner > ul > li >a{
         font-weight: 800;
         color: $Black-700;
         background-color: $white;
@@ -14,8 +14,8 @@
         &.active{color: $Blue-600;}
     }
 
-    .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
     // .second{
+    .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
         font-weight: 700;
         display: flex;
         position: relative;
@@ -29,8 +29,8 @@
         &.active{color: $Blue-500;}
     }
 
-    .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
     // .third {
+    .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
         // display: flex;
         // position: relative;
         font-weight: 600;
@@ -66,54 +66,51 @@
     }
 }
 
+@mixin primary-set(
+    $backcol, 
+    $fontcol, 
+    $fontweight, 
+) {
+    background-color: $backcol;
+    color: $fontcol;
+    font-weight: $fontweight;
+}
 
-@mixin first{
-    font-weight: 800;
-    color: $Black_700;
-    background-color: $white;
+.first{
+    @include primary-set($white, $Black-700, 800); 
 
     &:hover{
-        color: $Black_900;
-        background-color: $Blue-100;
+        @include primary-set($Blue-100, $Black-900, inherit); 
     }
 
     &.active, 
     &:focus {
-        color: $Blue_600;
-        background-color: $white;
+        @include primary-set($white, $Blue-600, inherit); 
     }
 }
 
 // .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0.dropbox{
-@mixin second{
-    font-weight: 700;
-    display: flex;
+.second{
     position: relative;
-    padding-right: 40px !important;
-    color: $Black_700;
-    background-color: $white;
+    @include primary-set($white, $Black-700, 700); 
 
     &:hover{
-        color: $Blue_500; 
-        background-color: $Blue_100;
+        @include primary-set($Blue-100, $Blue-500, inherit);
     }
 
     &.active, 
-    &:focus 
-    {
+    &:focus {
         color: $Blue_500;
     }
 }
 
 // .mx-navigationtree li.mx-navigationtree-has-items>ul li a.mx-name-navigationTree1-1-0-0{
-@mixin third {
+.third {
     // display: flex;
     // position: relative;
-    font-weight: 600;
-    padding-right: 40px !important;
-    padding-left: 20px;
-    color: $Black_600;
-    background-color: $white;
+    // padding-right: 40px !important;
+    // padding-left: 20px;
+    @include primary-set($white, $Black-600, 600);
 
     &::before{
         content: "•";
@@ -121,8 +118,7 @@
 
     &:hover, 
     &.active {
-        color: $Blue_500;
-        background-color: $Blue_100; 
         &::before{content:"➜";}
+        @include primary-set($Blue-100, $Blue-500, inherit);
     }
 }
