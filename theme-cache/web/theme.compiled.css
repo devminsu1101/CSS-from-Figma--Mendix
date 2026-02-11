@@ -26571,10 +26571,10 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-color: #BFCCD4;
   border-radius: 4px;
   color: #879299;
-  background-image: url(resources/arrow-blue.svg);
 }
 .cus-input-refselector select.form-control:hover {
   border-color: #006ECD;
+  background-image: url(resources/arrow-blue.svg);
 }
 .cus-input-refselector select.form-control:active {
   color: #171A1C;

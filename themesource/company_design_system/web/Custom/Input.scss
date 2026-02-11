@@ -25,8 +25,9 @@
         color: $Black-600;
 
         &:hover{
-            border-color: $Blue-500;}
+            border-color: $Blue-500;
             background-image: url(resources/arrow-blue.svg);
+        }
 
         &:active{
             color: $Black-900;
