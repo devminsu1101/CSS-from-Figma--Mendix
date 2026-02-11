@@ -31,7 +31,7 @@
 
         // depth 01 
         a {
-            @extend .cus-navigation--header; 
+            @extend .cus-navigation__header; 
         }
         
         ul {
@@ -42,21 +42,21 @@
             //depth 02 - has items
             &.mx-navigationtree-has-items {
                 > a {
-                    @extend .cus-navigation--menu; 
+                    @extend .cus-navigation__menu; 
                 }                
             }
 
             // depth 02 - page 
             &:not(.mx-navigationtree-has-items) {
                 a {
-                    @extend .cus-navigation--option;
+                    @extend .cus-navigation__option;
                 }
             }
 
             ul > li { 
                 // depth 03 - page 
                 a {
-                    @extend .cus-navigation--option; 
+                    @extend .cus-navigation__option; 
                 }
             }
         }

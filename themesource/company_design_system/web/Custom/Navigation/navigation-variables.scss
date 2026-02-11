@@ -16,7 +16,7 @@
     }
 }
 
-.cus-navigation--header{
+.cus-navigation__header{
     padding: 8px 12px; //상하 좌우 
     @include backcolor-fontcolor-fontweight($white, $Black-700, 800); 
 
@@ -32,7 +32,7 @@
     }
 }
 
-.cus-navigation--menu{
+.cus-navigation__menu{
     // icon 위치 지정
     display: flex;
     flex-direction: row-reverse;
@@ -52,7 +52,7 @@
     }
 }
 
-.cus-navigation--option {
+.cus-navigation__option {
     display: flex;
     flex-direction: row;
     align-items: center;

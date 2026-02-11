@@ -20,7 +20,13 @@
 .breadcrumb-with-icon--disabled > div > div,
 .breadcrumb-with-icon--primary > div > div,
 .breadcrumb-with-icon--accent > div > div {
-    @include numberTag__wrapper;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    @include back-border-color($Black-50, $Black-400);
 }
 
 .breadcrumb-with-icon--disabled span,
