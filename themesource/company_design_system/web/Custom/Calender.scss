@@ -1,0 +1,98 @@
+@import '../custom-variables.scss';
+
+.mx-calendar{
+    background-color: $white;
+    
+    .mx-calendar-month-header{
+        color: $Black-900;
+    }
+    th {
+        color: $Black-900;
+    }
+    td {
+        color: $Black-900;
+        &:hover{
+        color: $Blue-500;
+        background-color: $Blue-70;
+    }
+    }
+    .mx-calendar-day-month-next{
+        color: $Black-900;
+    }
+    .mx-calendar-year-switcher{
+        color: $Black-900;
+    }
+}
+
+.cus-calender{
+    .control-label::after{
+        content: "*";
+        color: $Red-500 !important;
+        }
+    
+    .control-label{
+        color: $Black-900;
+        &:hover{
+        color: $Blue-600;
+        }
+    }
+    
+    &:hover{
+        border-radius: 4px !important;
+        background-color: $Blue-50;
+        .mx-icon-filled{
+            color: $Blue-500;
+        }
+    }
+
+    &:active{
+        .mx-icon-filled{
+            color: $Black-600;
+        }
+    }
+
+    .form-control{
+        border-color: $Black-400;
+        border-radius: 4px;
+        color: $Black-600;
+        &:hover{
+            border-color: $Blue-500;}
+        &:active{
+            color: $Black-900;
+            border-color: $Black-600;}
+    }
+
+    /* 캘린더 아이콘 영역 */
+    .mx-compound-control {
+        position: relative;
+
+        .form-control {
+            padding-right: 40px; 
+            display: block;
+            width: 100%;
+        }
+
+        .btn.mx-button {
+            position: absolute;
+            right: 1px;
+            top: 50%;
+            transform: translateY(-50%);
+            border-color: transparent;
+            border: none;
+            height: 36px;
+            border-radius: 3px;
+            color: $Black_900;
+            &:hover{
+                background-color: transparent;
+            }
+        .mx-icon-filled{
+            &:hover{
+                color: $Blue-500;
+                }
+            &:active{
+                color: $Black-600;
+                }
+            }
+        }
+    }
+}
