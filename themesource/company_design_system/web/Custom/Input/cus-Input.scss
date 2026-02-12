@@ -1,0 +1,23 @@
+@import '../../custom-variables.scss';
+@import './cus-input-variables.scss';
+
+
+.cus-input--textbox {
+    @extend .text-common;
+}
+
+.cus-input--textarea {
+    @extend .text-common; 
+}
+
+.cus-input--check {
+    @extend .text-common;
+
+    &:hover,
+    &:active, 
+    &:focus { // 동작에 맞게 아래 style 활용
+        i[class^="mx-icon"]::before {
+        color: $Blue-600;
+        }   
+    }
+}
