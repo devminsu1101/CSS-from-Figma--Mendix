@@ -1,15 +1,69 @@
 @import '../custom-variables.scss';
 
-.cus-search{
-    .control-label::after{
+.th:has(.cus-search) {
+    .column-header span::after {
         content: "*"; 
         color: $Red-500 !important;
-        }
-
-    .control-label{
+    }
+    .column-header{
         color: $Black-900;
         &:hover{
         color: $Blue-600;
         }
     }
+
+    .filter-input{
+        background-image: url(resources/search.svg);
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        color: $Black-600;
+        border-radius: 4px;
+        border-color: $Black-400;
+        &:hover{
+            border-color: $Blue-500;}
+        &:active{
+            color: $Black-900;
+            border-color: $Black-600;}
+    }
+
+    &:hover{
+        background-color: $Blue-50;
+        .column-header{
+            color: $Blue-600;
+        }
+        .filter-input{
+            border-color: $Blue-500;
+            background-image: url(resources/search-hover.svg);
+        }
+    }
+    &:active{
+        background-color: $white;
+        .column-header{
+            color: $Black-900;
+        }
+        .filter-input{
+            background-image: url(/resources/search-active.svg);
+            color: $Black-900;
+            border-color: $Black-600;
+        }
+    }
+
+    /* disabled */
+    &:has(.form-control[disabled]) .control-label {
+        pointer-events: none;
+        color: $Black-500;
+    }
+
+    &:has(.form-control[disabled]) .form-control{
+        pointer-events: none;
+        background-color: $Black-200;
+        border-radius: 4px;
+        border: 1px solid $Black-400;
+        // background-image: url(resources/arrow-disabled.svg);
+    }
+
+    &.form-group:has(.form-control[disabled]){
+        pointer-events: none;
+    }
 }
+

@@ -15,8 +15,15 @@
     }
 
     &:hover{
+        .control-label{
+            color: $Blue-600;
+        }
         border-radius: 4px !important;
         background-color: $Blue-50;
+    }
+    
+    &:active{
+        background-color: $white;
     }
 
     select.form-control{
@@ -72,6 +79,9 @@
     }
 
     &:hover {
+        .control-label{
+            color: $Blue-600;
+        }
         background-color: $Blue-50;
         
         .widget-combobox-input-container{
@@ -84,6 +94,8 @@
     }
 
     &:active {
+        background-color: $white;
+
         .widget-combobox-down-arrow-icon path {
             fill: $Black-600 !important;
         }
