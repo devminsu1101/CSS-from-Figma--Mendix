@@ -26565,6 +26565,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 
 /* Input */
 /* custom input reference selector */
+.cus-input-refselector {
+  /* disabled */
+}
 .cus-input-refselector .control-label::after {
   content: "*";
   color: #EF151E !important;
@@ -26592,26 +26595,22 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #171A1C;
   border-color: #879299;
 }
-.cus-input-refselector:disabled {
-  cursor: not-allowed !important;
-  pointer-events: none !important;
+.cus-input-refselector:has(.form-control[disabled]) .control-label {
+  pointer-events: none;
+  color: #9EACB4;
 }
-.cus-input-refselector:disabled label::after {
-  content: "*";
-  color: #EF151E !important;
-}
-.cus-input-refselector:disabled label,
-.cus-input-refselector:disabled input {
-  color: #9EACB4 !important;
-}
-.cus-input-refselector:disabled select {
-  border-color: #BFCCD4;
+.cus-input-refselector:has(.form-control[disabled]) .form-control {
+  pointer-events: none;
   background-color: #E3E9ED;
-  color: #BFCCD4;
   border-radius: 4px;
+  border: 1px solid #BFCCD4;
+  background-image: url(resources/arrow-disabled.svg);
 }
 
 /* custom input combo box */
+.cus-input-combo {
+  /* disabled */
+}
 .cus-input-combo .control-label::after {
   content: "*";
   color: #EF151E !important;
@@ -26623,7 +26622,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #0058A5;
 }
 .cus-input-combo:hover {
-  background-color: #F6F9FB !important;
+  background-color: #F6F9FB;
 }
 .cus-input-combo:hover .widget-combobox-input-container {
   border-color: #006ECD;
@@ -26657,24 +26656,26 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-combo .widget-combobox-input-container:active {
   border-color: #879299;
 }
-.cus-input-combo:disabled {
-  cursor: not-allowed !important;
-  pointer-events: none !important;
+.cus-input-combo:has(.widget-combobox-input-container-disabled) .control-label {
+  pointer-events: none;
+  color: #9EACB4;
 }
-.cus-input-combo:disabled .control-label::after {
-  content: "*";
-  color: #EF151E !important;
-}
-.cus-input-combo:disabled .control-label {
-  color: #9EACB4 !important;
-}
-.cus-input-combo:disabled .widget-combobox-input-container {
-  border-color: #BFCCD4;
+.cus-input-combo:has(.widget-combobox-input-container-disabled) .widget-combobox {
+  pointer-events: none;
   background-color: #E3E9ED;
-  color: #BFCCD4;
   border-radius: 4px;
+  border: 1px solid #BFCCD4;
+}
+.cus-input-combo:has(.widget-combobox-input-container-disabled) .widget-combobox-input-container {
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-image: url(resources/arrow-disabled.svg);
+}
+.cus-input-combo:has(.widget-combobox-input-container-disabled) .widget-combobox-placeholder-text {
+  color: #BFCCD4;
 }
 
+/* 캘린더 버튼 누를시 나오는 날짜 선택 영역 */
 .mx-calendar {
   background-color: #FFFFFF;
 }
@@ -26698,8 +26699,28 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #171A1C;
 }
 
+/* 캘린더 Label caption 영역과 Input 영역 */
 .cus-calender {
+  /* disabled */
   /* 캘린더 아이콘 영역 */
+}
+.cus-calender:has(.form-control[disabled]) .control-label {
+  pointer-events: none;
+  color: #9EACB4;
+}
+.cus-calender:has(.form-control[disabled]) .form-control {
+  pointer-events: none;
+  background-color: #E3E9ED;
+  border-radius: 4px;
+  border: 1px solid #BFCCD4;
+}
+.cus-calender:has(.form-control[disabled]) .btn.mx-button {
+  color: #BFCCD4;
+  pointer-events: none;
+  background-color: #E3E9ED;
+}
+.cus-calender.form-group:has(.form-control[disabled]) {
+  pointer-events: none;
 }
 .cus-calender .control-label::after {
   content: "*";
@@ -26712,7 +26733,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #0058A5;
 }
 .cus-calender:hover {
-  border-radius: 4px !important;
+  border-radius: 4px;
   background-color: #F6F9FB;
 }
 .cus-calender:hover .mx-icon-filled {
