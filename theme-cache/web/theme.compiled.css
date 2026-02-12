@@ -26798,16 +26798,8 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-color: #879299;
 }
 
-.cus-input--check {
-  position: relative;
-}
-.cus-input--check .btn.check-icon {
-  position: absolute;
-  left: 26%;
-  transform: translate(0%, 100%);
-  z-index: 1000;
-  border-color: transparent;
-  background-color: transparent;
+.cus-input--check:hover i[class^=mx-icon]::before, .cus-input--check:active i[class^=mx-icon]::before, .cus-input--check:focus i[class^=mx-icon]::before {
+  color: #0058A5;
 }
 
 .cus-button--primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
