@@ -1,0 +1,53 @@
+@import '../../custom-variables.scss';
+
+// default label style 
+// default inputbox style
+// hover, action, focus style 
+//
+
+.text-common { 
+    // background-color: yellow;
+    padding: 8px;
+    border-radius: 16px;
+
+    label.control-label {
+        text-align: left;
+        color: $Black-900;
+        font-weight: 500;
+    }
+
+    div > input.form-control {
+        color: $Black-400;
+    }
+
+    &:hover {
+        background-color: $Blue-50;
+        label.control-label {
+            color: $Blue-600;
+        }
+        .form-control {
+            border-color: $Blue-500 !important; // :has 옵션보다 우선            
+        }
+    }
+
+    &:disabled {
+        .control-label {
+            color: $Black-500;
+        }
+        .form-control {
+            border-color: $Black-400;
+            background-color: $Black-200;
+        }
+    }
+
+    
+    &:has(.form-control:not(:placeholder-shown)) { // 무언가 입력됐을 때
+        .control-label {
+            color : $Black-900
+        }
+        .form-control {
+            color: $Black-900;
+            border-color: $Black-600;
+        }
+    }
+}
