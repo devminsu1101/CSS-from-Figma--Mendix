@@ -1,0 +1,16 @@
+/*
+Place your custom CSS here
+*/
+
+.cc-ok {
+    color: inherit; /* default text color */
+}
+.cc-warning {
+    color: #eca51c; /* brand-warning orange*/
+}
+.cc-danger {
+    color: #e33f4e; /* brand-danger red*/
+}
+span {
+    transition: color 0.3s ease; /* smooth fade between colors */
+}
