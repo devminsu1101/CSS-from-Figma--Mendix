@@ -26478,6 +26478,12 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-radius: 4px !important;
   background-color: #F6F9FB;
 }
+.cus-input-refselector:hover .control-label {
+  color: #0058A5;
+}
+.cus-input-refselector:active {
+  background-color: #FFFFFF;
+}
 .cus-input-refselector select.form-control {
   border-color: #BFCCD4;
   border-radius: 4px;
@@ -26524,12 +26530,18 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 .cus-input-combo:hover {
   background-color: #F6F9FB;
 }
+.cus-input-combo:hover .control-label {
+  color: #0058A5;
+}
 .cus-input-combo:hover .widget-combobox-input-container {
   border-color: #006ECD;
 }
 .cus-input-combo:hover .widget-combobox-down-arrow-icon path,
 .cus-input-combo:hover .widget-combobox-clear-button-icon path {
   fill: #006ECD !important;
+}
+.cus-input-combo:active {
+  background-color: #FFFFFF;
 }
 .cus-input-combo:active .widget-combobox-down-arrow-icon path {
   fill: #879299 !important;
@@ -26639,8 +26651,14 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-radius: 4px;
   background-color: #F6F9FB;
 }
+.cus-calender:hover .control-label {
+  color: #0058A5;
+}
 .cus-calender:hover .mx-icon-filled {
   color: #006ECD;
+}
+.cus-calender:active {
+  background-color: #FFFFFF;
 }
 .cus-calender:active .mx-icon-filled {
   color: #879299;
@@ -26686,15 +26704,67 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #879299;
 }
 
-.cus-search .control-label::after {
+.th:has(.cus-search) {
+  /* disabled */
+}
+.th:has(.cus-search) .column-header span::after {
   content: "*";
   color: #EF151E !important;
 }
-.cus-search .control-label {
+.th:has(.cus-search) .column-header {
   color: #171A1C;
 }
-.cus-search .control-label:hover {
+.th:has(.cus-search) .column-header:hover {
   color: #0058A5;
+}
+.th:has(.cus-search) .filter-input {
+  background-image: url(resources/search.svg);
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  color: #879299;
+  border-radius: 4px;
+  border-color: #BFCCD4;
+}
+.th:has(.cus-search) .filter-input:hover {
+  border-color: #006ECD;
+}
+.th:has(.cus-search) .filter-input:active {
+  color: #171A1C;
+  border-color: #879299;
+}
+.th:has(.cus-search):hover {
+  background-color: #F6F9FB;
+}
+.th:has(.cus-search):hover .column-header {
+  color: #0058A5;
+}
+.th:has(.cus-search):hover .filter-input {
+  border-color: #006ECD;
+  background-image: url(resources/search-hover.svg);
+}
+.th:has(.cus-search):active {
+  background-color: #FFFFFF;
+}
+.th:has(.cus-search):active .column-header {
+  color: #171A1C;
+}
+.th:has(.cus-search):active .filter-input {
+  background-image: url(/resources/search-active.svg);
+  color: #171A1C;
+  border-color: #879299;
+}
+.th:has(.cus-search):has(.form-control[disabled]) .control-label {
+  pointer-events: none;
+  color: #9EACB4;
+}
+.th:has(.cus-search):has(.form-control[disabled]) .form-control {
+  pointer-events: none;
+  background-color: #E3E9ED;
+  border-radius: 4px;
+  border: 1px solid #BFCCD4;
+}
+.th:has(.cus-search).form-group:has(.form-control[disabled]) {
+  pointer-events: none;
 }
 
 .cus-navigation__header, .cus-navigationtree .navbar-inner > ul > li a {

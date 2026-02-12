@@ -65,6 +65,9 @@
     }
     
     &:hover{
+        .control-label{
+            color: $Blue-600;
+        }
         border-radius: 4px;
         background-color: $Blue-50;
         .mx-icon-filled{
@@ -73,6 +76,7 @@
     }
 
     &:active{
+        background-color: $white;
         .mx-icon-filled{
             color: $Black-600;
         }
