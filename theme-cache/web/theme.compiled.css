@@ -26503,6 +26503,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border: 1px solid #BFCCD4;
   background-image: url(resources/arrow-disabled.svg);
 }
+.cus-input-refselector.form-group:has(.form-control[disabled]) {
+  pointer-events: none;
+}
 
 /* custom input combo box */
 .cus-input-combo {
@@ -26570,6 +26573,9 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 .cus-input-combo:has(.widget-combobox-input-container-disabled) .widget-combobox-placeholder-text {
   color: #BFCCD4;
+}
+.cus-input-combo.form-group:has(.widget-combobox-input-container-disabled) {
+  pointer-events: none;
 }
 
 /* 캘린더 버튼 누를시 나오는 날짜 선택 영역 */
@@ -26678,6 +26684,17 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
 }
 .cus-calender .mx-compound-control .btn.mx-button .mx-icon-filled:active {
   color: #879299;
+}
+
+.cus-search .control-label::after {
+  content: "*";
+  color: #EF151E !important;
+}
+.cus-search .control-label {
+  color: #171A1C;
+}
+.cus-search .control-label:hover {
+  color: #0058A5;
 }
 
 .cus-navigation__header, .cus-navigationtree .navbar-inner > ul > li a {
