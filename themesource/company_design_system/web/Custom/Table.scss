@@ -1,12 +1,12 @@
 @import '../custom-variables.scss';
 
-.table-caption {
+.cus-table-caption {
     display: flex;
     flex-direction: column;
     padding-block: 12px;
 }
 
-.primary {
+.cus-table--primary {
     color : $Black-900;
 
     tr:hover { // bootstrap deactivate 
@@ -27,8 +27,8 @@
     }
 }
 
-.cus-tablerow--header {
-    @extend .primary; 
+.cus-table-row__header {
+    @extend .cus-table--primary; 
     background-color: $Black-200;
     font-weight: 600;
     font-size: 112%; // +12%p
@@ -43,8 +43,8 @@
     } 
 }
 
-.cus-tablerow--sub-header {
-    @extend .primary; 
+.cus-table-row__sub-header {
+    @extend .cus-table--primary; 
     background-color: $Black-100;
     font-weight: 500;
 
@@ -58,8 +58,8 @@
     }
 }
 
-.cus-tablerow--item {
-    @extend .primary; 
+.cus-table-row__item {
+    @extend .cus-table--primary; 
     background-color: $white;
     font-weight: 400;
 
@@ -71,13 +71,13 @@
     td {
         border-color: $Black-250;
         &:hover { // toy
-            @extend .cus-tableitem--blue
+            @extend .cus-table-item--blue
         }
     }   
 }
 
-.cus-tablerow--item-enable {
-    @extend .cus-tablerow--item; 
+.cus-table-row__item-enable {
+    @extend .cus-table-row__item; 
     td > span {
         border: 1px solid $Black_300;
         border-radius: 4px;
@@ -86,12 +86,12 @@
     }
 }
 
-.cus-tableitem--blue {
+.cus-table-item--blue {
     background-color: $Blue-50;
     color: $Blue-600;
 }
 
-.cus-tableitem--red {
+.cus-table-item--red {
     background-color: $Red-50;
     color: $Red-500;
 }

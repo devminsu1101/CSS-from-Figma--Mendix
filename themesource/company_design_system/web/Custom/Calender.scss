@@ -1,0 +1,125 @@
+@import '../custom-variables.scss';
+
+/* 캘린더 버튼 누를시 나오는 날짜 선택 영역 */
+.mx-calendar{
+    background-color: $white;
+    
+    .mx-calendar-month-header{
+        color: $Black-900;
+    }
+    th {
+        color: $Black-900;
+    }
+    td {
+        color: $Black-900;
+        &:hover{
+        color: $Blue-500;
+        background-color: $Blue-70;
+        }
+    }
+    .mx-calendar-day-month-next{
+        color: $Black-900;
+    }
+    .mx-calendar-year-switcher{
+        color: $Black-900;
+    }
+}
+
+/* 캘린더 Label caption 영역과 Input 영역 */
+.cus-calender{
+
+    /* disabled */
+    &:has(.form-control[disabled]) .control-label {
+        pointer-events: none;
+        color: $Black-500;
+    }
+
+    &:has(.form-control[disabled]) .form-control{
+        
+        pointer-events: none;
+        background-color: $Black-200;
+        border-radius: 4px;
+        border: 1px solid $Black-400;
+    }
+
+    &:has(.form-control[disabled]) .btn.mx-button{
+        color: $Black-400;
+        pointer-events: none;
+        background-color: $Black-200;
+    }
+
+    &.form-group:has(.form-control[disabled]){
+        pointer-events: none;
+    }
+
+    .control-label::after{
+        content: "*";
+        color: $Red-500 !important;
+        }
+    
+    .control-label{
+        color: $Black-900;
+        &:hover{
+        color: $Blue-600;
+        }
+    }
+    
+    &:hover{
+        border-radius: 4px;
+        background-color: $Blue-50;
+        .mx-icon-filled{
+            color: $Blue-500;
+        }
+    }
+
+    &:active{
+        .mx-icon-filled{
+            color: $Black-600;
+        }
+    }
+
+    .form-control{
+        border-color: $Black-400;
+        border-radius: 4px;
+        color: $Black-600;
+        &:hover{
+            border-color: $Blue-500;}
+        &:active{
+            color: $Black-900;
+            border-color: $Black-600;}
+    }
+
+    /* 캘린더 아이콘 영역 */
+    .mx-compound-control {
+        position: relative;
+
+        .form-control {
+            padding-right: 40px; 
+            display: block;
+            width: 100%;
+        }
+
+        .btn.mx-button {
+            position: absolute;
+            right: 1px;
+            top: 50%;
+            transform: translateY(-50%);
+            border-color: transparent;
+            border: none;
+            height: 36px;
+            border-radius: 3px;
+            color: $Black_900;
+            &:hover{
+                background-color: transparent;
+            }
+        .mx-icon-filled{
+            &:hover{
+                color: $Blue-500;
+                }
+            &:active{
+                color: $Black-600;
+                }
+            }
+        }
+    }
+}

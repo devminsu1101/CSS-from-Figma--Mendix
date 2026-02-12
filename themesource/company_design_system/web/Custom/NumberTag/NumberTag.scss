@@ -1,13 +1,12 @@
-@import "Breadcrumb.scss";
-@import '../custom-variables.scss';
+@import '../../custom-variables.scss';
 
 // Only Number Tag
 // 0. default
-@mixin numberTag__container {
+@mixin number-tag__container {
     display: inline-block;
 }
 
-@mixin numberTag__wrapper {
+@mixin number-tag__wrapper {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -17,7 +16,7 @@
     @include back-border-color($Black-50, $Black-400);
 }
 
-@mixin numberTag__number {
+@mixin number-tag__number {
     font-size: 8px;
     font-weight: 500;
     letter-spacing: 0;
@@ -29,19 +28,19 @@
 .number-tag--disabled,
 .number-tag--primary,
 .number-tag--accent {
-    @include numberTag__container;
+    @include number-tag__container;
 }
 
 .number-tag--disabled div,
 .number-tag--primary div,
 .number-tag--accent div {
-    @include numberTag__wrapper;
+    @include number-tag__wrapper;
 }
 
 .number-tag--disabled div span,
 .number-tag--primary div span,
 .number-tag--accent div span {
-    @include numberTag__number;
+    @include number-tag__number;
 }
 
 // 1. number-tag--disabled: gray

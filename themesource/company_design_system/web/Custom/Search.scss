@@ -1,0 +1,15 @@
+@import '../custom-variables.scss';
+
+.cus-search{
+    .control-label::after{
+        content: "*"; 
+        color: $Red-500 !important;
+        }
+
+    .control-label{
+        color: $Black-900;
+        &:hover{
+        color: $Blue-600;
+        }
+    }
+}
