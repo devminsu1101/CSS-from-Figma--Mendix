@@ -51,6 +51,10 @@
         background-image: url(resources/arrow-disabled.svg);
     }
 
+    &.form-group:has(.form-control[disabled]){
+        pointer-events: none;
+    }
+
 }
 
 /* custom input combo box */
@@ -131,6 +135,10 @@
 
     &:has(.widget-combobox-input-container-disabled) .widget-combobox-placeholder-text{
         color: $Black-400;
+    }
+
+    &.form-group:has(.widget-combobox-input-container-disabled){
+        pointer-events: none;
     }
 
 }
