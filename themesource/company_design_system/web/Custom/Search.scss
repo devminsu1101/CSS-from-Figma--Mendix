@@ -47,23 +47,33 @@
             border-color: $Black-600;
         }
     }
+}
 
-    /* disabled */
-    &:has(.form-control[disabled]) .control-label {
+/* disabled */
+.th:has(.cus-search-disabled){
+    .column-header span::after {
+        pointer-events: none;
+        content: "*"; 
+        color: $Red-500 !important;
+    }
+    .column-header{
         pointer-events: none;
         color: $Black-500;
     }
-
-    &:has(.form-control[disabled]) .form-control{
+    .filter-input{
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-image: url(resources/search-disabled.svg);
         pointer-events: none;
         background-color: $Black-200;
-        border-radius: 4px;
-        border: 1px solid $Black-400;
-        // background-image: url(resources/arrow-disabled.svg);
+        border-color: $Black-400;
     }
-
-    &.form-group:has(.form-control[disabled]){
+    .filter-selector-button{
+        color: $Black-400;
         pointer-events: none;
+        background-color: $Black-200;
+        border-color: $Black-400;
     }
 }
+
 
