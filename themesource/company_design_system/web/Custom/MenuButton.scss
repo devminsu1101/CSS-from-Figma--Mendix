@@ -1,8 +1,10 @@
 @import '../custom-variables.scss';
 
-.cus-menu-button {
+button.cus-menu-button {
     display: inline-block;
     cursor: pointer;
+    padding: 0;
+    border: none;
 }
 
 .cus-menu-button__container{

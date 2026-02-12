@@ -26415,9 +26415,11 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   color: #006ECD;
 }
 
-.cus-menu-button {
+button.cus-menu-button {
   display: inline-block;
   cursor: pointer;
+  padding: 0;
+  border: none;
 }
 
 .cus-menu-button__container {
@@ -27076,7 +27078,7 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   border-bottom: 1px solid;
   border-right: 1px solid;
 }
-.cus-table--primary td span, .cus-table-row__item td span, .cus-table-row__item-enable td span, .cus-table-row__sub-header td span, .cus-table-row__header td span {
+.cus-table--primary td [class^=mx-name], .cus-table-row__item td [class^=mx-name], .cus-table-row__item-enable td [class^=mx-name], .cus-table-row__sub-header td [class^=mx-name], .cus-table-row__header td [class^=mx-name] {
   display: flex;
   justify-content: center;
   padding-block: 4px;
