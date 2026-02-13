@@ -1,6 +1,7 @@
 @import '../custom-variables.scss';
 
 .th:has(.cus-search) {
+    padding: 8px;
     .column-header span::after {
         content: "*"; 
         color: $Red-500 !important;
