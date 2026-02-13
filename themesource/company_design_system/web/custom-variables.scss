@@ -1,3 +1,4 @@
+@import "../../atlas_core/web/_variables.scss";
 // @import '../../../theme/web/custom-variables';
 
 // White 
@@ -23,6 +24,7 @@ $Red-500 : #EF151E;
 // $Red-600 : #0058A5; 
 
 // Yellow 
+$Yellow-500 : #FF8800; 
 
 // Black 
 $Black-50 : #F6F9FB;
@@ -52,4 +54,20 @@ $Black-900 : #171A1C;
     background-color: $backcol;
     color: $fontcol;
     font-weight: $fontweight;
+}
+
+// $font-family-import: "resources/fonts/open-sans/open-sans.css";
+@font-face {
+    font-family: "PretendardVariable";
+    src : 
+        url("./fonts/PretendardVariable.woff2") format("woff2-variations"), 
+        url("./fonts/PretendardVariable.woff2") format("woff2");
+}
+
+// Font Family / False = fallback from Bootstrap (Helvetica Neue)
+// $font-family-base: "Open Sans", sans-serif;
+$font-family-base: "PretendardVariable", sans-serif;
+
+body {
+    font-family: $font-family-base;
 }
