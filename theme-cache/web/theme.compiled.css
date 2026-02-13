@@ -26464,6 +26464,7 @@ button.cus-menu-button {
 /* Input */
 /* custom input reference selector */
 .cus-input-refselector {
+  padding: 8px;
   /* disabled */
 }
 .cus-input-refselector .control-label::after {
@@ -26477,7 +26478,6 @@ button.cus-menu-button {
   color: #0058A5;
 }
 .cus-input-refselector:hover {
-  border-radius: 4px !important;
   background-color: #F6F9FB;
 }
 .cus-input-refselector:hover .control-label {
@@ -26517,6 +26517,7 @@ button.cus-menu-button {
 
 /* custom input combo box */
 .cus-input-combo {
+  padding: 8px;
   /* disabled */
 }
 .cus-input-combo .control-label::after {
@@ -26618,26 +26619,9 @@ button.cus-menu-button {
 
 /* 캘린더 Label caption 영역과 Input 영역 */
 .cus-calender {
-  /* disabled */
+  padding: 8px;
   /* 캘린더 아이콘 영역 */
-}
-.cus-calender:has(.form-control[disabled]) .control-label {
-  pointer-events: none;
-  color: #9EACB4;
-}
-.cus-calender:has(.form-control[disabled]) .form-control {
-  pointer-events: none;
-  background-color: #E3E9ED;
-  border-radius: 4px;
-  border: 1px solid #BFCCD4;
-}
-.cus-calender:has(.form-control[disabled]) .btn.mx-button {
-  color: #BFCCD4;
-  pointer-events: none;
-  background-color: #E3E9ED;
-}
-.cus-calender.form-group:has(.form-control[disabled]) {
-  pointer-events: none;
+  /* disabled */
 }
 .cus-calender .control-label::after {
   content: "*";
@@ -26705,7 +26689,28 @@ button.cus-menu-button {
 .cus-calender .mx-compound-control .btn.mx-button .mx-icon-filled:active {
   color: #879299;
 }
+.cus-calender:has(.form-control[disabled]) .control-label {
+  pointer-events: none;
+  color: #9EACB4;
+}
+.cus-calender:has(.form-control[disabled]) .form-control {
+  pointer-events: none;
+  background-color: #E3E9ED;
+  border-radius: 4px;
+  border: 1px solid #BFCCD4;
+}
+.cus-calender:has(.form-control[disabled]) .btn.mx-button {
+  color: #BFCCD4;
+  pointer-events: none;
+  background-color: #E3E9ED;
+}
+.cus-calender.form-group:has(.form-control[disabled]) {
+  pointer-events: none;
+}
 
+.th:has(.cus-search) {
+  padding: 8px;
+}
 .th:has(.cus-search) .column-header span::after {
   content: "*";
   color: #EF151E !important;
