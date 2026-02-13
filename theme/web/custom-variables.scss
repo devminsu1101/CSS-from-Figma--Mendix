@@ -77,17 +77,17 @@ $link-hover-color: darken($link-color, 15%);
 //## Change your font family, weight, line-height, headings and more (used in components/typography)
 
 // Font Family Import (Used for google font plugin in theme creater)
-// $font-family-import: "resources/fonts/open-sans/open-sans.css";
-@font-face {
-    font-family: "PretendardVariable";
-    src : 
-        url("./fonts/PretendardVariable.woff2") format("woff2-variations"), 
-        url("./fonts/PretendardVariable.woff2") format("woff2");
-}
+$font-family-import: "resources/fonts/open-sans/open-sans.css";
+// @font-face {
+//     font-family: "PretendardVariable";
+//     src : 
+//         url("./fonts/PretendardVariable.woff2") format("woff2-variations"), 
+//         url("./fonts/PretendardVariable.woff2") format("woff2");
+// }
 
 // Font Family / False = fallback from Bootstrap (Helvetica Neue)
-// $font-family-base: "Open Sans", sans-serif;
-$font-family-base: "PretendardVariable", sans-serif;
+$font-family-base: "Open Sans", sans-serif;
+// $font-family-base: "PretendardVariable", sans-serif;
 
 // Font Sizes
 $font-size-large: 18px;

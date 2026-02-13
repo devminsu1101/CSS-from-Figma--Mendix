@@ -2952,22 +2952,6 @@
   content: "\ea6d";
 }
 
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
 /* ==========================================================================
   Take picture styles
 ========================================================================== */
@@ -3137,10 +3121,6 @@
   -webkit-overflow-scrolling: auto;
 }
 
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
 :root {
   /*
    DISCLAIMER:
@@ -3214,7 +3194,7 @@
   /* Font Family Import (Used for google font plugin in theme creater) */
   --font-family-import: resources/fonts/open-sans/open-sans.css;
   /* Font Family / False = fallback from Bootstrap (Helvetica Neue) */
-  --font-family-base: PretendardVariable, sans-serif;
+  --font-family-base: Open Sans, sans-serif;
   /* Font Sizes */
   --font-size-large: 18px;
   --font-size-small: 12px;
@@ -17245,7 +17225,7 @@ body {
   min-height: 100%;
   color: #0a1325;
   background-color: #f8f8f8;
-  font-family: "PretendardVariable", sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-size: 14px;
   font-weight: normal;
   line-height: 1.428571429;
@@ -25197,10 +25177,6 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   margin-right: 16px;
 }
 
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
 /* ==========================================================================
    Alerts
 
@@ -25810,10 +25786,6 @@ html div.dj_ios .widget-switch.auto .widget-switch-btn-wrapper.checked.widget-sw
   opacity: 0.6;
 }
 
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
 .widget-datagrid-export-alert {
   background-color: rgb(255, 255, 255);
   border-radius: 4px;
@@ -27730,10 +27702,6 @@ input[type=checkbox].three-state-checkbox + .control-label {
 /* 
     ==| Variables |=========================================================================================
 */
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
 /* 
     ==| Widget blocks |=====================================================================================
     These blocks contains styles directly related to the widget's appearance and are mostly unique styles
@@ -28073,10 +28041,18 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-button--primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
   background-color: #006ECD;
 }
@@ -28181,6 +28157,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-radio .radio {
   gap: 4px;
   padding: 4px 8px 4px 4px;
@@ -28258,6 +28238,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-checkbox {
   width: 100%;
   margin: 0;
@@ -28348,6 +28332,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-switch.form-group {
   flex-direction: row !important;
   align-items: center;
@@ -28402,6 +28390,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .number-tag--disabled,
 .number-tag--primary,
 .number-tag--accent {
@@ -28463,6 +28455,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .number-tag-with-text--disabled,
 .number-tag-with-text--primary,
 .number-tag-with-text--accent {
@@ -28555,6 +28551,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .breadcrumb--disabled,
 .breadcrumb--primary,
 .breadcrumb--accent {
@@ -28611,6 +28611,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .breadcrumb-with-icon--disabled,
 .breadcrumb-with-icon--primary,
 .breadcrumb-with-icon--accent {
@@ -28714,6 +28718,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-menu-button {
   display: inline-block;
   cursor: pointer;
@@ -28763,6 +28771,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 /* custom input reference selector */
 .cus-input-refselector {
   /* disabled */
@@ -28885,6 +28897,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 /* 캘린더 버튼 누를시 나오는 날짜 선택 영역 */
 .mx-calendar {
   background-color: #FFFFFF;
@@ -28997,6 +29013,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-search .control-label::after {
   content: "*";
   color: #EF151E !important;
@@ -29012,10 +29032,18 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-navigation__header, .cus-navigationtree .navbar-inner > ul > li a {
   padding: 8px 12px;
   background-color: #FFFFFF;
@@ -29108,10 +29136,18 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .text-common, .cus-input--check, .cus-input--textarea, .cus-input--textbox {
   padding: 8px;
   border-radius: 16px;
@@ -29156,10 +29192,18 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 @font-face {
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-button--primary, .mx-window .mx-dataview-controls .mx-name-actionButton1, .modal-dialog .modal-content .modal-footer > .btn.btn-primary {
   background-color: #006ECD;
 }
@@ -29328,6 +29372,10 @@ Do not render = "none"
   font-family: "PretendardVariable";
   src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
 }
+body {
+  font-family: "PretendardVariable", sans-serif;
+}
+
 .cus-table-caption {
   display: flex;
   flex-direction: column;
@@ -29405,14 +29453,6 @@ Do not render = "none"
   color: #EF151E;
 }
 
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
-@font-face {
-  font-family: "PretendardVariable";
-  src: url("./fonts/PretendardVariable.woff2") format("woff2-variations"), url("./fonts/PretendardVariable.woff2") format("woff2");
-}
 .company-header {
   font-size: 50px;
 }
