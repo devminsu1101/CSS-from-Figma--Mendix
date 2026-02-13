@@ -2,10 +2,12 @@
 
 /* custom input reference selector */
 .cus-input-refselector{
+    padding: 8px;
+
     .control-label::after{
         content: "*"; 
         color: $Red-500 !important;
-        }
+    }
 
     .control-label{
         color: $Black-900;
@@ -15,8 +17,14 @@
     }
 
     &:hover{
-        border-radius: 4px !important;
         background-color: $Blue-50;
+        .control-label{
+            color: $Blue-600;
+        }
+    }
+    
+    &:active{
+        background-color: $white;
     }
 
     select.form-control{
@@ -59,6 +67,7 @@
 
 /* custom input combo box */
 .cus-input-combo{
+    padding: 8px;
     .control-label::after{
         content: "*";
         color: $Red-500 !important;
@@ -73,7 +82,11 @@
 
     &:hover {
         background-color: $Blue-50;
-        
+
+        .control-label{
+            color: $Blue-600;
+        }
+    
         .widget-combobox-input-container{
             border-color: $Blue-500;
         }
@@ -84,6 +97,8 @@
     }
 
     &:active {
+        background-color: $white;
+
         .widget-combobox-down-arrow-icon path {
             fill: $Black-600 !important;
         }
