@@ -81,11 +81,8 @@ $link-hover-color: darken($link-color, 15%);
 @font-face {
     font-family: "PretendardVariable";
     src : 
-        url("./PretendardVariable.woff2") format("woff2-variations"), 
-        url("./PretendardVariable.woff2") format("woff2");
-    // font-weight: 100 900;
-    // font-style: normal;
-    // font-display: swap;
+        url("./fonts/PretendardVariable.woff2") format("woff2-variations"), 
+        url("./fonts/PretendardVariable.woff2") format("woff2");
 }
 
 // Font Family / False = fallback from Bootstrap (Helvetica Neue)

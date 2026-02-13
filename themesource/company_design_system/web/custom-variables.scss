@@ -54,3 +54,15 @@ $Black-900 : #171A1C;
     color: $fontcol;
     font-weight: $fontweight;
 }
+
+// $font-family-import: "resources/fonts/open-sans/open-sans.css";
+@font-face {
+    font-family: "PretendardVariable";
+    src : 
+        url("./fonts/PretendardVariable.woff2") format("woff2-variations"), 
+        url("./fonts/PretendardVariable.woff2") format("woff2");
+}
+
+// Font Family / False = fallback from Bootstrap (Helvetica Neue)
+// $font-family-base: "Open Sans", sans-serif;
+$font-family-base: "PretendardVariable", sans-serif;
